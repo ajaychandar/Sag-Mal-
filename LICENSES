@@ -1,0 +1,4 @@
+No third-party code, fonts, images or audio are bundled in the built app.
+Speech comes from the phone's own text-to-speech voice.
+Build tools (Vite, TypeScript, Vitest) are used during development only and are not shipped.
+The scenes and grammar notes were written with an AI assistant and have not been checked by a native speaker.

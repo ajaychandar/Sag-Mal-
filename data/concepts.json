@@ -1,0 +1,93 @@
+[
+ {
+  "id": "concept:modal",
+  "name": "Modal verbs",
+  "note": "können, müssen, möchte: the second verb, if any, goes to the end.",
+  "exchanges": [
+   "Doctor's reception/6c",
+   "Town registration/2a",
+   "Bank/2a",
+   "Bank/6b",
+   "Directions/1b",
+   "Directions/5a",
+   "Public transport/3b",
+   "Public transport/5d",
+   "Phone call/3b",
+   "Phone call/3d",
+   "Phone call/4a"
+  ]
+ },
+ {
+  "id": "concept:perfect",
+  "name": "Talking about the past",
+  "note": "habe or bin comes second; the ge- form goes to the end.",
+  "exchanges": [
+   "Directions/5b",
+   "Public transport/4b",
+   "Phone call/4c",
+   "Work/2a"
+  ]
+ },
+ {
+  "id": "concept:weil",
+  "name": "weil",
+  "note": "weil sends the verb to the end.",
+  "exchanges": [
+   "Work/2d",
+   "Work/4b"
+  ]
+ },
+ {
+  "id": "concept:dative",
+  "name": "Dative",
+  "note": "After mit, bei, seit, von, aus, zu: dem, der, einem, einer. Also mir, dir, Ihnen.",
+  "exchanges": [
+   "Döner shop/1a",
+   "Doctor's reception/1c",
+   "Doctor's reception/2c",
+   "Doctor's reception/6c",
+   "Town registration/4d",
+   "Directions/1b",
+   "Directions/2a",
+   "Directions/2b",
+   "Shopping/3d",
+   "Shopping/4b",
+   "Public transport/1d",
+   "Public transport/5d",
+   "Phone call/1d",
+   "Work/6a"
+  ]
+ },
+ {
+  "id": "concept:accusative",
+  "name": "Accusative",
+  "note": "The thing you want or have: der and ein words change to den and einen.",
+  "exchanges": [
+   "Döner shop/2a",
+   "Döner shop/2d",
+   "Bank/3a",
+   "Directions/1a",
+   "Directions/4d",
+   "Shopping/5d",
+   "Phone call/3d",
+   "Work/4b"
+  ]
+ },
+ {
+  "id": "concept:negation",
+  "name": "nicht and kein",
+  "note": "kein negates a noun; nicht negates other things.",
+  "exchanges": [
+   "Doctor's reception/1b",
+   "Doctor's reception/4b",
+   "Flat viewing/4c",
+   "Flat viewing/4d",
+   "Directions/5b",
+   "Shopping/5c",
+   "Public transport/2d",
+   "Phone call/1c",
+   "Work/3b",
+   "Work/5c"
+  ]
+ }
+]

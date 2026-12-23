@@ -1,0 +1,2062 @@
+{
+ "Döner shop": [
+  [
+   {
+    "they_say": "Hallo! Wie geht's?",
+    "your_goal": "answer and ask back",
+    "you_say": "Gut, danke. Und Ihnen?",
+    "they_reply": "",
+    "id": "Döner shop/1a",
+    "grammar": "Wie geht's is short for Wie geht es. Und Ihnen? uses the dative of Sie."
+   },
+   {
+    "they_say": "Guten Tag! Wer ist der Nächste?",
+    "your_goal": "say it's your turn",
+    "you_say": "Ich bin dran.",
+    "they_reply": "",
+    "id": "Döner shop/1b",
+    "grammar": "der Nächste is an adjective used as a noun. dran sein means to have your turn: Ich bin dran."
+   },
+   {
+    "they_say": "Hallo! Einen Moment noch, bitte.",
+    "your_goal": "say no problem",
+    "you_say": "Kein Problem.",
+    "they_reply": "",
+    "id": "Döner shop/1c",
+    "grammar": "Kein negates a noun: kein Problem. Use nicht for verbs and adjectives."
+   },
+   {
+    "they_say": "Hallo! Sind Sie neu hier?",
+    "your_goal": "say you moved recently",
+    "you_say": "Ja, ich wohne seit Kurzem hier.",
+    "they_reply": "",
+    "id": "Döner shop/1d",
+    "grammar": "seit + present tense describes something that started in the past and is still true."
+   }
+  ],
+  [
+   {
+    "they_say": "Was darf's sein?",
+    "your_goal": "order a döner",
+    "you_say": "Ich hätte gern einen Döner, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/2a",
+    "grammar": "was darf's sein is a set shop phrase. hätte gern is a polite would like. der Döner becomes einen Döner as the object."
+   },
+   {
+    "they_say": "Was möchten Sie?",
+    "your_goal": "order falafel in bread",
+    "you_say": "Einmal Falafel im Brot, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/2b",
+    "grammar": "möchten is the polite want. Einmal means one of, so no article is needed."
+   },
+   {
+    "they_say": "Was kann ich Ihnen machen?",
+    "your_goal": "order a döner box",
+    "you_say": "Ich nehme eine Dönerbox, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/2c",
+    "grammar": "The question starts with the object Was, so the verb kann comes second. eine Dönerbox: feminine eine does not change."
+   },
+   {
+    "they_say": "Bitte schön?",
+    "your_goal": "order a dürüm",
+    "you_say": "Einen Dürüm, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/2d",
+    "grammar": "der Dürüm is masculine, so as the thing wanted it is einen Dürüm. The verb is left out."
+   }
+  ],
+  [
+   {
+    "they_say": "Mit allem?",
+    "your_goal": "ask for no onions",
+    "you_say": "Ohne Zwiebeln, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/3a",
+    "grammar": "mit takes the dative: mit allem. ohne takes the accusative: ohne Zwiebeln, plural with no article."
+   },
+   {
+    "they_say": "Scharf?",
+    "your_goal": "say just a little",
+    "you_say": "Nur ein bisschen, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/3b",
+    "grammar": "ein bisschen means a little and never changes its ending."
+   },
+   {
+    "they_say": "Welche Soße?",
+    "your_goal": "choose garlic sauce",
+    "you_say": "Knoblauchsoße, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/3c",
+    "grammar": "welche agrees with the noun: die Soße, so welche Soße."
+   },
+   {
+    "they_say": "Noch etwas zu trinken?",
+    "your_goal": "ask for a water",
+    "you_say": "Ja, ein Wasser, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/3d",
+    "grammar": "zu trinken after etwas means something to drink."
+   }
+  ],
+  [
+   {
+    "they_say": "Sonst noch etwas?",
+    "your_goal": "say that's all",
+    "you_say": "Nein, das ist alles, danke.",
+    "they_reply": "",
+    "id": "Döner shop/4a",
+    "grammar": "Sonst noch etwas has no verb. das ist alles means that is all."
+   },
+   {
+    "they_say": "Möchten Sie auch Pommes?",
+    "your_goal": "decline",
+    "you_say": "Nein, danke, heute nicht.",
+    "they_reply": "",
+    "id": "Döner shop/4b",
+    "grammar": "möchten + noun. Pommes is normally plural."
+   },
+   {
+    "they_say": "Mit Käse? Das kostet einen Euro extra.",
+    "your_goal": "accept",
+    "you_say": "Ja, gern, mit Käse.",
+    "they_reply": "",
+    "id": "Döner shop/4c",
+    "grammar": "einen Euro is accusative after kosten. extra does not change."
+   },
+   {
+    "they_say": "Möchten Sie Servietten?",
+    "your_goal": "ask for two",
+    "you_say": "Ja, zwei bitte.",
+    "they_reply": "",
+    "id": "Döner shop/4d",
+    "grammar": "The verb is left out: (Ich möchte) zwei, bitte. Servietten is the plural of die Serviette."
+   }
+  ],
+  [
+   {
+    "they_say": "Tomaten sind leider aus. Ist das okay?",
+    "your_goal": "say no problem",
+    "you_say": "Ja, kein Problem.",
+    "they_reply": "",
+    "id": "Döner shop/5a",
+    "grammar": "aus sein means to have run out. The verb is plural: Tomaten sind."
+   },
+   {
+    "they_say": "Das Brot ist noch im Ofen. Haben Sie Zeit?",
+    "your_goal": "say you have time",
+    "you_say": "Ja, ich habe Zeit.",
+    "they_reply": "",
+    "id": "Döner shop/5b",
+    "grammar": "im is in + dem. Zeit haben takes no article."
+   },
+   {
+    "they_say": "Wohnen Sie hier in der Nähe?",
+    "your_goal": "say just round the corner",
+    "you_say": "Ja, gleich um die Ecke.",
+    "they_reply": "",
+    "id": "Döner shop/5c",
+    "grammar": "in der Nähe is dative after in for a location. um die Ecke is accusative after um."
+   },
+   {
+    "they_say": "Schönes Wetter heute, oder?",
+    "your_goal": "say it's quite cold",
+    "you_say": "Na ja, ziemlich kalt.",
+    "they_reply": "",
+    "id": "Döner shop/5d",
+    "grammar": "oder? at the end asks for agreement, like right?"
+   }
+  ],
+  [
+   {
+    "they_say": "Hier essen oder mitnehmen?",
+    "your_goal": "take it away",
+    "you_say": "Zum Mitnehmen, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/6a",
+    "grammar": "Infinitives can stand alone as short questions: essen, mitnehmen. Zum is zu + dem."
+   },
+   {
+    "they_say": "Bar oder mit Karte?",
+    "your_goal": "pay by card",
+    "you_say": "Mit Karte, bitte.",
+    "they_reply": "",
+    "id": "Döner shop/6b",
+    "grammar": "mit + noun with no article: mit Karte."
+   },
+   {
+    "they_say": "Das macht acht Euro.",
+    "your_goal": "give ten, keep the change",
+    "you_say": "Hier sind zehn. Stimmt so.",
+    "they_reply": "",
+    "id": "Döner shop/6c",
+    "grammar": "Das macht is used for totals. Hier sind is plural because zehn (euros) is plural."
+   },
+   {
+    "they_say": "Das dauert fünf Minuten.",
+    "your_goal": "say you'll wait",
+    "you_say": "Alles klar, ich warte.",
+    "they_reply": "",
+    "id": "Döner shop/6d",
+    "grammar": "dauern means to take time. Minuten is the plural of die Minute."
+   }
+  ]
+ ],
+ "Doctor's reception": [
+  [
+   {
+    "they_say": "Praxis Weber, guten Tag.",
+    "your_goal": "give your name",
+    "you_say": "Guten Tag, mein Name ist Sam Rao.",
+    "they_reply": "",
+    "id": "Doctor's reception/1a",
+    "grammar": "Mein Name ist is a formal introduction. der Name is masculine, so it is mein Name."
+   },
+   {
+    "they_say": "Hallo! Haben Sie einen Termin?",
+    "your_goal": "say unfortunately not",
+    "you_say": "Nein, leider nicht.",
+    "they_reply": "",
+    "id": "Doctor's reception/1b",
+    "grammar": "einen Termin is accusative after haben: der Termin becomes einen."
+   },
+   {
+    "they_say": "Guten Tag! Waren Sie schon einmal bei uns?",
+    "your_goal": "say it's your first time",
+    "you_say": "Nein, ich bin zum ersten Mal hier.",
+    "they_reply": "",
+    "id": "Doctor's reception/1c",
+    "grammar": "zum ersten Mal means for the first time. erst takes -en after zum."
+   },
+   {
+    "they_say": "Guten Tag! Einen kleinen Moment, bitte.",
+    "your_goal": "agree politely",
+    "you_say": "Ja, gern.",
+    "they_reply": "",
+    "id": "Doctor's reception/1d",
+    "grammar": "einen Moment is accusative and used on its own in polite requests."
+   }
+  ],
+  [
+   {
+    "they_say": "Was kann ich für Sie tun?",
+    "your_goal": "report a sore throat",
+    "you_say": "Ich habe seit gestern Halsschmerzen.",
+    "they_reply": "",
+    "id": "Doctor's reception/2a",
+    "grammar": "seit gestern + present tense: I have had it since yesterday. für + Sie is accusative."
+   },
+   {
+    "they_say": "Worum geht es?",
+    "your_goal": "report a bad headache",
+    "you_say": "Ich habe starke Kopfschmerzen.",
+    "they_reply": "",
+    "id": "Doctor's reception/2b",
+    "grammar": "es geht um + accusative means it is about. starke ends in -e before plural Kopfschmerzen."
+   },
+   {
+    "they_say": "Was fehlt Ihnen?",
+    "your_goal": "say you feel sick",
+    "you_say": "Mir ist seit heute Morgen schlecht.",
+    "they_reply": "",
+    "id": "Doctor's reception/2c",
+    "grammar": "Mir ist schlecht uses the dative mir. Do not say Ich bin schlecht, which means I am bad."
+   },
+   {
+    "they_say": "Wie kann ich helfen?",
+    "your_goal": "report a cough and weakness",
+    "you_say": "Ich habe Husten und fühle mich schwach.",
+    "they_reply": "",
+    "id": "Doctor's reception/2d",
+    "grammar": "sich fühlen is reflexive: Ich fühle mich. Husten takes no article here."
+   }
+  ],
+  [
+   {
+    "they_say": "Haben Sie Fieber?",
+    "your_goal": "say a little",
+    "you_say": "Ja, ein bisschen.",
+    "they_reply": "",
+    "id": "Doctor's reception/3a",
+    "grammar": "Haben Sie puts the verb first for a yes or no question. Fieber takes no article."
+   },
+   {
+    "they_say": "Nehmen Sie Medikamente?",
+    "your_goal": "say not at the moment",
+    "you_say": "Nein, zurzeit nicht.",
+    "they_reply": "",
+    "id": "Doctor's reception/3b",
+    "grammar": "zurzeit means at the moment. nehmen changes its vowel with er: er nimmt."
+   },
+   {
+    "they_say": "Haben Sie Allergien?",
+    "your_goal": "say not that you know",
+    "you_say": "Nein, soweit ich weiß nicht.",
+    "they_reply": "",
+    "id": "Doctor's reception/3c",
+    "grammar": "soweit sends the verb to the end: soweit ich weiß. wissen is irregular: ich weiß."
+   },
+   {
+    "they_say": "Haben Sie Ihre Versichertenkarte dabei?",
+    "your_goal": "hand it over",
+    "you_say": "Ja, hier ist sie.",
+    "they_reply": "",
+    "id": "Doctor's reception/3d",
+    "grammar": "sie refers to die Karte, so it is feminine."
+   }
+  ],
+  [
+   {
+    "they_say": "Ist es schlimmer geworden?",
+    "your_goal": "say a bit worse",
+    "you_say": "Ja, ein bisschen schlimmer.",
+    "they_reply": "",
+    "id": "Doctor's reception/4a",
+    "grammar": "Ist es schlimmer geworden is the past of werden with sein. schlimmer is the comparative."
+   },
+   {
+    "they_say": "Konnten Sie gut schlafen?",
+    "your_goal": "say not really",
+    "you_say": "Nein, nicht besonders gut.",
+    "they_reply": "",
+    "id": "Doctor's reception/4b",
+    "grammar": "konnten is the past of können. schlafen goes to the end."
+   },
+   {
+    "they_say": "Sind Sie gegen Grippe geimpft?",
+    "your_goal": "say not this year",
+    "you_say": "Nein, dieses Jahr nicht.",
+    "they_reply": "",
+    "id": "Doctor's reception/4c",
+    "grammar": "gegen takes the accusative. geimpft is the past participle after sind."
+   },
+   {
+    "they_say": "Haben Sie heute schon etwas gegessen?",
+    "your_goal": "say just some bread",
+    "you_say": "Nur ein bisschen Brot.",
+    "they_reply": "",
+    "id": "Doctor's reception/4d",
+    "grammar": "etwas gegessen: haben ... gegessen is the spoken past of essen."
+   }
+  ],
+  [
+   {
+    "they_say": "Wann sind Sie geboren?",
+    "your_goal": "give your birth date",
+    "you_say": "Am dritten Mai neunzehnhundertneunzig.",
+    "they_reply": "",
+    "id": "Doctor's reception/5a",
+    "grammar": "Dates use am + ordinal with -en: am dritten Mai."
+   },
+   {
+    "they_say": "Sind Sie gesetzlich oder privat versichert?",
+    "your_goal": "say statutory",
+    "you_say": "Ich bin gesetzlich versichert.",
+    "they_reply": "",
+    "id": "Doctor's reception/5b",
+    "grammar": "gesetzlich and privat describe the two kinds of insurance and take no ending after the verb."
+   },
+   {
+    "they_say": "Wie ist Ihre Telefonnummer?",
+    "your_goal": "offer to write it down",
+    "you_say": "Darf ich sie aufschreiben?",
+    "they_reply": "Ja, gern.",
+    "id": "Doctor's reception/5c",
+    "grammar": "dürfen asks permission: Darf ich. The second verb aufschreiben goes to the end."
+   },
+   {
+    "they_say": "Brauchen Sie eine Krankschreibung?",
+    "your_goal": "ask for one for work",
+    "you_say": "Ja, für meine Arbeit, bitte.",
+    "they_reply": "",
+    "id": "Doctor's reception/5d",
+    "grammar": "brauchen takes the accusative: eine Krankschreibung. für meine Arbeit is accusative."
+   }
+  ],
+  [
+   {
+    "they_say": "Bitte nehmen Sie im Wartezimmer Platz.",
+    "your_goal": "ask how long",
+    "you_say": "Danke. Wie lange dauert es ungefähr?",
+    "they_reply": "Etwa zwanzig Minuten.",
+    "id": "Doctor's reception/6a",
+    "grammar": "Platz nehmen means to take a seat. im Wartezimmer is dative for location."
+   },
+   {
+    "they_say": "Die Ärztin hat um elf Uhr Zeit.",
+    "your_goal": "say that works",
+    "you_say": "Das passt, danke.",
+    "they_reply": "",
+    "id": "Doctor's reception/6b",
+    "grammar": "um + clock time means at. die Ärztin is the female form of der Arzt."
+   },
+   {
+    "they_say": "Füllen Sie bitte dieses Formular aus.",
+    "your_goal": "ask for help",
+    "you_say": "Können Sie mir dabei helfen?",
+    "they_reply": "Ja, natürlich.",
+    "id": "Doctor's reception/6c",
+    "grammar": "Separable verb ausfüllen: Füllen Sie ... aus. helfen takes the dative mir."
+   },
+   {
+    "they_say": "Es kann etwas dauern.",
+    "your_goal": "say you'll wait",
+    "you_say": "Kein Problem, ich warte.",
+    "they_reply": "",
+    "id": "Doctor's reception/6d",
+    "grammar": "es kann + infinitive at the end means it may."
+   }
+  ]
+ ],
+ "Town registration": [
+  [
+   {
+    "they_say": "Guten Tag. Nummer zweiundvierzig?",
+    "your_goal": "say that's you",
+    "you_say": "Ja, das bin ich.",
+    "they_reply": "",
+    "id": "Town registration/1a",
+    "grammar": "das bin ich means that is me. The verb agrees with ich."
+   },
+   {
+    "they_say": "Guten Morgen. Nehmen Sie bitte Platz.",
+    "your_goal": "thank them",
+    "you_say": "Danke schön.",
+    "they_reply": "",
+    "id": "Town registration/1b",
+    "grammar": "nehmen Sie is the polite imperative: verb first, then Sie."
+   },
+   {
+    "they_say": "Hallo. Haben Sie einen Termin?",
+    "your_goal": "say yes, at ten",
+    "you_say": "Ja, um zehn Uhr.",
+    "they_reply": "",
+    "id": "Town registration/1c",
+    "grammar": "um zehn Uhr means at ten. Termin is masculine: einen Termin."
+   },
+   {
+    "they_say": "Der Nächste, bitte!",
+    "your_goal": "greet them",
+    "you_say": "Guten Tag.",
+    "they_reply": "",
+    "id": "Town registration/1d",
+    "grammar": "der Nächste is an adjective used as a noun for the next person."
+   }
+  ],
+  [
+   {
+    "they_say": "Was möchten Sie erledigen?",
+    "your_goal": "say you want to register",
+    "you_say": "Ich möchte mich anmelden.",
+    "they_reply": "",
+    "id": "Town registration/2a",
+    "grammar": "sich anmelden is reflexive: Ich möchte mich anmelden. The infinitive goes last."
+   },
+   {
+    "they_say": "Wie kann ich helfen?",
+    "your_goal": "say you've moved",
+    "you_say": "Ich bin umgezogen und möchte mich anmelden.",
+    "they_reply": "",
+    "id": "Town registration/2b",
+    "grammar": "umziehen uses sein in the past: Ich bin umgezogen."
+   },
+   {
+    "they_say": "Worum geht es?",
+    "your_goal": "say it's your registration",
+    "you_say": "Es geht um meine Anmeldung.",
+    "they_reply": "",
+    "id": "Town registration/2c",
+    "grammar": "es geht um + accusative: um meine Anmeldung."
+   },
+   {
+    "they_say": "Was kann ich für Sie tun?",
+    "your_goal": "register a new address",
+    "you_say": "Ich möchte meine neue Adresse anmelden.",
+    "they_reply": "",
+    "id": "Town registration/2d",
+    "grammar": "meine neue Adresse: after meine, a feminine adjective ends in -e."
+   }
+  ],
+  [
+   {
+    "they_say": "Haben Sie Ihren Pass dabei?",
+    "your_goal": "hand it over",
+    "you_say": "Ja, hier bitte.",
+    "they_reply": "",
+    "id": "Town registration/3a",
+    "grammar": "Ihren Pass is accusative masculine: Ihr becomes Ihren."
+   },
+   {
+    "they_say": "Seit wann wohnen Sie dort?",
+    "your_goal": "say for two weeks",
+    "you_say": "Seit zwei Wochen.",
+    "they_reply": "",
+    "id": "Town registration/3b",
+    "grammar": "seit + dative: seit zwei Wochen. German uses the present: wohnen Sie."
+   },
+   {
+    "they_say": "Haben Sie die Wohnungsgeberbestätigung?",
+    "your_goal": "hand over the landlord's form",
+    "you_say": "Ja, hier ist sie.",
+    "they_reply": "",
+    "id": "Town registration/3c",
+    "grammar": "die Wohnungsgeberbestätigung is one compound noun. The last part, die Bestätigung, gives the gender."
+   },
+   {
+    "they_say": "Wie ist Ihre Adresse?",
+    "your_goal": "give your address",
+    "you_say": "Gartenstraße fünf.",
+    "they_reply": "",
+    "id": "Town registration/3d",
+    "grammar": "German house numbers come after the street name."
+   }
+  ],
+  [
+   {
+    "they_say": "Sind Sie verheiratet?",
+    "your_goal": "say you're single",
+    "you_say": "Nein, ich bin ledig.",
+    "they_reply": "",
+    "id": "Town registration/4a",
+    "grammar": "verheiratet and ledig take no ending after sein."
+   },
+   {
+    "they_say": "Wann sind Sie geboren?",
+    "your_goal": "give your birth date",
+    "you_say": "Am dritten Mai neunzehnhundertneunzig.",
+    "they_reply": "",
+    "id": "Town registration/4b",
+    "grammar": "wann asks when. geboren sein is used in the present: Wann sind Sie geboren?"
+   },
+   {
+    "they_say": "Woher kommen Sie?",
+    "your_goal": "say India",
+    "you_say": "Ich komme aus Indien.",
+    "they_reply": "",
+    "id": "Town registration/4c",
+    "grammar": "woher means from where. aus + country: aus Indien."
+   },
+   {
+    "they_say": "Wohnen Sie allein?",
+    "your_goal": "say with a male flatmate",
+    "you_say": "Nein, mit einem Mitbewohner.",
+    "they_reply": "",
+    "id": "Town registration/4d",
+    "grammar": "mit takes the dative: mit einem Mitbewohner."
+   }
+  ],
+  [
+   {
+    "they_say": "Können Sie Ihren Nachnamen buchstabieren?",
+    "your_goal": "spell Rao",
+    "you_say": "Ja: R, A, O.",
+    "they_reply": "",
+    "id": "Town registration/5a",
+    "grammar": "buchstabieren is at the end after können. Ihren Nachnamen is accusative; Name adds -n."
+   },
+   {
+    "they_say": "Hier fehlt noch etwas.",
+    "your_goal": "ask what's missing",
+    "you_say": "Was fehlt denn?",
+    "they_reply": "Nur das Datum.",
+    "id": "Town registration/5b",
+    "grammar": "fehlen means to be missing: Was fehlt? nur das Datum answers it."
+   },
+   {
+    "they_say": "Einen Moment, der Computer ist heute langsam.",
+    "your_goal": "say no problem",
+    "you_say": "Kein Problem.",
+    "they_reply": "",
+    "id": "Town registration/5c",
+    "grammar": "der Computer ist langsam: adjectives after sein take no ending."
+   },
+   {
+    "they_say": "Brauchen Sie eine Kopie?",
+    "your_goal": "say yes",
+    "you_say": "Ja, eine Kopie, bitte.",
+    "they_reply": "",
+    "id": "Town registration/5d",
+    "grammar": "eine Kopie is the object of brauchen. die Kopie is feminine."
+   }
+  ],
+  [
+   {
+    "they_say": "Unterschreiben Sie bitte hier.",
+    "your_goal": "ask where exactly",
+    "you_say": "Wo genau, bitte?",
+    "they_reply": "Hier unten, bitte.",
+    "id": "Town registration/6a",
+    "grammar": "Unterschreiben is the polite imperative: verb first, then Sie. wo asks where."
+   },
+   {
+    "they_say": "Alles ist in Ordnung.",
+    "your_goal": "thank them for helping",
+    "you_say": "Vielen Dank für Ihre Hilfe.",
+    "they_reply": "",
+    "id": "Town registration/6b",
+    "grammar": "in Ordnung means fine. für + accusative: für Ihre Hilfe."
+   },
+   {
+    "they_say": "Prüfen Sie bitte Ihre Daten.",
+    "your_goal": "confirm they're right",
+    "you_say": "Ja, alles stimmt.",
+    "they_reply": "",
+    "id": "Town registration/6c",
+    "grammar": "Daten is plural, so Ihre Daten and alles stimmt means it is all correct."
+   },
+   {
+    "they_say": "Haben Sie noch Fragen?",
+    "your_goal": "say not right now",
+    "you_say": "Nein, im Moment nicht. Danke.",
+    "they_reply": "",
+    "id": "Town registration/6d",
+    "grammar": "Fragen is the plural of die Frage. im Moment means right now."
+   }
+  ]
+ ],
+ "Flat viewing": [
+  [
+   {
+    "they_say": "Hallo! Sind Sie wegen der Wohnung hier?",
+    "your_goal": "confirm",
+    "you_say": "Ja, genau.",
+    "they_reply": "",
+    "id": "Flat viewing/1a",
+    "grammar": "wegen usually takes the genitive: wegen der Wohnung."
+   },
+   {
+    "they_say": "Guten Tag, ich bin Herr Becker.",
+    "your_goal": "introduce yourself",
+    "you_say": "Freut mich, ich bin Sam Rao.",
+    "they_reply": "",
+    "id": "Flat viewing/1b",
+    "grammar": "sich freuen: Freut mich is short for Es freut mich."
+   },
+   {
+    "they_say": "Schön, dass Sie da sind. Haben Sie gut hergefunden?",
+    "your_goal": "say it was easy",
+    "you_say": "Ja, ohne Probleme.",
+    "they_reply": "",
+    "id": "Flat viewing/1c",
+    "grammar": "schön, dass sends the verb to the end: dass Sie da sind."
+   },
+   {
+    "they_say": "Kommen Sie rein!",
+    "your_goal": "thank them",
+    "you_say": "Danke schön.",
+    "they_reply": "",
+    "id": "Flat viewing/1d",
+    "grammar": "reinkommen is separable and spoken: Kommen Sie rein."
+   }
+  ],
+  [
+   {
+    "they_say": "Das ist das Wohnzimmer.",
+    "your_goal": "say it's nice and bright",
+    "you_say": "Oh, es ist schön hell.",
+    "they_reply": "Ja, die Fenster gehen nach Süden.",
+    "id": "Flat viewing/2a",
+    "grammar": "das Wohnzimmer is neuter. es refers back to it in Es ist schön hell."
+   },
+   {
+    "they_say": "Hier ist die Küche.",
+    "your_goal": "ask about the fridge",
+    "you_say": "Ist der Kühlschrank dabei?",
+    "they_reply": "Ja, der bleibt hier.",
+    "id": "Flat viewing/2b",
+    "grammar": "der Kühlschrank is masculine, so the answer calls it der."
+   },
+   {
+    "they_say": "Und das ist das Bad.",
+    "your_goal": "ask about a washing machine",
+    "you_say": "Gibt es auch eine Waschmaschine?",
+    "they_reply": "Ja, im Keller.",
+    "id": "Flat viewing/2c",
+    "grammar": "es gibt + accusative means there is. eine Waschmaschine is feminine. im Keller is dative."
+   },
+   {
+    "they_say": "Die Wohnung hat zwei Zimmer.",
+    "your_goal": "ask how big it is",
+    "you_say": "Wie groß ist die Wohnung?",
+    "they_reply": "Ungefähr fünfzig Quadratmeter.",
+    "id": "Flat viewing/2d",
+    "grammar": "wie groß asks how big. zwei Zimmer: Zimmer is the same in the plural."
+   }
+  ],
+  [
+   {
+    "they_say": "Haben Sie noch Fragen?",
+    "your_goal": "ask the rent",
+    "you_say": "Wie hoch ist die Miete?",
+    "they_reply": "Siebenhundert Euro kalt.",
+    "id": "Flat viewing/3a",
+    "grammar": "wie hoch asks how much for rent. die Miete is feminine."
+   },
+   {
+    "they_say": "Was möchten Sie noch wissen?",
+    "your_goal": "ask if bills are included",
+    "you_say": "Sind die Nebenkosten inklusive?",
+    "they_reply": "Nein, die kommen noch dazu.",
+    "id": "Flat viewing/3b",
+    "grammar": "inklusive takes no ending after sind. dazu kommen means to be added."
+   },
+   {
+    "they_say": "Fragen Sie ruhig.",
+    "your_goal": "ask about the deposit",
+    "you_say": "Wie hoch ist die Kaution?",
+    "they_reply": "Zwei Monatsmieten.",
+    "id": "Flat viewing/3c",
+    "grammar": "die Kaution is feminine. Monatsmieten is a plural compound."
+   },
+   {
+    "they_say": "Ist so weit alles klar?",
+    "your_goal": "ask when it's free",
+    "you_say": "Ab wann ist die Wohnung frei?",
+    "they_reply": "Ab dem ersten Februar.",
+    "id": "Flat viewing/3d",
+    "grammar": "ab + dative means from: ab dem ersten Februar."
+   }
+  ],
+  [
+   {
+    "they_say": "Was machen Sie beruflich?",
+    "your_goal": "say you work in IT",
+    "you_say": "Ich arbeite in der IT.",
+    "they_reply": "",
+    "id": "Flat viewing/4a",
+    "grammar": "Ich arbeite in der IT: in + dative for the field you work in."
+   },
+   {
+    "they_say": "Wie viele Personen ziehen ein?",
+    "your_goal": "say just you",
+    "you_say": "Nur ich.",
+    "they_reply": "",
+    "id": "Flat viewing/4b",
+    "grammar": "viele Personen is plural, so ziehen ein. einziehen is separable."
+   },
+   {
+    "they_say": "Haben Sie Haustiere?",
+    "your_goal": "say none",
+    "you_say": "Nein, keine Haustiere.",
+    "they_reply": "",
+    "id": "Flat viewing/4c",
+    "grammar": "keine negates plural nouns: keine Haustiere."
+   },
+   {
+    "they_say": "Rauchen Sie?",
+    "your_goal": "say you don't",
+    "you_say": "Nein, ich rauche nicht.",
+    "they_reply": "",
+    "id": "Flat viewing/4d",
+    "grammar": "nicht follows the verb to negate it: Ich rauche nicht."
+   }
+  ],
+  [
+   {
+    "they_say": "Der Aufzug ist leider kaputt.",
+    "your_goal": "ask since when",
+    "you_say": "Oh, seit wann?",
+    "they_reply": "Seit letzter Woche.",
+    "id": "Flat viewing/5a",
+    "grammar": "seit wann asks since when. seit + dative: seit letzter Woche."
+   },
+   {
+    "they_say": "Die Nachbarn sind sehr ruhig.",
+    "your_goal": "say that's good to know",
+    "you_say": "Das ist gut zu wissen.",
+    "they_reply": "",
+    "id": "Flat viewing/5b",
+    "grammar": "zu wissen: gut zu wissen means good to know."
+   },
+   {
+    "they_say": "Unten gibt es einen Fahrradkeller.",
+    "your_goal": "say you have a bike",
+    "you_say": "Super, ich habe ein Fahrrad.",
+    "they_reply": "",
+    "id": "Flat viewing/5c",
+    "grammar": "es gibt + accusative: einen Fahrradkeller. ich habe ein Fahrrad: neuter ein."
+   },
+   {
+    "they_say": "Möchten Sie noch den Balkon sehen?",
+    "your_goal": "say you'd love to",
+    "you_say": "Ja, sehr gern.",
+    "they_reply": "",
+    "id": "Flat viewing/5d",
+    "grammar": "den Balkon is accusative masculine. sehr gern means very gladly."
+   }
+  ],
+  [
+   {
+    "they_say": "Interessieren Sie sich für die Wohnung?",
+    "your_goal": "say yes and ask what's needed",
+    "you_say": "Ja, sehr. Was brauchen Sie von mir?",
+    "they_reply": "Eine Selbstauskunft, bitte.",
+    "id": "Flat viewing/6a",
+    "grammar": "sich interessieren für is reflexive: Interessieren Sie sich. brauchen Sie von mir: von takes the dative."
+   },
+   {
+    "they_say": "Es gibt noch andere Interessenten.",
+    "your_goal": "say you really want it",
+    "you_say": "Ich hätte die Wohnung wirklich gern.",
+    "they_reply": "Gut, ich notiere das.",
+    "id": "Flat viewing/6b",
+    "grammar": "Ich hätte gern is polite would like. die Wohnung stays die in the accusative."
+   },
+   {
+    "they_say": "Möchten Sie es sich überlegen?",
+    "your_goal": "say you'll reply tomorrow",
+    "you_say": "Ja, ich melde mich morgen.",
+    "they_reply": "",
+    "id": "Flat viewing/6c",
+    "grammar": "sich etwas überlegen means to think it over. sich melden is reflexive: ich melde mich."
+   },
+   {
+    "they_say": "Schicken Sie mir bitte Ihre Unterlagen.",
+    "your_goal": "ask if by email",
+    "you_say": "Gern. Per E-Mail?",
+    "they_reply": "Ja, per E-Mail.",
+    "id": "Flat viewing/6d",
+    "grammar": "mir is dative: send to me. Unterlagen is plural."
+   }
+  ]
+ ],
+ "Bank": [
+  [
+   {
+    "they_say": "Guten Tag, willkommen!",
+    "your_goal": "greet them",
+    "you_say": "Guten Tag.",
+    "they_reply": "",
+    "id": "Bank/1a",
+    "grammar": "Guten Tag is accusative because it is short for I wish you a good day."
+   },
+   {
+    "they_say": "Hallo, kann ich Ihnen helfen?",
+    "your_goal": "say yes please",
+    "you_say": "Ja, bitte.",
+    "they_reply": "",
+    "id": "Bank/1b",
+    "grammar": "helfen takes the dative: Ihnen, not Sie."
+   },
+   {
+    "they_say": "Der Nächste, bitte.",
+    "your_goal": "say it's your turn",
+    "you_say": "Hallo, ich bin dran.",
+    "they_reply": "",
+    "id": "Bank/1c",
+    "grammar": "der Nächste means the next one. dran sein means to have your turn."
+   },
+   {
+    "they_say": "Guten Morgen! Mussten Sie lange warten?",
+    "your_goal": "say only briefly",
+    "you_say": "Nur kurz, kein Problem.",
+    "they_reply": "",
+    "id": "Bank/1d",
+    "grammar": "müssen becomes mussten in the past. warten goes to the end."
+   }
+  ],
+  [
+   {
+    "they_say": "Was kann ich für Sie tun?",
+    "your_goal": "open an account",
+    "you_say": "Ich möchte ein Konto eröffnen.",
+    "they_reply": "",
+    "id": "Bank/2a",
+    "grammar": "das Konto is neuter: ein Konto. eröffnen goes last after möchte."
+   },
+   {
+    "they_say": "Worum geht es?",
+    "your_goal": "ask for a current account",
+    "you_say": "Ich brauche ein Girokonto.",
+    "they_reply": "",
+    "id": "Bank/2b",
+    "grammar": "das Girokonto is neuter, so ein Girokonto does not change."
+   },
+   {
+    "they_say": "Wie kann ich helfen?",
+    "your_goal": "say you're new here",
+    "you_say": "Ich bin neu hier und brauche ein Konto.",
+    "they_reply": "",
+    "id": "Bank/2c",
+    "grammar": "und joins two main clauses without changing the word order: ich bin ... und brauche."
+   },
+   {
+    "they_say": "Was führt Sie zu uns?",
+    "your_goal": "ask for a salary account",
+    "you_say": "Ich hätte gern ein Konto für mein Gehalt.",
+    "they_reply": "",
+    "id": "Bank/2d",
+    "grammar": "zu takes the dative: zu uns. für mein Gehalt is accusative."
+   }
+  ],
+  [
+   {
+    "they_say": "Haben Sie einen Ausweis dabei?",
+    "your_goal": "offer your passport",
+    "you_say": "Ja, meinen Reisepass.",
+    "they_reply": "",
+    "id": "Bank/3a",
+    "grammar": "der Ausweis and der Reisepass are masculine: einen, meinen in the accusative."
+   },
+   {
+    "they_say": "Sind Sie in Deutschland gemeldet?",
+    "your_goal": "say for two weeks",
+    "you_say": "Ja, seit zwei Wochen.",
+    "they_reply": "",
+    "id": "Bank/3b",
+    "grammar": "gemeldet sein means to be registered. seit zwei Wochen uses the dative."
+   },
+   {
+    "they_say": "Was machen Sie beruflich?",
+    "your_goal": "say you work in IT",
+    "you_say": "Ich arbeite in der IT.",
+    "they_reply": "",
+    "id": "Bank/3c",
+    "grammar": "Ich arbeite in der IT: in + dative for the field you work in."
+   },
+   {
+    "they_say": "Möchten Sie Online-Banking?",
+    "your_goal": "say yes please",
+    "you_say": "Ja, gern.",
+    "they_reply": "",
+    "id": "Bank/3d",
+    "grammar": "das Online-Banking takes no article here."
+   }
+  ],
+  [
+   {
+    "they_say": "Wie ist Ihre Adresse?",
+    "your_goal": "give your address",
+    "you_say": "Gartenstraße fünf.",
+    "they_reply": "",
+    "id": "Bank/4a",
+    "grammar": "Ihre Adresse is the thing asked for. The answer can be just the street and number."
+   },
+   {
+    "they_say": "Haben Sie eine Handynummer?",
+    "your_goal": "offer to write it down",
+    "you_say": "Ja, ich schreibe sie Ihnen auf.",
+    "they_reply": "",
+    "id": "Bank/4b",
+    "grammar": "The separable verb aufschreiben splits: Ich schreibe sie Ihnen auf. Ihnen is dative."
+   },
+   {
+    "they_say": "Haben Sie schon ein Konto in Deutschland?",
+    "your_goal": "say it's your first",
+    "you_say": "Nein, das ist mein erstes.",
+    "they_reply": "",
+    "id": "Bank/4c",
+    "grammar": "das ist mein erstes: the ending -es stands for das Konto."
+   },
+   {
+    "they_say": "Wann bekommen Sie Ihr Gehalt?",
+    "your_goal": "say end of the month",
+    "you_say": "Am Monatsende.",
+    "they_reply": "",
+    "id": "Bank/4d",
+    "grammar": "am Monatsende means at the end of the month. am is an + dem."
+   }
+  ],
+  [
+   {
+    "they_say": "Möchten Sie auch eine Kreditkarte?",
+    "your_goal": "say not now",
+    "you_say": "Nein, im Moment nicht.",
+    "they_reply": "",
+    "id": "Bank/5a",
+    "grammar": "die Kreditkarte is feminine: eine Kreditkarte."
+   },
+   {
+    "they_say": "Die PIN kommt in einem extra Brief.",
+    "your_goal": "check there are two letters",
+    "you_say": "Also zwei Briefe?",
+    "they_reply": "Genau.",
+    "id": "Bank/5b",
+    "grammar": "in einem extra Brief is dative after in for location. zwei Briefe is plural."
+   },
+   {
+    "they_say": "Einen Moment, ich kopiere Ihren Ausweis.",
+    "your_goal": "say of course",
+    "you_say": "Ja, natürlich.",
+    "they_reply": "",
+    "id": "Bank/5c",
+    "grammar": "Ihren Ausweis is accusative masculine."
+   },
+   {
+    "they_say": "Möchten Sie die Kontoauszüge online?",
+    "your_goal": "say that'd be good",
+    "you_say": "Ja, das wäre gut.",
+    "they_reply": "",
+    "id": "Bank/5d",
+    "grammar": "die Kontoauszüge is plural. wäre is the polite would be."
+   }
+  ],
+  [
+   {
+    "they_say": "Die Karte kommt per Post.",
+    "your_goal": "ask when",
+    "you_say": "Wann ungefähr?",
+    "they_reply": "In etwa einer Woche.",
+    "id": "Bank/6a",
+    "grammar": "per Post takes no article. in etwa means in about."
+   },
+   {
+    "they_say": "Unterschreiben Sie bitte hier.",
+    "your_goal": "ask to read it first",
+    "you_say": "Kann ich das vorher lesen?",
+    "they_reply": "Ja, natürlich.",
+    "id": "Bank/6b",
+    "grammar": "unterschreiben is not separable. vorher means beforehand; kann ... lesen puts the infinitive last."
+   },
+   {
+    "they_say": "Haben Sie noch Fragen?",
+    "your_goal": "ask the monthly fee",
+    "you_say": "Was kostet das Konto pro Monat?",
+    "they_reply": "Das steht hier in der Übersicht.",
+    "id": "Bank/6c",
+    "grammar": "pro Monat means per month. steht means it is written."
+   },
+   {
+    "they_say": "Dann sind wir fast fertig.",
+    "your_goal": "thank them",
+    "you_say": "Super, vielen Dank.",
+    "they_reply": "",
+    "id": "Bank/6d",
+    "grammar": "sind wir: after Dann, the verb comes before the subject."
+   }
+  ]
+ ],
+ "Directions": [
+  [
+   {
+    "they_say": "Hallo, kann ich helfen?",
+    "your_goal": "say you're looking for the station",
+    "you_say": "Ja, ich suche den Bahnhof.",
+    "they_reply": "Kein Problem.",
+    "grammar": "suchen takes the accusative: der Bahnhof becomes den Bahnhof.",
+    "id": "Directions/1a"
+   },
+   {
+    "they_say": "Ja, bitte?",
+    "your_goal": "ask if they can help you",
+    "you_say": "Entschuldigung, können Sie mir helfen?",
+    "they_reply": "Ja, gern.",
+    "grammar": "helfen takes the dative, so it is mir, not mich.",
+    "id": "Directions/1b"
+   },
+   {
+    "they_say": "Suchen Sie etwas?",
+    "your_goal": "say you're looking for a pharmacy",
+    "you_say": "Ja, ich suche eine Apotheke.",
+    "they_reply": "Ach so.",
+    "grammar": "die Apotheke stays eine in the accusative.",
+    "id": "Directions/1c"
+   },
+   {
+    "they_say": "Kennen Sie sich hier nicht aus?",
+    "your_goal": "say you're new here",
+    "you_say": "Nein, ich bin neu hier.",
+    "they_reply": "Kein Problem.",
+    "grammar": "A question with nicht is answered Nein if you agree that you don't.",
+    "id": "Directions/1d"
+   }
+  ],
+  [
+   {
+    "they_say": "Wohin möchten Sie?",
+    "your_goal": "say you want to go to the town hall",
+    "you_say": "Ich möchte zum Rathaus.",
+    "they_reply": "",
+    "grammar": "zum is zu plus dem. With möchte you can leave out the verb gehen.",
+    "id": "Directions/2a"
+   },
+   {
+    "they_say": "Wo wollen Sie hin?",
+    "your_goal": "say you need the post office",
+    "you_say": "Ich muss zur Post.",
+    "they_reply": "",
+    "grammar": "zur is zu plus der, used with die words.",
+    "id": "Directions/2b"
+   },
+   {
+    "they_say": "Was suchen Sie denn?",
+    "your_goal": "ask where the supermarket is",
+    "you_say": "Wo ist der Supermarkt?",
+    "they_reply": "",
+    "grammar": "In a question with wo, the verb comes second.",
+    "id": "Directions/2c"
+   },
+   {
+    "they_say": "Kann ich Ihnen den Weg zeigen?",
+    "your_goal": "accept and say where you need to go",
+    "you_say": "Ja, bitte. Zur Volkshochschule.",
+    "they_reply": "",
+    "grammar": "zeigen takes a dative person (Ihnen) and an accusative thing (den Weg).",
+    "id": "Directions/2d"
+   }
+  ],
+  [
+   {
+    "they_say": "Gehen Sie geradeaus und dann links.",
+    "your_goal": "check: straight ahead, then left",
+    "you_say": "Geradeaus und dann links?",
+    "they_reply": "Ja, genau.",
+    "grammar": "Repeating directions as a question is a quick way to check them.",
+    "id": "Directions/3a"
+   },
+   {
+    "they_say": "Das ist die zweite Straße rechts.",
+    "your_goal": "check you heard the second street",
+    "you_say": "Die zweite Straße rechts?",
+    "they_reply": "Richtig.",
+    "grammar": "zweite ends in -e after die.",
+    "id": "Directions/3b"
+   },
+   {
+    "they_say": "Nehmen Sie die U-Bahn, Linie drei.",
+    "your_goal": "ask which direction",
+    "you_say": "In welche Richtung?",
+    "they_reply": "Richtung Zentrum.",
+    "grammar": "in plus accusative shows movement towards: die Richtung, welche Richtung.",
+    "id": "Directions/3c"
+   },
+   {
+    "they_say": "Sie müssen an der Ampel rechts.",
+    "your_goal": "ask where the traffic light is",
+    "you_say": "Wo ist die Ampel?",
+    "they_reply": "Da vorne.",
+    "grammar": "an der Ampel is dative because it says where.",
+    "id": "Directions/3d"
+   }
+  ],
+  [
+   {
+    "they_say": "Es ist nicht weit.",
+    "your_goal": "ask how long it takes on foot",
+    "you_say": "Wie lange dauert es zu Fuß?",
+    "they_reply": "Etwa zehn Minuten.",
+    "grammar": "zu Fuß means on foot. dauern means to take time.",
+    "id": "Directions/4a"
+   },
+   {
+    "they_say": "Das ist ziemlich weit.",
+    "your_goal": "ask if a bus goes there",
+    "you_say": "Fährt da ein Bus hin?",
+    "they_reply": "Ja, die Linie fünf.",
+    "grammar": "hinfahren is separable: hin goes to the end.",
+    "id": "Directions/4b"
+   },
+   {
+    "they_say": "Sie können auch mit dem Bus fahren.",
+    "your_goal": "ask where the bus stop is",
+    "you_say": "Wo ist die Haltestelle?",
+    "they_reply": "Gleich um die Ecke.",
+    "grammar": "mit always takes the dative: mit dem Bus.",
+    "id": "Directions/4c"
+   },
+   {
+    "they_say": "Zu Fuß sind es zwanzig Minuten.",
+    "your_goal": "say you'd rather take the bus",
+    "you_say": "Dann nehme ich lieber den Bus.",
+    "they_reply": "Gute Idee.",
+    "grammar": "After dann the verb comes before ich.",
+    "id": "Directions/4d"
+   }
+  ],
+  [
+   {
+    "they_say": "Alles klar?",
+    "your_goal": "ask them to repeat it",
+    "you_say": "Können Sie das bitte wiederholen?",
+    "they_reply": "Klar.",
+    "grammar": "In a question with können, the main verb goes to the end.",
+    "id": "Directions/5a"
+   },
+   {
+    "they_say": "Haben Sie das verstanden?",
+    "your_goal": "say you didn't understand everything",
+    "you_say": "Ich habe nicht alles verstanden.",
+    "they_reply": "Kein Problem, noch mal.",
+    "grammar": "Perfect tense: habe in second place, verstanden at the end.",
+    "id": "Directions/5b"
+   },
+   {
+    "they_say": "Wissen Sie jetzt, wo das ist?",
+    "your_goal": "say yes, you understand now",
+    "you_say": "Ja, jetzt weiß ich, wo das ist.",
+    "they_reply": "Super.",
+    "grammar": "After the comma, wo sends the verb to the end.",
+    "id": "Directions/5c"
+   },
+   {
+    "they_say": "Soll ich es aufschreiben?",
+    "your_goal": "say yes, that would be kind",
+    "you_say": "Ja, das wäre nett.",
+    "they_reply": "Moment.",
+    "grammar": "das wäre nett is a polite way to accept an offer.",
+    "id": "Directions/5d"
+   }
+  ],
+  [
+   {
+    "they_say": "Gern geschehen.",
+    "your_goal": "wish them a nice day",
+    "you_say": "Schönen Tag noch!",
+    "they_reply": "Danke, ebenfalls.",
+    "grammar": "schönen is accusative because Ich wünsche Ihnen einen is left unsaid.",
+    "id": "Directions/6a"
+   },
+   {
+    "they_say": "Viel Erfolg!",
+    "your_goal": "thank them",
+    "you_say": "Danke schön!",
+    "they_reply": "Bitte.",
+    "grammar": "Danke schön is a warmer Danke.",
+    "id": "Directions/6b"
+   },
+   {
+    "they_say": "Da sind Sie bestimmt schnell.",
+    "your_goal": "thank them for the help",
+    "you_say": "Vielen Dank für Ihre Hilfe.",
+    "they_reply": "Gern.",
+    "grammar": "für takes the accusative: die Hilfe, Ihre Hilfe.",
+    "id": "Directions/6c"
+   },
+   {
+    "they_say": "Bis dann!",
+    "your_goal": "say goodbye casually",
+    "you_say": "Tschüss!",
+    "they_reply": "Tschüss!",
+    "grammar": "Tschüss is the everyday goodbye.",
+    "id": "Directions/6d"
+   }
+  ]
+ ],
+ "Shopping": [
+  [
+   {
+    "they_say": "Kann ich Ihnen helfen?",
+    "your_goal": "say you're just looking",
+    "you_say": "Nein danke, ich schaue nur.",
+    "they_reply": "Gern.",
+    "grammar": "nur means only or just.",
+    "id": "Shopping/1a"
+   },
+   {
+    "they_say": "Suchen Sie etwas Bestimmtes?",
+    "your_goal": "say you're looking for a jacket",
+    "you_say": "Ja, ich suche eine Jacke.",
+    "they_reply": "Die sind da hinten.",
+    "grammar": "die Jacke stays eine in the accusative.",
+    "id": "Shopping/1b"
+   },
+   {
+    "they_say": "Hallo, was darf es sein?",
+    "your_goal": "ask for a kilo of apples",
+    "you_say": "Ein Kilo Äpfel, bitte.",
+    "they_reply": "Sehr gern.",
+    "grammar": "No word for of: ein Kilo Äpfel.",
+    "id": "Shopping/1c"
+   },
+   {
+    "they_say": "Brauchen Sie Hilfe?",
+    "your_goal": "ask where the milk is",
+    "you_say": "Ja, wo ist die Milch?",
+    "they_reply": "Im Kühlregal.",
+    "grammar": "im is in plus dem.",
+    "id": "Shopping/1d"
+   }
+  ],
+  [
+   {
+    "they_say": "Welche Größe haben Sie?",
+    "your_goal": "say you're size M",
+    "you_say": "Ich habe Größe M.",
+    "they_reply": "",
+    "grammar": "German leaves out the article before Größe here.",
+    "id": "Shopping/2a"
+   },
+   {
+    "they_say": "Welche Farbe möchten Sie?",
+    "your_goal": "say you'd like black",
+    "you_say": "Lieber in Schwarz.",
+    "they_reply": "",
+    "grammar": "lieber means rather or preferably.",
+    "id": "Shopping/2b"
+   },
+   {
+    "they_say": "Möchten Sie noch etwas?",
+    "your_goal": "say you also need eggs",
+    "you_say": "Ja, ich brauche noch Eier.",
+    "they_reply": "",
+    "grammar": "noch means in addition here.",
+    "id": "Shopping/2c"
+   },
+   {
+    "they_say": "Wie viel brauchen Sie?",
+    "your_goal": "say half a kilo is enough",
+    "you_say": "Ein halbes Kilo reicht.",
+    "they_reply": "",
+    "grammar": "das Kilo is neuter, so halbes ends in -es after ein.",
+    "id": "Shopping/2d"
+   }
+  ],
+  [
+   {
+    "they_say": "Die ist gerade im Angebot.",
+    "your_goal": "ask how much it costs",
+    "you_say": "Was kostet die?",
+    "they_reply": "Dreißig Euro.",
+    "grammar": "die stands for die Jacke.",
+    "id": "Shopping/3a"
+   },
+   {
+    "they_say": "Möchten Sie sie anprobieren?",
+    "your_goal": "ask where the changing room is",
+    "you_say": "Ja, wo ist die Umkleide?",
+    "they_reply": "Hier links.",
+    "grammar": "anprobieren is separable but stays together at the end after möchten.",
+    "id": "Shopping/3b"
+   },
+   {
+    "they_say": "Das haben wir leider nicht mehr.",
+    "your_goal": "ask when it comes in again",
+    "you_say": "Wann kommt das wieder rein?",
+    "they_reply": "Nächste Woche.",
+    "grammar": "reinkommen is separable: rein goes to the end.",
+    "id": "Shopping/3c"
+   },
+   {
+    "they_say": "Die andere ist etwas teurer.",
+    "your_goal": "say that's too expensive for you",
+    "you_say": "Das ist mir zu teuer.",
+    "they_reply": "Verstehe.",
+    "grammar": "mir shows who finds it too expensive.",
+    "id": "Shopping/3d"
+   }
+  ],
+  [
+   {
+    "they_say": "Und, passt es?",
+    "your_goal": "say it's too small",
+    "you_say": "Es ist leider zu klein.",
+    "they_reply": "Ich hole eine größere.",
+    "grammar": "passen means to fit. zu klein means too small.",
+    "id": "Shopping/4a"
+   },
+   {
+    "they_say": "Gefällt es Ihnen?",
+    "your_goal": "say you like it",
+    "you_say": "Ja, es gefällt mir gut.",
+    "they_reply": "Schön.",
+    "grammar": "gefallen works backwards: it pleases me, with mir.",
+    "id": "Shopping/4b"
+   },
+   {
+    "they_say": "Ist das alles?",
+    "your_goal": "say that's everything",
+    "you_say": "Ja, das ist alles.",
+    "they_reply": "Gut.",
+    "grammar": "alles means everything.",
+    "id": "Shopping/4c"
+   },
+   {
+    "they_say": "Sonst noch was?",
+    "your_goal": "say no thank you",
+    "you_say": "Nein danke, das war's.",
+    "they_reply": "Okay.",
+    "grammar": "das war's is short for das war es.",
+    "id": "Shopping/4d"
+   }
+  ],
+  [
+   {
+    "they_say": "Bar oder mit Karte?",
+    "your_goal": "say by card",
+    "you_say": "Mit Karte, bitte.",
+    "they_reply": "Bitte hier.",
+    "grammar": "die Karte: mit Karte has no article.",
+    "id": "Shopping/5a"
+   },
+   {
+    "they_say": "Brauchen Sie eine Tüte?",
+    "your_goal": "say you have a bag",
+    "you_say": "Nein, ich habe eine Tasche dabei.",
+    "they_reply": "Super.",
+    "grammar": "dabei haben means to have with you.",
+    "id": "Shopping/5b"
+   },
+   {
+    "they_say": "Sammeln Sie Punkte?",
+    "your_goal": "say you don't",
+    "you_say": "Nein, ich sammle keine.",
+    "they_reply": "Alles klar.",
+    "grammar": "keine negates a noun: keine Punkte.",
+    "id": "Shopping/5c"
+   },
+   {
+    "they_say": "Möchten Sie den Bon?",
+    "your_goal": "say yes please",
+    "you_say": "Ja, den nehme ich.",
+    "they_reply": "Hier bitte.",
+    "grammar": "den stands for den Bon and comes first for emphasis.",
+    "id": "Shopping/5d"
+   }
+  ],
+  [
+   {
+    "they_say": "Schönen Tag noch!",
+    "your_goal": "return the wish",
+    "you_say": "Danke, Ihnen auch.",
+    "they_reply": "",
+    "grammar": "Ihnen auch is dative: the same to you.",
+    "id": "Shopping/6a"
+   },
+   {
+    "they_say": "Schönes Wochenende!",
+    "your_goal": "return the wish",
+    "you_say": "Danke, gleichfalls.",
+    "they_reply": "",
+    "grammar": "gleichfalls means likewise.",
+    "id": "Shopping/6b"
+   },
+   {
+    "they_say": "Der Nächste, bitte!",
+    "your_goal": "say goodbye",
+    "you_say": "Auf Wiedersehen!",
+    "they_reply": "",
+    "grammar": "Auf Wiedersehen is the polite goodbye.",
+    "id": "Shopping/6c"
+   },
+   {
+    "they_say": "Bis zum nächsten Mal!",
+    "your_goal": "say see you",
+    "you_say": "Bis bald!",
+    "they_reply": "",
+    "grammar": "bis means until.",
+    "id": "Shopping/6d"
+   }
+  ]
+ ],
+ "Public transport": [
+  [
+   {
+    "they_say": "Guten Tag, bitte?",
+    "your_goal": "ask for a single ticket",
+    "you_say": "Eine Einzelfahrkarte, bitte.",
+    "they_reply": "Gern.",
+    "grammar": "die Fahrkarte makes it eine.",
+    "id": "Public transport/1a"
+   },
+   {
+    "they_say": "Was kann ich für Sie tun?",
+    "your_goal": "ask for a ticket to the centre",
+    "you_say": "Ich brauche eine Fahrkarte ins Zentrum.",
+    "they_reply": "Okay.",
+    "grammar": "ins is in plus das, showing where to.",
+    "id": "Public transport/1b"
+   },
+   {
+    "they_say": "Hallo, Sie wünschen?",
+    "your_goal": "ask about a monthly pass",
+    "you_say": "Gibt es eine Monatskarte?",
+    "they_reply": "Ja, natürlich.",
+    "grammar": "es gibt takes the accusative and means there is.",
+    "id": "Public transport/1c"
+   },
+   {
+    "they_say": "Ja, bitte schön?",
+    "your_goal": "ask how to get to the airport",
+    "you_say": "Wie komme ich zum Flughafen?",
+    "they_reply": "Mit der S-Bahn.",
+    "grammar": "zum is zu plus dem.",
+    "id": "Public transport/1d"
+   }
+  ],
+  [
+   {
+    "they_say": "Einfach oder hin und zurück?",
+    "your_goal": "say there and back",
+    "you_say": "Hin und zurück, bitte.",
+    "they_reply": "",
+    "grammar": "einfach means one way here.",
+    "id": "Public transport/2a"
+   },
+   {
+    "they_say": "Für wie viele Personen?",
+    "your_goal": "say just for you",
+    "you_say": "Nur für mich.",
+    "they_reply": "",
+    "grammar": "für takes the accusative: mich.",
+    "id": "Public transport/2b"
+   },
+   {
+    "they_say": "Wann möchten Sie fahren?",
+    "your_goal": "say tomorrow morning",
+    "you_say": "Morgen früh.",
+    "they_reply": "",
+    "grammar": "morgen früh means tomorrow early.",
+    "id": "Public transport/2c"
+   },
+   {
+    "they_say": "Haben Sie eine Ermäßigung?",
+    "your_goal": "say you have none",
+    "you_say": "Nein, ich habe keine.",
+    "they_reply": "",
+    "grammar": "keine stands for keine Ermäßigung.",
+    "id": "Public transport/2d"
+   }
+  ],
+  [
+   {
+    "they_say": "Die nächste Bahn kommt in fünf Minuten.",
+    "your_goal": "ask which platform",
+    "you_say": "Von welchem Gleis?",
+    "they_reply": "Gleis zwei.",
+    "grammar": "das Gleis in the dative: von welchem Gleis.",
+    "id": "Public transport/3a"
+   },
+   {
+    "they_say": "Sie müssen einmal umsteigen.",
+    "your_goal": "ask where to change",
+    "you_say": "Wo muss ich umsteigen?",
+    "they_reply": "Am Hauptbahnhof.",
+    "grammar": "umsteigen stays together at the end after muss.",
+    "id": "Public transport/3b"
+   },
+   {
+    "they_say": "Der Zug hat Verspätung.",
+    "your_goal": "ask how late it is",
+    "you_say": "Wie viel Verspätung?",
+    "they_reply": "Zwanzig Minuten.",
+    "grammar": "Verspätung haben means to be delayed.",
+    "id": "Public transport/3c"
+   },
+   {
+    "they_say": "Der Bus fällt heute aus.",
+    "your_goal": "ask when the next one comes",
+    "you_say": "Wann kommt der nächste?",
+    "they_reply": "Um halb neun.",
+    "grammar": "halb neun means half past eight.",
+    "id": "Public transport/3d"
+   }
+  ],
+  [
+   {
+    "they_say": "Die Fahrkarten, bitte!",
+    "your_goal": "say here you go",
+    "you_say": "Hier, bitte.",
+    "they_reply": "Danke.",
+    "grammar": "bitte also means here you are.",
+    "id": "Public transport/4a"
+   },
+   {
+    "they_say": "Sie haben nicht entwertet.",
+    "your_goal": "say you didn't know",
+    "you_say": "Das habe ich nicht gewusst.",
+    "they_reply": "Beim nächsten Mal bitte.",
+    "grammar": "Perfect tense of wissen: habe ... gewusst.",
+    "id": "Public transport/4b"
+   },
+   {
+    "they_say": "Ist der Platz frei?",
+    "your_goal": "say yes, it's free",
+    "you_say": "Ja, der ist frei.",
+    "they_reply": "Danke schön.",
+    "grammar": "der stands for der Platz.",
+    "id": "Public transport/4c"
+   },
+   {
+    "they_say": "Entschuldigung, darf ich mal durch?",
+    "your_goal": "let them through",
+    "you_say": "Ja, natürlich.",
+    "they_reply": "Danke.",
+    "grammar": "durch alone implies the verb gehen.",
+    "id": "Public transport/4d"
+   }
+  ],
+  [
+   {
+    "they_say": "Kann ich Ihnen noch helfen?",
+    "your_goal": "ask if this train goes to Cologne",
+    "you_say": "Fährt dieser Zug nach Köln?",
+    "they_reply": "Ja, direkt.",
+    "grammar": "nach is used for towns and countries.",
+    "id": "Public transport/5a"
+   },
+   {
+    "they_say": "Wo möchten Sie aussteigen?",
+    "your_goal": "say at the next stop",
+    "you_say": "An der nächsten Haltestelle.",
+    "they_reply": "Gut.",
+    "grammar": "an plus dative: der nächsten Haltestelle.",
+    "id": "Public transport/5b"
+   },
+   {
+    "they_say": "Sind Sie sicher, dass Sie hier richtig sind?",
+    "your_goal": "ask them to check your ticket",
+    "you_say": "Können Sie bitte mal schauen?",
+    "they_reply": "Ja, zeigen Sie mal.",
+    "grammar": "mal makes a request sound casual.",
+    "id": "Public transport/5c"
+   },
+   {
+    "they_say": "Wissen Sie, wo Sie raus müssen?",
+    "your_goal": "ask them to tell you when",
+    "you_say": "Können Sie mir Bescheid sagen?",
+    "they_reply": "Mache ich.",
+    "grammar": "Bescheid sagen means to let someone know.",
+    "id": "Public transport/5d"
+   }
+  ],
+  [
+   {
+    "they_say": "Gute Fahrt!",
+    "your_goal": "thank them",
+    "you_say": "Danke!",
+    "they_reply": "",
+    "grammar": "Gute Fahrt means have a good trip.",
+    "id": "Public transport/6a"
+   },
+   {
+    "they_say": "Schöne Reise!",
+    "your_goal": "thank them politely",
+    "you_say": "Vielen Dank!",
+    "they_reply": "",
+    "grammar": "die Reise: schöne ends in -e.",
+    "id": "Public transport/6b"
+   },
+   {
+    "they_say": "Gern geschehen.",
+    "your_goal": "say goodbye",
+    "you_say": "Tschüss!",
+    "they_reply": "",
+    "grammar": "Gern geschehen means you're welcome.",
+    "id": "Public transport/6c"
+   },
+   {
+    "they_say": "Nächster Halt: Hauptbahnhof.",
+    "your_goal": "tell your friend you get off here",
+    "you_say": "Hier steigen wir aus.",
+    "they_reply": "",
+    "grammar": "aussteigen is separable: aus goes to the end.",
+    "id": "Public transport/6d"
+   }
+  ]
+ ],
+ "Phone call": [
+  [
+   {
+    "they_say": "Praxis Weber, guten Morgen.",
+    "your_goal": "give your name",
+    "you_say": "Guten Morgen, hier ist Alex Rao.",
+    "they_reply": "Hallo!",
+    "grammar": "On the phone, hier ist gives your name.",
+    "id": "Phone call/1a"
+   },
+   {
+    "they_say": "Hausverwaltung Schulz, hallo?",
+    "your_goal": "say you're calling about the heating",
+    "you_say": "Ich rufe wegen der Heizung an.",
+    "they_reply": "Ja?",
+    "grammar": "anrufen is separable: an goes to the end. wegen takes the genitive: der Heizung.",
+    "id": "Phone call/1b"
+   },
+   {
+    "they_say": "Internetservice, was kann ich tun?",
+    "your_goal": "say your internet isn't working",
+    "you_say": "Mein Internet funktioniert nicht.",
+    "they_reply": "Oh, das tut mir leid.",
+    "grammar": "nicht comes after the verb it negates here.",
+    "id": "Phone call/1c"
+   },
+   {
+    "they_say": "Sprachschule Berger, hallo.",
+    "your_goal": "say you have a question about a course",
+    "you_say": "Ich habe eine Frage zu einem Kurs.",
+    "they_reply": "Gern.",
+    "grammar": "zu takes the dative: einem Kurs.",
+    "id": "Phone call/1d"
+   }
+  ],
+  [
+   {
+    "they_say": "Wie ist Ihr Name, bitte?",
+    "your_goal": "say you will spell it, then spell Rao",
+    "you_say": "Ich buchstabiere: R, A, O.",
+    "they_reply": "Danke.",
+    "grammar": "buchstabieren means to spell.",
+    "id": "Phone call/2a"
+   },
+   {
+    "they_say": "Haben Sie eine Kundennummer?",
+    "your_goal": "say you have to look for it",
+    "you_say": "Moment, ich muss sie suchen.",
+    "they_reply": "Kein Problem.",
+    "grammar": "sie stands for die Kundennummer.",
+    "id": "Phone call/2b"
+   },
+   {
+    "they_say": "Seit wann haben Sie das Problem?",
+    "your_goal": "say since yesterday",
+    "you_say": "Seit gestern.",
+    "they_reply": "Aha.",
+    "grammar": "seit means since or for, and takes the dative.",
+    "id": "Phone call/2c"
+   },
+   {
+    "they_say": "Sind Sie schon Kunde bei uns?",
+    "your_goal": "say you're not yet",
+    "you_say": "Nein, noch nicht.",
+    "they_reply": "Okay.",
+    "grammar": "noch nicht means not yet.",
+    "id": "Phone call/2d"
+   }
+  ],
+  [
+   {
+    "they_say": "Einen Moment, ich verbinde Sie.",
+    "your_goal": "say you'll wait",
+    "you_say": "Ja, ich warte.",
+    "they_reply": "",
+    "grammar": "German present tense also covers I'll wait.",
+    "id": "Phone call/3a"
+   },
+   {
+    "they_say": "Die Kollegin ist gerade nicht da.",
+    "your_goal": "ask when you can call again",
+    "you_say": "Wann kann ich wieder anrufen?",
+    "they_reply": "Ab zwei Uhr.",
+    "grammar": "anrufen stays together at the end after kann.",
+    "id": "Phone call/3b"
+   },
+   {
+    "they_say": "Die Leitung ist schlecht.",
+    "your_goal": "ask if they can hear you now",
+    "you_say": "Hören Sie mich jetzt?",
+    "they_reply": "Ja, besser.",
+    "grammar": "A yes-or-no question starts with the verb.",
+    "id": "Phone call/3c"
+   },
+   {
+    "they_say": "Worum geht es genau?",
+    "your_goal": "say you'd like an appointment",
+    "you_say": "Ich möchte einen Termin vereinbaren.",
+    "they_reply": "Gern.",
+    "grammar": "der Termin becomes einen in the accusative.",
+    "id": "Phone call/3d"
+   }
+  ],
+  [
+   {
+    "they_say": "Passt Ihnen Montag um zehn?",
+    "your_goal": "say you have to work then",
+    "you_say": "Da muss ich leider arbeiten.",
+    "they_reply": "Und Dienstag?",
+    "grammar": "passen takes the dative: Ihnen.",
+    "id": "Phone call/4a"
+   },
+   {
+    "they_say": "Wir können jemanden schicken.",
+    "your_goal": "ask what time",
+    "you_say": "Um wie viel Uhr?",
+    "they_reply": "Zwischen acht und zwölf.",
+    "grammar": "um is used for clock times.",
+    "id": "Phone call/4b"
+   },
+   {
+    "they_say": "Haben Sie den Router neu gestartet?",
+    "your_goal": "say you already did",
+    "you_say": "Ja, das habe ich schon gemacht.",
+    "they_reply": "Gut.",
+    "grammar": "Perfect tense: habe ... gemacht.",
+    "id": "Phone call/4c"
+   },
+   {
+    "they_say": "Können Sie uns eine E-Mail schreiben?",
+    "your_goal": "ask for the address",
+    "you_say": "Ja. Wie ist die Adresse?",
+    "they_reply": "Ich buchstabiere sie.",
+    "grammar": "die E-Mail and die Adresse are both feminine.",
+    "id": "Phone call/4d"
+   }
+  ],
+  [
+   {
+    "they_say": "Soll er Sie zurückrufen?",
+    "your_goal": "say yes please, and give the time",
+    "you_say": "Ja, bitte nach fünf Uhr.",
+    "they_reply": "Notiert.",
+    "grammar": "nach means after with times.",
+    "id": "Phone call/5a"
+   },
+   {
+    "they_say": "Ist Ihre Nummer noch dieselbe?",
+    "your_goal": "confirm it is",
+    "you_say": "Ja, die ist noch dieselbe.",
+    "they_reply": "Gut.",
+    "grammar": "dieselbe means the same one.",
+    "id": "Phone call/5b"
+   },
+   {
+    "they_say": "Ich schicke Ihnen eine Bestätigung.",
+    "your_goal": "say that's great",
+    "you_say": "Das ist super, danke.",
+    "they_reply": "Gern.",
+    "grammar": "Ihnen is dative: to you.",
+    "id": "Phone call/5c"
+   },
+   {
+    "they_say": "Brauchen Sie sonst noch etwas?",
+    "your_goal": "say that was all",
+    "you_say": "Nein, das war alles.",
+    "they_reply": "Schön.",
+    "grammar": "war is the past of ist.",
+    "id": "Phone call/5d"
+   }
+  ],
+  [
+   {
+    "they_say": "Dann bis Montag!",
+    "your_goal": "confirm and say goodbye",
+    "you_say": "Bis Montag. Tschüss!",
+    "they_reply": "Tschüss!",
+    "grammar": "bis plus a day means see you then.",
+    "id": "Phone call/6a"
+   },
+   {
+    "they_say": "Vielen Dank für Ihren Anruf.",
+    "your_goal": "thank them for the help",
+    "you_say": "Danke für Ihre Hilfe.",
+    "they_reply": "Gern.",
+    "grammar": "für takes the accusative: Ihre Hilfe.",
+    "id": "Phone call/6b"
+   },
+   {
+    "they_say": "Auf Wiederhören!",
+    "your_goal": "say the phone goodbye back",
+    "you_say": "Auf Wiederhören!",
+    "they_reply": "",
+    "grammar": "Wiederhören is used on the phone because you only hear each other.",
+    "id": "Phone call/6c"
+   },
+   {
+    "they_say": "Schönen Tag noch!",
+    "your_goal": "wish them the same",
+    "you_say": "Ihnen auch. Auf Wiederhören!",
+    "they_reply": "",
+    "grammar": "Ihnen auch means the same to you.",
+    "id": "Phone call/6d"
+   }
+  ]
+ ],
+ "Work": [
+  [
+   {
+    "they_say": "Guten Morgen! Sie sind neu, oder?",
+    "your_goal": "say yes, it's your first day",
+    "you_say": "Ja, heute ist mein erster Tag.",
+    "they_reply": "Willkommen!",
+    "grammar": "erster ends in -er after mein with a der word.",
+    "id": "Work/1a"
+   },
+   {
+    "they_say": "Hallo, ich bin Jana. Und du?",
+    "your_goal": "introduce yourself",
+    "you_say": "Ich bin Alex. Freut mich.",
+    "they_reply": "Mich auch.",
+    "grammar": "Freut mich is short for Es freut mich.",
+    "id": "Work/1b"
+   },
+   {
+    "they_say": "Wollen wir uns duzen?",
+    "your_goal": "agree happily",
+    "you_say": "Ja, gern.",
+    "they_reply": "Super.",
+    "grammar": "duzen means to say du to each other.",
+    "id": "Work/1c"
+   },
+   {
+    "they_say": "Na, wie läuft's?",
+    "your_goal": "say it's going well",
+    "you_say": "Ganz gut, danke.",
+    "they_reply": "Schön.",
+    "grammar": "wie läuft's is casual for how is it going.",
+    "id": "Work/1d"
+   }
+  ],
+  [
+   {
+    "they_say": "Was hast du vorher gemacht?",
+    "your_goal": "say you worked in an office",
+    "you_say": "Ich habe in einem Büro gearbeitet.",
+    "they_reply": "",
+    "grammar": "Perfect tense: habe in second place, gearbeitet at the end.",
+    "id": "Work/2a"
+   },
+   {
+    "they_say": "Woher kommst du?",
+    "your_goal": "say you come from India",
+    "you_say": "Ich komme aus Indien.",
+    "they_reply": "",
+    "grammar": "aus is used for the country you come from.",
+    "id": "Work/2b"
+   },
+   {
+    "they_say": "Seit wann bist du in Deutschland?",
+    "your_goal": "say for two months",
+    "you_say": "Seit zwei Monaten.",
+    "they_reply": "",
+    "grammar": "Plural dative adds -n: Monaten.",
+    "id": "Work/2c"
+   },
+   {
+    "they_say": "Warum lernst du Deutsch?",
+    "your_goal": "say because you work here",
+    "you_say": "Weil ich hier arbeite.",
+    "they_reply": "",
+    "grammar": "weil sends the verb to the end.",
+    "id": "Work/2d"
+   }
+  ],
+  [
+   {
+    "they_say": "Kannst du mir kurz helfen?",
+    "your_goal": "say yes, of course",
+    "you_say": "Ja klar, was brauchst du?",
+    "they_reply": "Nur eine Minute.",
+    "grammar": "klar is a casual yes.",
+    "id": "Work/3a"
+   },
+   {
+    "they_say": "Hast du die E-Mail gesehen?",
+    "your_goal": "say not yet",
+    "you_say": "Nein, noch nicht.",
+    "they_reply": "Schau mal rein.",
+    "grammar": "Perfect tense: hast ... gesehen.",
+    "id": "Work/3b"
+   },
+   {
+    "they_say": "Kommst du mit zum Meeting?",
+    "your_goal": "say you're coming in a moment",
+    "you_say": "Ja, ich komme gleich.",
+    "they_reply": "Okay.",
+    "grammar": "mitkommen is separable: mit goes away from the verb. zum is zu plus dem.",
+    "id": "Work/3c"
+   },
+   {
+    "they_say": "Ist der Bericht fertig?",
+    "your_goal": "say you need until tomorrow",
+    "you_say": "Ich brauche noch bis morgen.",
+    "they_reply": "Geht klar.",
+    "grammar": "bis morgen means until tomorrow.",
+    "id": "Work/3d"
+   }
+  ],
+  [
+   {
+    "they_say": "Hast du alles verstanden?",
+    "your_goal": "say you have a question",
+    "you_say": "Ich habe noch eine Frage.",
+    "they_reply": "Frag ruhig.",
+    "grammar": "noch here means one more thing remaining.",
+    "id": "Work/4a"
+   },
+   {
+    "they_say": "Kannst du morgen früher kommen?",
+    "your_goal": "say you can't because of a course",
+    "you_say": "Leider nicht, weil ich einen Kurs habe.",
+    "they_reply": "Verstehe.",
+    "grammar": "weil sends habe to the end.",
+    "id": "Work/4b"
+   },
+   {
+    "they_say": "Der Drucker geht nicht.",
+    "your_goal": "say you'll take a look",
+    "you_say": "Ich schaue mal.",
+    "they_reply": "Danke dir.",
+    "grammar": "mal softens it: I'll have a look.",
+    "id": "Work/4c"
+   },
+   {
+    "they_say": "Wir müssen den Termin verschieben.",
+    "your_goal": "ask until when",
+    "you_say": "Auf wann?",
+    "they_reply": "Auf Freitag.",
+    "grammar": "verschieben auf means to move to.",
+    "id": "Work/4d"
+   }
+  ],
+  [
+   {
+    "they_say": "Kommst du mit in die Kantine?",
+    "your_goal": "say you brought your own food",
+    "you_say": "Ich habe mein Essen dabei.",
+    "they_reply": "Dann setz dich zu uns.",
+    "grammar": "dabei haben means to have with you.",
+    "id": "Work/5a"
+   },
+   {
+    "they_say": "Möchtest du einen Kaffee?",
+    "your_goal": "accept with milk",
+    "you_say": "Ja, gern, mit Milch.",
+    "they_reply": "Kommt sofort.",
+    "grammar": "der Kaffee: einen in the accusative.",
+    "id": "Work/5b"
+   },
+   {
+    "they_say": "Was machst du am Wochenende?",
+    "your_goal": "say you have no plans yet",
+    "you_say": "Ich habe noch keine Pläne.",
+    "they_reply": "Ich auch nicht.",
+    "grammar": "keine Pläne is the plural negation.",
+    "id": "Work/5c"
+   },
+   {
+    "they_say": "Wie war dein erster Monat?",
+    "your_goal": "say it was stressful but good",
+    "you_say": "Stressig, aber gut.",
+    "they_reply": "Das glaube ich.",
+    "grammar": "aber joins without changing word order.",
+    "id": "Work/5d"
+   }
+  ],
+  [
+   {
+    "they_say": "Schönen Feierabend!",
+    "your_goal": "return the wish",
+    "you_say": "Danke, dir auch.",
+    "they_reply": "",
+    "grammar": "Feierabend is the end of the working day.",
+    "id": "Work/6a"
+   },
+   {
+    "they_say": "Ich bin dann mal weg.",
+    "your_goal": "say see you tomorrow",
+    "you_say": "Bis morgen!",
+    "they_reply": "",
+    "grammar": "weg means away or gone.",
+    "id": "Work/6b"
+   },
+   {
+    "they_say": "Mach's gut!",
+    "your_goal": "say the same back",
+    "you_say": "Du auch!",
+    "they_reply": "",
+    "grammar": "Mach's gut is casual for take care.",
+    "id": "Work/6c"
+   },
+   {
+    "they_say": "Wir sehen uns am Montag.",
+    "your_goal": "confirm",
+    "you_say": "Ja, bis Montag!",
+    "they_reply": "",
+    "grammar": "am is an plus dem, used with days.",
+    "id": "Work/6d"
+   }
+  ]
+ ]
+}

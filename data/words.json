@@ -1,0 +1,8230 @@
+[
+ {
+  "word": "Brot",
+  "type": "noun",
+  "article": "das",
+  "plural": "Brote",
+  "en": "bread",
+  "theme": "Food",
+  "id": "noun:Brot"
+ },
+ {
+  "word": "Brötchen",
+  "type": "noun",
+  "article": "das",
+  "plural": "Brötchen",
+  "en": "bread roll",
+  "theme": "Food",
+  "id": "noun:Brötchen"
+ },
+ {
+  "word": "Butter",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "butter",
+  "theme": "Food",
+  "id": "noun:Butter"
+ },
+ {
+  "word": "Käse",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "cheese",
+  "theme": "Food",
+  "id": "noun:Käse"
+ },
+ {
+  "word": "Wurst",
+  "type": "noun",
+  "article": "die",
+  "plural": "Würste",
+  "en": "sausage",
+  "theme": "Food",
+  "id": "noun:Wurst"
+ },
+ {
+  "word": "Schinken",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "ham",
+  "theme": "Food",
+  "id": "noun:Schinken"
+ },
+ {
+  "word": "Ei",
+  "type": "noun",
+  "article": "das",
+  "plural": "Eier",
+  "en": "egg",
+  "theme": "Food",
+  "id": "noun:Ei"
+ },
+ {
+  "word": "Milch",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "milk",
+  "theme": "Food",
+  "id": "noun:Milch"
+ },
+ {
+  "word": "Joghurt",
+  "type": "noun",
+  "article": "der",
+  "plural": "Joghurts",
+  "en": "yoghurt",
+  "theme": "Food",
+  "id": "noun:Joghurt"
+ },
+ {
+  "word": "Reis",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "rice",
+  "theme": "Food",
+  "id": "noun:Reis"
+ },
+ {
+  "word": "Nudel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nudeln",
+  "en": "noodle",
+  "theme": "Food",
+  "id": "noun:Nudel"
+ },
+ {
+  "word": "Kartoffel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kartoffeln",
+  "en": "potato",
+  "theme": "Food",
+  "id": "noun:Kartoffel"
+ },
+ {
+  "word": "Tomate",
+  "type": "noun",
+  "article": "die",
+  "plural": "Tomaten",
+  "en": "tomato",
+  "theme": "Food",
+  "id": "noun:Tomate"
+ },
+ {
+  "word": "Gurke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Gurken",
+  "en": "cucumber",
+  "theme": "Food",
+  "id": "noun:Gurke"
+ },
+ {
+  "word": "Zwiebel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Zwiebeln",
+  "en": "onion",
+  "theme": "Food",
+  "id": "noun:Zwiebel"
+ },
+ {
+  "word": "Knoblauch",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "garlic",
+  "theme": "Food",
+  "id": "noun:Knoblauch"
+ },
+ {
+  "word": "Salat",
+  "type": "noun",
+  "article": "der",
+  "plural": "Salate",
+  "en": "salad",
+  "theme": "Food",
+  "id": "noun:Salat"
+ },
+ {
+  "word": "Karotte",
+  "type": "noun",
+  "article": "die",
+  "plural": "Karotten",
+  "en": "carrot",
+  "theme": "Food",
+  "id": "noun:Karotte"
+ },
+ {
+  "word": "Pilz",
+  "type": "noun",
+  "article": "der",
+  "plural": "Pilze",
+  "en": "mushroom",
+  "theme": "Food",
+  "id": "noun:Pilz"
+ },
+ {
+  "word": "Apfel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Äpfel",
+  "en": "apple",
+  "theme": "Food",
+  "id": "noun:Apfel"
+ },
+ {
+  "word": "Banane",
+  "type": "noun",
+  "article": "die",
+  "plural": "Bananen",
+  "en": "banana",
+  "theme": "Food",
+  "id": "noun:Banane"
+ },
+ {
+  "word": "Orange",
+  "type": "noun",
+  "article": "die",
+  "plural": "Orangen",
+  "en": "orange",
+  "theme": "Food",
+  "id": "noun:Orange"
+ },
+ {
+  "word": "Traube",
+  "type": "noun",
+  "article": "die",
+  "plural": "Trauben",
+  "en": "grape",
+  "theme": "Food",
+  "id": "noun:Traube"
+ },
+ {
+  "word": "Erdbeere",
+  "type": "noun",
+  "article": "die",
+  "plural": "Erdbeeren",
+  "en": "strawberry",
+  "theme": "Food",
+  "id": "noun:Erdbeere"
+ },
+ {
+  "word": "Fleisch",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "meat",
+  "theme": "Food",
+  "id": "noun:Fleisch"
+ },
+ {
+  "word": "Hähnchen",
+  "type": "noun",
+  "article": "das",
+  "plural": "Hähnchen",
+  "en": "chicken",
+  "theme": "Food",
+  "id": "noun:Hähnchen"
+ },
+ {
+  "word": "Fisch",
+  "type": "noun",
+  "article": "der",
+  "plural": "Fische",
+  "en": "fish",
+  "theme": "Food",
+  "id": "noun:Fisch"
+ },
+ {
+  "word": "Suppe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Suppen",
+  "en": "soup",
+  "theme": "Food",
+  "id": "noun:Suppe"
+ },
+ {
+  "word": "Kuchen",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kuchen",
+  "en": "cake",
+  "theme": "Food",
+  "id": "noun:Kuchen"
+ },
+ {
+  "word": "Eis",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "ice cream",
+  "theme": "Food",
+  "id": "noun:Eis"
+ },
+ {
+  "word": "Schokolade",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "chocolate",
+  "theme": "Food",
+  "id": "noun:Schokolade"
+ },
+ {
+  "word": "Zucker",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "sugar",
+  "theme": "Food",
+  "id": "noun:Zucker"
+ },
+ {
+  "word": "Salz",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "salt",
+  "theme": "Food",
+  "id": "noun:Salz"
+ },
+ {
+  "word": "Pfeffer",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "pepper",
+  "theme": "Food",
+  "id": "noun:Pfeffer"
+ },
+ {
+  "word": "Öl",
+  "type": "noun",
+  "article": "das",
+  "plural": "Öle",
+  "en": "oil",
+  "theme": "Food",
+  "id": "noun:Öl"
+ },
+ {
+  "word": "Mehl",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "flour",
+  "theme": "Food",
+  "id": "noun:Mehl"
+ },
+ {
+  "word": "Wasser",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "water",
+  "theme": "Food",
+  "id": "noun:Wasser"
+ },
+ {
+  "word": "Saft",
+  "type": "noun",
+  "article": "der",
+  "plural": "Säfte",
+  "en": "juice",
+  "theme": "Food",
+  "id": "noun:Saft"
+ },
+ {
+  "word": "Kaffee",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "coffee",
+  "theme": "Food",
+  "id": "noun:Kaffee"
+ },
+ {
+  "word": "Tee",
+  "type": "noun",
+  "article": "der",
+  "plural": "Tees",
+  "en": "tea",
+  "theme": "Food",
+  "id": "noun:Tee"
+ },
+ {
+  "word": "Bier",
+  "type": "noun",
+  "article": "das",
+  "plural": "Biere",
+  "en": "beer",
+  "theme": "Food",
+  "id": "noun:Bier"
+ },
+ {
+  "word": "Wein",
+  "type": "noun",
+  "article": "der",
+  "plural": "Weine",
+  "en": "wine",
+  "theme": "Food",
+  "id": "noun:Wein"
+ },
+ {
+  "word": "Gemüse",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "vegetables",
+  "theme": "Food",
+  "id": "noun:Gemüse"
+ },
+ {
+  "word": "Obst",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "fruit",
+  "theme": "Food",
+  "id": "noun:Obst"
+ },
+ {
+  "word": "Frühstück",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "breakfast",
+  "theme": "Food",
+  "id": "noun:Frühstück"
+ },
+ {
+  "word": "Mittagessen",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "lunch",
+  "theme": "Food",
+  "id": "noun:Mittagessen"
+ },
+ {
+  "word": "Abendessen",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "dinner",
+  "theme": "Food",
+  "id": "noun:Abendessen"
+ },
+ {
+  "word": "Speisekarte",
+  "type": "noun",
+  "article": "die",
+  "plural": "Speisekarten",
+  "en": "menu",
+  "theme": "Food",
+  "id": "noun:Speisekarte"
+ },
+ {
+  "word": "Rechnung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Rechnungen",
+  "en": "bill",
+  "theme": "Food",
+  "id": "noun:Rechnung"
+ },
+ {
+  "word": "Trinkgeld",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "tip",
+  "theme": "Food",
+  "id": "noun:Trinkgeld"
+ },
+ {
+  "word": "Teller",
+  "type": "noun",
+  "article": "der",
+  "plural": "Teller",
+  "en": "plate",
+  "theme": "Table and kitchen",
+  "id": "noun:Teller"
+ },
+ {
+  "word": "Tasse",
+  "type": "noun",
+  "article": "die",
+  "plural": "Tassen",
+  "en": "cup",
+  "theme": "Table and kitchen",
+  "id": "noun:Tasse"
+ },
+ {
+  "word": "Glas",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gläser",
+  "en": "glass",
+  "theme": "Table and kitchen",
+  "id": "noun:Glas"
+ },
+ {
+  "word": "Gabel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Gabeln",
+  "en": "fork",
+  "theme": "Table and kitchen",
+  "id": "noun:Gabel"
+ },
+ {
+  "word": "Messer",
+  "type": "noun",
+  "article": "das",
+  "plural": "Messer",
+  "en": "knife",
+  "theme": "Table and kitchen",
+  "id": "noun:Messer"
+ },
+ {
+  "word": "Löffel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Löffel",
+  "en": "spoon",
+  "theme": "Table and kitchen",
+  "id": "noun:Löffel"
+ },
+ {
+  "word": "Topf",
+  "type": "noun",
+  "article": "der",
+  "plural": "Töpfe",
+  "en": "pot",
+  "theme": "Table and kitchen",
+  "id": "noun:Topf"
+ },
+ {
+  "word": "Pfanne",
+  "type": "noun",
+  "article": "die",
+  "plural": "Pfannen",
+  "en": "pan",
+  "theme": "Table and kitchen",
+  "id": "noun:Pfanne"
+ },
+ {
+  "word": "Flasche",
+  "type": "noun",
+  "article": "die",
+  "plural": "Flaschen",
+  "en": "bottle",
+  "theme": "Table and kitchen",
+  "id": "noun:Flasche"
+ },
+ {
+  "word": "Dose",
+  "type": "noun",
+  "article": "die",
+  "plural": "Dosen",
+  "en": "can",
+  "theme": "Table and kitchen",
+  "id": "noun:Dose"
+ },
+ {
+  "word": "Tüte",
+  "type": "noun",
+  "article": "die",
+  "plural": "Tüten",
+  "en": "bag",
+  "theme": "Table and kitchen",
+  "id": "noun:Tüte"
+ },
+ {
+  "word": "Packung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Packungen",
+  "en": "packet",
+  "theme": "Table and kitchen",
+  "id": "noun:Packung"
+ },
+ {
+  "word": "Herd",
+  "type": "noun",
+  "article": "der",
+  "plural": "Herde",
+  "en": "cooker",
+  "theme": "Table and kitchen",
+  "id": "noun:Herd"
+ },
+ {
+  "word": "Backofen",
+  "type": "noun",
+  "article": "der",
+  "plural": "Backöfen",
+  "en": "oven",
+  "theme": "Table and kitchen",
+  "id": "noun:Backofen"
+ },
+ {
+  "word": "Kühlschrank",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kühlschränke",
+  "en": "fridge",
+  "theme": "Table and kitchen",
+  "id": "noun:Kühlschrank"
+ },
+ {
+  "word": "Spülmaschine",
+  "type": "noun",
+  "article": "die",
+  "plural": "Spülmaschinen",
+  "en": "dishwasher",
+  "theme": "Table and kitchen",
+  "id": "noun:Spülmaschine"
+ },
+ {
+  "word": "Mikrowelle",
+  "type": "noun",
+  "article": "die",
+  "plural": "Mikrowellen",
+  "en": "microwave",
+  "theme": "Table and kitchen",
+  "id": "noun:Mikrowelle"
+ },
+ {
+  "word": "Wasserkocher",
+  "type": "noun",
+  "article": "der",
+  "plural": "Wasserkocher",
+  "en": "kettle",
+  "theme": "Table and kitchen",
+  "id": "noun:Wasserkocher"
+ },
+ {
+  "word": "Rezept",
+  "type": "noun",
+  "article": "das",
+  "plural": "Rezepte",
+  "en": "recipe or prescription",
+  "theme": "Table and kitchen",
+  "id": "noun:Rezept"
+ },
+ {
+  "word": "Wohnung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Wohnungen",
+  "en": "flat",
+  "theme": "Home",
+  "id": "noun:Wohnung"
+ },
+ {
+  "word": "Haus",
+  "type": "noun",
+  "article": "das",
+  "plural": "Häuser",
+  "en": "house",
+  "theme": "Home",
+  "id": "noun:Haus"
+ },
+ {
+  "word": "Zimmer",
+  "type": "noun",
+  "article": "das",
+  "plural": "Zimmer",
+  "en": "room",
+  "theme": "Home",
+  "id": "noun:Zimmer"
+ },
+ {
+  "word": "Küche",
+  "type": "noun",
+  "article": "die",
+  "plural": "Küchen",
+  "en": "kitchen",
+  "theme": "Home",
+  "id": "noun:Küche"
+ },
+ {
+  "word": "Bad",
+  "type": "noun",
+  "article": "das",
+  "plural": "Bäder",
+  "en": "bathroom",
+  "theme": "Home",
+  "id": "noun:Bad"
+ },
+ {
+  "word": "Schlafzimmer",
+  "type": "noun",
+  "article": "das",
+  "plural": "Schlafzimmer",
+  "en": "bedroom",
+  "theme": "Home",
+  "id": "noun:Schlafzimmer"
+ },
+ {
+  "word": "Wohnzimmer",
+  "type": "noun",
+  "article": "das",
+  "plural": "Wohnzimmer",
+  "en": "living room",
+  "theme": "Home",
+  "id": "noun:Wohnzimmer"
+ },
+ {
+  "word": "Flur",
+  "type": "noun",
+  "article": "der",
+  "plural": "Flure",
+  "en": "hallway",
+  "theme": "Home",
+  "id": "noun:Flur"
+ },
+ {
+  "word": "Balkon",
+  "type": "noun",
+  "article": "der",
+  "plural": "Balkone",
+  "en": "balcony",
+  "theme": "Home",
+  "id": "noun:Balkon"
+ },
+ {
+  "word": "Keller",
+  "type": "noun",
+  "article": "der",
+  "plural": "Keller",
+  "en": "cellar",
+  "theme": "Home",
+  "id": "noun:Keller"
+ },
+ {
+  "word": "Garten",
+  "type": "noun",
+  "article": "der",
+  "plural": "Gärten",
+  "en": "garden",
+  "theme": "Home",
+  "id": "noun:Garten"
+ },
+ {
+  "word": "Fenster",
+  "type": "noun",
+  "article": "das",
+  "plural": "Fenster",
+  "en": "window",
+  "theme": "Home",
+  "id": "noun:Fenster"
+ },
+ {
+  "word": "Tür",
+  "type": "noun",
+  "article": "die",
+  "plural": "Türen",
+  "en": "door",
+  "theme": "Home",
+  "id": "noun:Tür"
+ },
+ {
+  "word": "Wand",
+  "type": "noun",
+  "article": "die",
+  "plural": "Wände",
+  "en": "wall",
+  "theme": "Home",
+  "id": "noun:Wand"
+ },
+ {
+  "word": "Boden",
+  "type": "noun",
+  "article": "der",
+  "plural": "Böden",
+  "en": "floor",
+  "theme": "Home",
+  "id": "noun:Boden"
+ },
+ {
+  "word": "Treppe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Treppen",
+  "en": "stairs",
+  "theme": "Home",
+  "id": "noun:Treppe"
+ },
+ {
+  "word": "Aufzug",
+  "type": "noun",
+  "article": "der",
+  "plural": "Aufzüge",
+  "en": "lift",
+  "theme": "Home",
+  "id": "noun:Aufzug"
+ },
+ {
+  "word": "Bett",
+  "type": "noun",
+  "article": "das",
+  "plural": "Betten",
+  "en": "bed",
+  "theme": "Home",
+  "id": "noun:Bett"
+ },
+ {
+  "word": "Tisch",
+  "type": "noun",
+  "article": "der",
+  "plural": "Tische",
+  "en": "table",
+  "theme": "Home",
+  "id": "noun:Tisch"
+ },
+ {
+  "word": "Stuhl",
+  "type": "noun",
+  "article": "der",
+  "plural": "Stühle",
+  "en": "chair",
+  "theme": "Home",
+  "id": "noun:Stuhl"
+ },
+ {
+  "word": "Sofa",
+  "type": "noun",
+  "article": "das",
+  "plural": "Sofas",
+  "en": "sofa",
+  "theme": "Home",
+  "id": "noun:Sofa"
+ },
+ {
+  "word": "Schrank",
+  "type": "noun",
+  "article": "der",
+  "plural": "Schränke",
+  "en": "cupboard",
+  "theme": "Home",
+  "id": "noun:Schrank"
+ },
+ {
+  "word": "Regal",
+  "type": "noun",
+  "article": "das",
+  "plural": "Regale",
+  "en": "shelf",
+  "theme": "Home",
+  "id": "noun:Regal"
+ },
+ {
+  "word": "Lampe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Lampen",
+  "en": "lamp",
+  "theme": "Home",
+  "id": "noun:Lampe"
+ },
+ {
+  "word": "Spiegel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Spiegel",
+  "en": "mirror",
+  "theme": "Home",
+  "id": "noun:Spiegel"
+ },
+ {
+  "word": "Teppich",
+  "type": "noun",
+  "article": "der",
+  "plural": "Teppiche",
+  "en": "rug",
+  "theme": "Home",
+  "id": "noun:Teppich"
+ },
+ {
+  "word": "Vorhang",
+  "type": "noun",
+  "article": "der",
+  "plural": "Vorhänge",
+  "en": "curtain",
+  "theme": "Home",
+  "id": "noun:Vorhang"
+ },
+ {
+  "word": "Dusche",
+  "type": "noun",
+  "article": "die",
+  "plural": "Duschen",
+  "en": "shower",
+  "theme": "Home",
+  "id": "noun:Dusche"
+ },
+ {
+  "word": "Toilette",
+  "type": "noun",
+  "article": "die",
+  "plural": "Toiletten",
+  "en": "toilet",
+  "theme": "Home",
+  "id": "noun:Toilette"
+ },
+ {
+  "word": "Heizung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Heizungen",
+  "en": "heating",
+  "theme": "Home",
+  "id": "noun:Heizung"
+ },
+ {
+  "word": "Waschmaschine",
+  "type": "noun",
+  "article": "die",
+  "plural": "Waschmaschinen",
+  "en": "washing machine",
+  "theme": "Home",
+  "id": "noun:Waschmaschine"
+ },
+ {
+  "word": "Schlüssel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Schlüssel",
+  "en": "key",
+  "theme": "Home",
+  "id": "noun:Schlüssel"
+ },
+ {
+  "word": "Müll",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "rubbish",
+  "theme": "Home",
+  "id": "noun:Müll"
+ },
+ {
+  "word": "Miete",
+  "type": "noun",
+  "article": "die",
+  "plural": "Mieten",
+  "en": "rent",
+  "theme": "Home",
+  "id": "noun:Miete"
+ },
+ {
+  "word": "Kaution",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kautionen",
+  "en": "deposit",
+  "theme": "Home",
+  "id": "noun:Kaution"
+ },
+ {
+  "word": "Vermieter",
+  "type": "noun",
+  "article": "der",
+  "plural": "Vermieter",
+  "en": "landlord",
+  "theme": "Home",
+  "id": "noun:Vermieter"
+ },
+ {
+  "word": "Mieter",
+  "type": "noun",
+  "article": "der",
+  "plural": "Mieter",
+  "en": "tenant",
+  "theme": "Home",
+  "id": "noun:Mieter"
+ },
+ {
+  "word": "Nachbar",
+  "type": "noun",
+  "article": "der",
+  "plural": "Nachbarn",
+  "en": "neighbour",
+  "theme": "Home",
+  "id": "noun:Nachbar"
+ },
+ {
+  "word": "Mietvertrag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Mietverträge",
+  "en": "rental contract",
+  "theme": "Home",
+  "id": "noun:Mietvertrag"
+ },
+ {
+  "word": "Nebenkosten",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nebenkosten",
+  "en": "additional costs",
+  "theme": "Home",
+  "id": "noun:Nebenkosten"
+ },
+ {
+  "word": "Strom",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "electricity",
+  "theme": "Home",
+  "id": "noun:Strom"
+ },
+ {
+  "word": "Internet",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "internet",
+  "theme": "Home",
+  "id": "noun:Internet"
+ },
+ {
+  "word": "Lärm",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "noise",
+  "theme": "Home",
+  "id": "noun:Lärm"
+ },
+ {
+  "word": "Reparatur",
+  "type": "noun",
+  "article": "die",
+  "plural": "Reparaturen",
+  "en": "repair",
+  "theme": "Home",
+  "id": "noun:Reparatur"
+ },
+ {
+  "word": "Handwerker",
+  "type": "noun",
+  "article": "der",
+  "plural": "Handwerker",
+  "en": "tradesperson",
+  "theme": "Home",
+  "id": "noun:Handwerker"
+ },
+ {
+  "word": "Umzug",
+  "type": "noun",
+  "article": "der",
+  "plural": "Umzüge",
+  "en": "move",
+  "theme": "Home",
+  "id": "noun:Umzug"
+ },
+ {
+  "word": "Arzt",
+  "type": "noun",
+  "article": "der",
+  "plural": "Ärzte",
+  "en": "doctor",
+  "theme": "Health",
+  "id": "noun:Arzt"
+ },
+ {
+  "word": "Ärztin",
+  "type": "noun",
+  "article": "die",
+  "plural": "Ärztinnen",
+  "en": "female doctor",
+  "theme": "Health",
+  "id": "noun:Ärztin"
+ },
+ {
+  "word": "Praxis",
+  "type": "noun",
+  "article": "die",
+  "plural": "Praxen",
+  "en": "practice",
+  "theme": "Health",
+  "id": "noun:Praxis"
+ },
+ {
+  "word": "Krankenhaus",
+  "type": "noun",
+  "article": "das",
+  "plural": "Krankenhäuser",
+  "en": "hospital",
+  "theme": "Health",
+  "id": "noun:Krankenhaus"
+ },
+ {
+  "word": "Apotheke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Apotheken",
+  "en": "pharmacy",
+  "theme": "Health",
+  "id": "noun:Apotheke"
+ },
+ {
+  "word": "Termin",
+  "type": "noun",
+  "article": "der",
+  "plural": "Termine",
+  "en": "appointment",
+  "theme": "Health",
+  "id": "noun:Termin"
+ },
+ {
+  "word": "Krankenkasse",
+  "type": "noun",
+  "article": "die",
+  "plural": "Krankenkassen",
+  "en": "health insurer",
+  "theme": "Health",
+  "id": "noun:Krankenkasse"
+ },
+ {
+  "word": "Versicherung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Versicherungen",
+  "en": "insurance",
+  "theme": "Health",
+  "id": "noun:Versicherung"
+ },
+ {
+  "word": "Kopf",
+  "type": "noun",
+  "article": "der",
+  "plural": "Köpfe",
+  "en": "head",
+  "theme": "Health",
+  "id": "noun:Kopf"
+ },
+ {
+  "word": "Auge",
+  "type": "noun",
+  "article": "das",
+  "plural": "Augen",
+  "en": "eye",
+  "theme": "Health",
+  "id": "noun:Auge"
+ },
+ {
+  "word": "Ohr",
+  "type": "noun",
+  "article": "das",
+  "plural": "Ohren",
+  "en": "ear",
+  "theme": "Health",
+  "id": "noun:Ohr"
+ },
+ {
+  "word": "Nase",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nasen",
+  "en": "nose",
+  "theme": "Health",
+  "id": "noun:Nase"
+ },
+ {
+  "word": "Mund",
+  "type": "noun",
+  "article": "der",
+  "plural": "Münder",
+  "en": "mouth",
+  "theme": "Health",
+  "id": "noun:Mund"
+ },
+ {
+  "word": "Zahn",
+  "type": "noun",
+  "article": "der",
+  "plural": "Zähne",
+  "en": "tooth",
+  "theme": "Health",
+  "id": "noun:Zahn"
+ },
+ {
+  "word": "Hals",
+  "type": "noun",
+  "article": "der",
+  "plural": "Hälse",
+  "en": "throat",
+  "theme": "Health",
+  "id": "noun:Hals"
+ },
+ {
+  "word": "Schulter",
+  "type": "noun",
+  "article": "die",
+  "plural": "Schultern",
+  "en": "shoulder",
+  "theme": "Health",
+  "id": "noun:Schulter"
+ },
+ {
+  "word": "Rücken",
+  "type": "noun",
+  "article": "der",
+  "plural": "Rücken",
+  "en": "back",
+  "theme": "Health",
+  "id": "noun:Rücken"
+ },
+ {
+  "word": "Arm",
+  "type": "noun",
+  "article": "der",
+  "plural": "Arme",
+  "en": "arm",
+  "theme": "Health",
+  "id": "noun:Arm"
+ },
+ {
+  "word": "Hand",
+  "type": "noun",
+  "article": "die",
+  "plural": "Hände",
+  "en": "hand",
+  "theme": "Health",
+  "id": "noun:Hand"
+ },
+ {
+  "word": "Finger",
+  "type": "noun",
+  "article": "der",
+  "plural": "Finger",
+  "en": "finger",
+  "theme": "Health",
+  "id": "noun:Finger"
+ },
+ {
+  "word": "Bauch",
+  "type": "noun",
+  "article": "der",
+  "plural": "Bäuche",
+  "en": "stomach",
+  "theme": "Health",
+  "id": "noun:Bauch"
+ },
+ {
+  "word": "Bein",
+  "type": "noun",
+  "article": "das",
+  "plural": "Beine",
+  "en": "leg",
+  "theme": "Health",
+  "id": "noun:Bein"
+ },
+ {
+  "word": "Knie",
+  "type": "noun",
+  "article": "das",
+  "plural": "Knie",
+  "en": "knee",
+  "theme": "Health",
+  "id": "noun:Knie"
+ },
+ {
+  "word": "Fuß",
+  "type": "noun",
+  "article": "der",
+  "plural": "Füße",
+  "en": "foot",
+  "theme": "Health",
+  "id": "noun:Fuß"
+ },
+ {
+  "word": "Herz",
+  "type": "noun",
+  "article": "das",
+  "plural": "Herzen",
+  "en": "heart",
+  "theme": "Health",
+  "id": "noun:Herz"
+ },
+ {
+  "word": "Haut",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "skin",
+  "theme": "Health",
+  "id": "noun:Haut"
+ },
+ {
+  "word": "Fieber",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "fever",
+  "theme": "Health",
+  "id": "noun:Fieber"
+ },
+ {
+  "word": "Husten",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "cough",
+  "theme": "Health",
+  "id": "noun:Husten"
+ },
+ {
+  "word": "Schnupfen",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "head cold",
+  "theme": "Health",
+  "id": "noun:Schnupfen"
+ },
+ {
+  "word": "Erkältung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Erkältungen",
+  "en": "cold",
+  "theme": "Health",
+  "id": "noun:Erkältung"
+ },
+ {
+  "word": "Grippe",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "flu",
+  "theme": "Health",
+  "id": "noun:Grippe"
+ },
+ {
+  "word": "Allergie",
+  "type": "noun",
+  "article": "die",
+  "plural": "Allergien",
+  "en": "allergy",
+  "theme": "Health",
+  "id": "noun:Allergie"
+ },
+ {
+  "word": "Schmerz",
+  "type": "noun",
+  "article": "der",
+  "plural": "Schmerzen",
+  "en": "pain",
+  "theme": "Health",
+  "id": "noun:Schmerz"
+ },
+ {
+  "word": "Wunde",
+  "type": "noun",
+  "article": "die",
+  "plural": "Wunden",
+  "en": "wound",
+  "theme": "Health",
+  "id": "noun:Wunde"
+ },
+ {
+  "word": "Tablette",
+  "type": "noun",
+  "article": "die",
+  "plural": "Tabletten",
+  "en": "tablet",
+  "theme": "Health",
+  "id": "noun:Tablette"
+ },
+ {
+  "word": "Medikament",
+  "type": "noun",
+  "article": "das",
+  "plural": "Medikamente",
+  "en": "medicine",
+  "theme": "Health",
+  "id": "noun:Medikament"
+ },
+ {
+  "word": "Salbe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Salben",
+  "en": "ointment",
+  "theme": "Health",
+  "id": "noun:Salbe"
+ },
+ {
+  "word": "Pflaster",
+  "type": "noun",
+  "article": "das",
+  "plural": "Pflaster",
+  "en": "plaster",
+  "theme": "Health",
+  "id": "noun:Pflaster"
+ },
+ {
+  "word": "Spritze",
+  "type": "noun",
+  "article": "die",
+  "plural": "Spritzen",
+  "en": "injection",
+  "theme": "Health",
+  "id": "noun:Spritze"
+ },
+ {
+  "word": "Untersuchung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Untersuchungen",
+  "en": "examination",
+  "theme": "Health",
+  "id": "noun:Untersuchung"
+ },
+ {
+  "word": "Notfall",
+  "type": "noun",
+  "article": "der",
+  "plural": "Notfälle",
+  "en": "emergency",
+  "theme": "Health",
+  "id": "noun:Notfall"
+ },
+ {
+  "word": "Amt",
+  "type": "noun",
+  "article": "das",
+  "plural": "Ämter",
+  "en": "public office",
+  "theme": "Offices and documents",
+  "id": "noun:Amt"
+ },
+ {
+  "word": "Anmeldung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Anmeldungen",
+  "en": "registration",
+  "theme": "Offices and documents",
+  "id": "noun:Anmeldung"
+ },
+ {
+  "word": "Ausweis",
+  "type": "noun",
+  "article": "der",
+  "plural": "Ausweise",
+  "en": "ID card",
+  "theme": "Offices and documents",
+  "id": "noun:Ausweis"
+ },
+ {
+  "word": "Pass",
+  "type": "noun",
+  "article": "der",
+  "plural": "Pässe",
+  "en": "passport",
+  "theme": "Offices and documents",
+  "id": "noun:Pass"
+ },
+ {
+  "word": "Visum",
+  "type": "noun",
+  "article": "das",
+  "plural": "Visa",
+  "en": "visa",
+  "theme": "Offices and documents",
+  "id": "noun:Visum"
+ },
+ {
+  "word": "Formular",
+  "type": "noun",
+  "article": "das",
+  "plural": "Formulare",
+  "en": "form",
+  "theme": "Offices and documents",
+  "id": "noun:Formular"
+ },
+ {
+  "word": "Antrag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Anträge",
+  "en": "application",
+  "theme": "Offices and documents",
+  "id": "noun:Antrag"
+ },
+ {
+  "word": "Unterschrift",
+  "type": "noun",
+  "article": "die",
+  "plural": "Unterschriften",
+  "en": "signature",
+  "theme": "Offices and documents",
+  "id": "noun:Unterschrift"
+ },
+ {
+  "word": "Datum",
+  "type": "noun",
+  "article": "das",
+  "plural": "Daten",
+  "en": "date",
+  "theme": "Offices and documents",
+  "id": "noun:Datum"
+ },
+ {
+  "word": "Adresse",
+  "type": "noun",
+  "article": "die",
+  "plural": "Adressen",
+  "en": "address",
+  "theme": "Offices and documents",
+  "id": "noun:Adresse"
+ },
+ {
+  "word": "Vorname",
+  "type": "noun",
+  "article": "der",
+  "plural": "Vornamen",
+  "en": "first name",
+  "theme": "Offices and documents",
+  "id": "noun:Vorname"
+ },
+ {
+  "word": "Nachname",
+  "type": "noun",
+  "article": "der",
+  "plural": "Nachnamen",
+  "en": "surname",
+  "theme": "Offices and documents",
+  "id": "noun:Nachname"
+ },
+ {
+  "word": "Geburtstag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Geburtstage",
+  "en": "birthday",
+  "theme": "Offices and documents",
+  "id": "noun:Geburtstag"
+ },
+ {
+  "word": "Geburtsort",
+  "type": "noun",
+  "article": "der",
+  "plural": "Geburtsorte",
+  "en": "place of birth",
+  "theme": "Offices and documents",
+  "id": "noun:Geburtsort"
+ },
+ {
+  "word": "Urkunde",
+  "type": "noun",
+  "article": "die",
+  "plural": "Urkunden",
+  "en": "certificate",
+  "theme": "Offices and documents",
+  "id": "noun:Urkunde"
+ },
+ {
+  "word": "Kopie",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kopien",
+  "en": "copy",
+  "theme": "Offices and documents",
+  "id": "noun:Kopie"
+ },
+ {
+  "word": "Foto",
+  "type": "noun",
+  "article": "das",
+  "plural": "Fotos",
+  "en": "photo",
+  "theme": "Offices and documents",
+  "id": "noun:Foto"
+ },
+ {
+  "word": "Brief",
+  "type": "noun",
+  "article": "der",
+  "plural": "Briefe",
+  "en": "letter",
+  "theme": "Offices and documents",
+  "id": "noun:Brief"
+ },
+ {
+  "word": "Frist",
+  "type": "noun",
+  "article": "die",
+  "plural": "Fristen",
+  "en": "deadline",
+  "theme": "Offices and documents",
+  "id": "noun:Frist"
+ },
+ {
+  "word": "Gebühr",
+  "type": "noun",
+  "article": "die",
+  "plural": "Gebühren",
+  "en": "fee",
+  "theme": "Offices and documents",
+  "id": "noun:Gebühr"
+ },
+ {
+  "word": "Stempel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Stempel",
+  "en": "stamp",
+  "theme": "Offices and documents",
+  "id": "noun:Stempel"
+ },
+ {
+  "word": "Nummer",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nummern",
+  "en": "number",
+  "theme": "Offices and documents",
+  "id": "noun:Nummer"
+ },
+ {
+  "word": "Schalter",
+  "type": "noun",
+  "article": "der",
+  "plural": "Schalter",
+  "en": "counter",
+  "theme": "Offices and documents",
+  "id": "noun:Schalter"
+ },
+ {
+  "word": "Behörde",
+  "type": "noun",
+  "article": "die",
+  "plural": "Behörden",
+  "en": "authority",
+  "theme": "Offices and documents",
+  "id": "noun:Behörde"
+ },
+ {
+  "word": "Erlaubnis",
+  "type": "noun",
+  "article": "die",
+  "plural": "Erlaubnisse",
+  "en": "permit",
+  "theme": "Offices and documents",
+  "id": "noun:Erlaubnis"
+ },
+ {
+  "word": "Bescheid",
+  "type": "noun",
+  "article": "der",
+  "plural": "Bescheide",
+  "en": "official notice",
+  "theme": "Offices and documents",
+  "id": "noun:Bescheid"
+ },
+ {
+  "word": "Unterlage",
+  "type": "noun",
+  "article": "die",
+  "plural": "Unterlagen",
+  "en": "document",
+  "theme": "Offices and documents",
+  "id": "noun:Unterlage"
+ },
+ {
+  "word": "Geld",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "money",
+  "theme": "Money and shopping",
+  "id": "noun:Geld"
+ },
+ {
+  "word": "Bank",
+  "type": "noun",
+  "article": "die",
+  "plural": "Banken",
+  "en": "bank",
+  "theme": "Money and shopping",
+  "id": "noun:Bank"
+ },
+ {
+  "word": "Konto",
+  "type": "noun",
+  "article": "das",
+  "plural": "Konten",
+  "en": "account",
+  "theme": "Money and shopping",
+  "id": "noun:Konto"
+ },
+ {
+  "word": "Karte",
+  "type": "noun",
+  "article": "die",
+  "plural": "Karten",
+  "en": "card",
+  "theme": "Money and shopping",
+  "id": "noun:Karte"
+ },
+ {
+  "word": "Automat",
+  "type": "noun",
+  "article": "der",
+  "plural": "Automaten",
+  "en": "machine",
+  "theme": "Money and shopping",
+  "id": "noun:Automat"
+ },
+ {
+  "word": "Überweisung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Überweisungen",
+  "en": "transfer",
+  "theme": "Money and shopping",
+  "id": "noun:Überweisung"
+ },
+ {
+  "word": "Gehalt",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gehälter",
+  "en": "salary",
+  "theme": "Money and shopping",
+  "id": "noun:Gehalt"
+ },
+ {
+  "word": "Preis",
+  "type": "noun",
+  "article": "der",
+  "plural": "Preise",
+  "en": "price",
+  "theme": "Money and shopping",
+  "id": "noun:Preis"
+ },
+ {
+  "word": "Angebot",
+  "type": "noun",
+  "article": "das",
+  "plural": "Angebote",
+  "en": "offer",
+  "theme": "Money and shopping",
+  "id": "noun:Angebot"
+ },
+ {
+  "word": "Rabatt",
+  "type": "noun",
+  "article": "der",
+  "plural": "Rabatte",
+  "en": "discount",
+  "theme": "Money and shopping",
+  "id": "noun:Rabatt"
+ },
+ {
+  "word": "Quittung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Quittungen",
+  "en": "receipt",
+  "theme": "Money and shopping",
+  "id": "noun:Quittung"
+ },
+ {
+  "word": "Kassenbon",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kassenbons",
+  "en": "till receipt",
+  "theme": "Money and shopping",
+  "id": "noun:Kassenbon"
+ },
+ {
+  "word": "Kasse",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kassen",
+  "en": "checkout",
+  "theme": "Money and shopping",
+  "id": "noun:Kasse"
+ },
+ {
+  "word": "Laden",
+  "type": "noun",
+  "article": "der",
+  "plural": "Läden",
+  "en": "shop",
+  "theme": "Money and shopping",
+  "id": "noun:Laden"
+ },
+ {
+  "word": "Supermarkt",
+  "type": "noun",
+  "article": "der",
+  "plural": "Supermärkte",
+  "en": "supermarket",
+  "theme": "Money and shopping",
+  "id": "noun:Supermarkt"
+ },
+ {
+  "word": "Bäckerei",
+  "type": "noun",
+  "article": "die",
+  "plural": "Bäckereien",
+  "en": "bakery",
+  "theme": "Money and shopping",
+  "id": "noun:Bäckerei"
+ },
+ {
+  "word": "Markt",
+  "type": "noun",
+  "article": "der",
+  "plural": "Märkte",
+  "en": "market",
+  "theme": "Money and shopping",
+  "id": "noun:Markt"
+ },
+ {
+  "word": "Größe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Größen",
+  "en": "size",
+  "theme": "Money and shopping",
+  "id": "noun:Größe"
+ },
+ {
+  "word": "Farbe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Farben",
+  "en": "colour",
+  "theme": "Money and shopping",
+  "id": "noun:Farbe"
+ },
+ {
+  "word": "Jacke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Jacken",
+  "en": "jacket",
+  "theme": "Money and shopping",
+  "id": "noun:Jacke"
+ },
+ {
+  "word": "Hose",
+  "type": "noun",
+  "article": "die",
+  "plural": "Hosen",
+  "en": "trousers",
+  "theme": "Money and shopping",
+  "id": "noun:Hose"
+ },
+ {
+  "word": "Hemd",
+  "type": "noun",
+  "article": "das",
+  "plural": "Hemden",
+  "en": "shirt",
+  "theme": "Money and shopping",
+  "id": "noun:Hemd"
+ },
+ {
+  "word": "Pullover",
+  "type": "noun",
+  "article": "der",
+  "plural": "Pullover",
+  "en": "jumper",
+  "theme": "Money and shopping",
+  "id": "noun:Pullover"
+ },
+ {
+  "word": "Kleid",
+  "type": "noun",
+  "article": "das",
+  "plural": "Kleider",
+  "en": "dress",
+  "theme": "Money and shopping",
+  "id": "noun:Kleid"
+ },
+ {
+  "word": "Schuh",
+  "type": "noun",
+  "article": "der",
+  "plural": "Schuhe",
+  "en": "shoe",
+  "theme": "Money and shopping",
+  "id": "noun:Schuh"
+ },
+ {
+  "word": "Socke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Socken",
+  "en": "sock",
+  "theme": "Money and shopping",
+  "id": "noun:Socke"
+ },
+ {
+  "word": "Mantel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Mäntel",
+  "en": "coat",
+  "theme": "Money and shopping",
+  "id": "noun:Mantel"
+ },
+ {
+  "word": "Mütze",
+  "type": "noun",
+  "article": "die",
+  "plural": "Mützen",
+  "en": "cap",
+  "theme": "Money and shopping",
+  "id": "noun:Mütze"
+ },
+ {
+  "word": "Handschuh",
+  "type": "noun",
+  "article": "der",
+  "plural": "Handschuhe",
+  "en": "glove",
+  "theme": "Money and shopping",
+  "id": "noun:Handschuh"
+ },
+ {
+  "word": "Regenschirm",
+  "type": "noun",
+  "article": "der",
+  "plural": "Regenschirme",
+  "en": "umbrella",
+  "theme": "Money and shopping",
+  "id": "noun:Regenschirm"
+ },
+ {
+  "word": "Tasche",
+  "type": "noun",
+  "article": "die",
+  "plural": "Taschen",
+  "en": "bag",
+  "theme": "Money and shopping",
+  "id": "noun:Tasche"
+ },
+ {
+  "word": "Stadt",
+  "type": "noun",
+  "article": "die",
+  "plural": "Städte",
+  "en": "city",
+  "theme": "Travel and city",
+  "id": "noun:Stadt"
+ },
+ {
+  "word": "Dorf",
+  "type": "noun",
+  "article": "das",
+  "plural": "Dörfer",
+  "en": "village",
+  "theme": "Travel and city",
+  "id": "noun:Dorf"
+ },
+ {
+  "word": "Straße",
+  "type": "noun",
+  "article": "die",
+  "plural": "Straßen",
+  "en": "street",
+  "theme": "Travel and city",
+  "id": "noun:Straße"
+ },
+ {
+  "word": "Platz",
+  "type": "noun",
+  "article": "der",
+  "plural": "Plätze",
+  "en": "square or seat",
+  "theme": "Travel and city",
+  "id": "noun:Platz"
+ },
+ {
+  "word": "Kreuzung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kreuzungen",
+  "en": "crossing",
+  "theme": "Travel and city",
+  "id": "noun:Kreuzung"
+ },
+ {
+  "word": "Ampel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Ampeln",
+  "en": "traffic light",
+  "theme": "Travel and city",
+  "id": "noun:Ampel"
+ },
+ {
+  "word": "Brücke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Brücken",
+  "en": "bridge",
+  "theme": "Travel and city",
+  "id": "noun:Brücke"
+ },
+ {
+  "word": "Park",
+  "type": "noun",
+  "article": "der",
+  "plural": "Parks",
+  "en": "park",
+  "theme": "Travel and city",
+  "id": "noun:Park"
+ },
+ {
+  "word": "Bahnhof",
+  "type": "noun",
+  "article": "der",
+  "plural": "Bahnhöfe",
+  "en": "station",
+  "theme": "Travel and city",
+  "id": "noun:Bahnhof"
+ },
+ {
+  "word": "Flughafen",
+  "type": "noun",
+  "article": "der",
+  "plural": "Flughäfen",
+  "en": "airport",
+  "theme": "Travel and city",
+  "id": "noun:Flughafen"
+ },
+ {
+  "word": "Haltestelle",
+  "type": "noun",
+  "article": "die",
+  "plural": "Haltestellen",
+  "en": "stop",
+  "theme": "Travel and city",
+  "id": "noun:Haltestelle"
+ },
+ {
+  "word": "Bus",
+  "type": "noun",
+  "article": "der",
+  "plural": "Busse",
+  "en": "bus",
+  "theme": "Travel and city",
+  "id": "noun:Bus"
+ },
+ {
+  "word": "Zug",
+  "type": "noun",
+  "article": "der",
+  "plural": "Züge",
+  "en": "train",
+  "theme": "Travel and city",
+  "id": "noun:Zug"
+ },
+ {
+  "word": "Straßenbahn",
+  "type": "noun",
+  "article": "die",
+  "plural": "Straßenbahnen",
+  "en": "tram",
+  "theme": "Travel and city",
+  "id": "noun:Straßenbahn"
+ },
+ {
+  "word": "U-Bahn",
+  "type": "noun",
+  "article": "die",
+  "plural": "U-Bahnen",
+  "en": "underground",
+  "theme": "Travel and city",
+  "id": "noun:U-Bahn"
+ },
+ {
+  "word": "Fahrrad",
+  "type": "noun",
+  "article": "das",
+  "plural": "Fahrräder",
+  "en": "bicycle",
+  "theme": "Travel and city",
+  "id": "noun:Fahrrad"
+ },
+ {
+  "word": "Auto",
+  "type": "noun",
+  "article": "das",
+  "plural": "Autos",
+  "en": "car",
+  "theme": "Travel and city",
+  "id": "noun:Auto"
+ },
+ {
+  "word": "Taxi",
+  "type": "noun",
+  "article": "das",
+  "plural": "Taxis",
+  "en": "taxi",
+  "theme": "Travel and city",
+  "id": "noun:Taxi"
+ },
+ {
+  "word": "Fahrkarte",
+  "type": "noun",
+  "article": "die",
+  "plural": "Fahrkarten",
+  "en": "ticket",
+  "theme": "Travel and city",
+  "id": "noun:Fahrkarte"
+ },
+ {
+  "word": "Gleis",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gleise",
+  "en": "platform",
+  "theme": "Travel and city",
+  "id": "noun:Gleis"
+ },
+ {
+  "word": "Abfahrt",
+  "type": "noun",
+  "article": "die",
+  "plural": "Abfahrten",
+  "en": "departure",
+  "theme": "Travel and city",
+  "id": "noun:Abfahrt"
+ },
+ {
+  "word": "Ankunft",
+  "type": "noun",
+  "article": "die",
+  "plural": "Ankünfte",
+  "en": "arrival",
+  "theme": "Travel and city",
+  "id": "noun:Ankunft"
+ },
+ {
+  "word": "Verspätung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Verspätungen",
+  "en": "delay",
+  "theme": "Travel and city",
+  "id": "noun:Verspätung"
+ },
+ {
+  "word": "Anschluss",
+  "type": "noun",
+  "article": "der",
+  "plural": "Anschlüsse",
+  "en": "connection",
+  "theme": "Travel and city",
+  "id": "noun:Anschluss"
+ },
+ {
+  "word": "Gepäck",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "luggage",
+  "theme": "Travel and city",
+  "id": "noun:Gepäck"
+ },
+ {
+  "word": "Koffer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Koffer",
+  "en": "suitcase",
+  "theme": "Travel and city",
+  "id": "noun:Koffer"
+ },
+ {
+  "word": "Weg",
+  "type": "noun",
+  "article": "der",
+  "plural": "Wege",
+  "en": "way",
+  "theme": "Travel and city",
+  "id": "noun:Weg"
+ },
+ {
+  "word": "Ecke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Ecken",
+  "en": "corner",
+  "theme": "Travel and city",
+  "id": "noun:Ecke"
+ },
+ {
+  "word": "Post",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "post office",
+  "theme": "Travel and city",
+  "id": "noun:Post"
+ },
+ {
+  "word": "Bibliothek",
+  "type": "noun",
+  "article": "die",
+  "plural": "Bibliotheken",
+  "en": "library",
+  "theme": "Travel and city",
+  "id": "noun:Bibliothek"
+ },
+ {
+  "word": "Kirche",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kirchen",
+  "en": "church",
+  "theme": "Travel and city",
+  "id": "noun:Kirche"
+ },
+ {
+  "word": "Kino",
+  "type": "noun",
+  "article": "das",
+  "plural": "Kinos",
+  "en": "cinema",
+  "theme": "Travel and city",
+  "id": "noun:Kino"
+ },
+ {
+  "word": "Museum",
+  "type": "noun",
+  "article": "das",
+  "plural": "Museen",
+  "en": "museum",
+  "theme": "Travel and city",
+  "id": "noun:Museum"
+ },
+ {
+  "word": "Schwimmbad",
+  "type": "noun",
+  "article": "das",
+  "plural": "Schwimmbäder",
+  "en": "swimming pool",
+  "theme": "Travel and city",
+  "id": "noun:Schwimmbad"
+ },
+ {
+  "word": "Polizei",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "police",
+  "theme": "Travel and city",
+  "id": "noun:Polizei"
+ },
+ {
+  "word": "Arbeit",
+  "type": "noun",
+  "article": "die",
+  "plural": "Arbeiten",
+  "en": "work",
+  "theme": "Work and study",
+  "id": "noun:Arbeit"
+ },
+ {
+  "word": "Beruf",
+  "type": "noun",
+  "article": "der",
+  "plural": "Berufe",
+  "en": "profession",
+  "theme": "Work and study",
+  "id": "noun:Beruf"
+ },
+ {
+  "word": "Stelle",
+  "type": "noun",
+  "article": "die",
+  "plural": "Stellen",
+  "en": "job",
+  "theme": "Work and study",
+  "id": "noun:Stelle"
+ },
+ {
+  "word": "Firma",
+  "type": "noun",
+  "article": "die",
+  "plural": "Firmen",
+  "en": "company",
+  "theme": "Work and study",
+  "id": "noun:Firma"
+ },
+ {
+  "word": "Büro",
+  "type": "noun",
+  "article": "das",
+  "plural": "Büros",
+  "en": "office",
+  "theme": "Work and study",
+  "id": "noun:Büro"
+ },
+ {
+  "word": "Chef",
+  "type": "noun",
+  "article": "der",
+  "plural": "Chefs",
+  "en": "boss",
+  "theme": "Work and study",
+  "id": "noun:Chef"
+ },
+ {
+  "word": "Kollege",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kollegen",
+  "en": "colleague",
+  "theme": "Work and study",
+  "id": "noun:Kollege"
+ },
+ {
+  "word": "Besprechung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Besprechungen",
+  "en": "meeting",
+  "theme": "Work and study",
+  "id": "noun:Besprechung"
+ },
+ {
+  "word": "Vertrag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Verträge",
+  "en": "contract",
+  "theme": "Work and study",
+  "id": "noun:Vertrag"
+ },
+ {
+  "word": "Bewerbung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Bewerbungen",
+  "en": "job application",
+  "theme": "Work and study",
+  "id": "noun:Bewerbung"
+ },
+ {
+  "word": "Lebenslauf",
+  "type": "noun",
+  "article": "der",
+  "plural": "Lebensläufe",
+  "en": "CV",
+  "theme": "Work and study",
+  "id": "noun:Lebenslauf"
+ },
+ {
+  "word": "Gespräch",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gespräche",
+  "en": "conversation",
+  "theme": "Work and study",
+  "id": "noun:Gespräch"
+ },
+ {
+  "word": "Pause",
+  "type": "noun",
+  "article": "die",
+  "plural": "Pausen",
+  "en": "break",
+  "theme": "Work and study",
+  "id": "noun:Pause"
+ },
+ {
+  "word": "Urlaub",
+  "type": "noun",
+  "article": "der",
+  "plural": "Urlaube",
+  "en": "holiday",
+  "theme": "Work and study",
+  "id": "noun:Urlaub"
+ },
+ {
+  "word": "Aufgabe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Aufgaben",
+  "en": "task",
+  "theme": "Work and study",
+  "id": "noun:Aufgabe"
+ },
+ {
+  "word": "Erfahrung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Erfahrungen",
+  "en": "experience",
+  "theme": "Work and study",
+  "id": "noun:Erfahrung"
+ },
+ {
+  "word": "Computer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Computer",
+  "en": "computer",
+  "theme": "Work and study",
+  "id": "noun:Computer"
+ },
+ {
+  "word": "Handy",
+  "type": "noun",
+  "article": "das",
+  "plural": "Handys",
+  "en": "mobile phone",
+  "theme": "Work and study",
+  "id": "noun:Handy"
+ },
+ {
+  "word": "Bildschirm",
+  "type": "noun",
+  "article": "der",
+  "plural": "Bildschirme",
+  "en": "screen",
+  "theme": "Work and study",
+  "id": "noun:Bildschirm"
+ },
+ {
+  "word": "E-Mail",
+  "type": "noun",
+  "article": "die",
+  "plural": "E-Mails",
+  "en": "email",
+  "theme": "Work and study",
+  "id": "noun:E-Mail"
+ },
+ {
+  "word": "Passwort",
+  "type": "noun",
+  "article": "das",
+  "plural": "Passwörter",
+  "en": "password",
+  "theme": "Work and study",
+  "id": "noun:Passwort"
+ },
+ {
+  "word": "Schule",
+  "type": "noun",
+  "article": "die",
+  "plural": "Schulen",
+  "en": "school",
+  "theme": "Work and study",
+  "id": "noun:Schule"
+ },
+ {
+  "word": "Universität",
+  "type": "noun",
+  "article": "die",
+  "plural": "Universitäten",
+  "en": "university",
+  "theme": "Work and study",
+  "id": "noun:Universität"
+ },
+ {
+  "word": "Kurs",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kurse",
+  "en": "course",
+  "theme": "Work and study",
+  "id": "noun:Kurs"
+ },
+ {
+  "word": "Prüfung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Prüfungen",
+  "en": "exam",
+  "theme": "Work and study",
+  "id": "noun:Prüfung"
+ },
+ {
+  "word": "Frage",
+  "type": "noun",
+  "article": "die",
+  "plural": "Fragen",
+  "en": "question",
+  "theme": "Work and study",
+  "id": "noun:Frage"
+ },
+ {
+  "word": "Antwort",
+  "type": "noun",
+  "article": "die",
+  "plural": "Antworten",
+  "en": "answer",
+  "theme": "Work and study",
+  "id": "noun:Antwort"
+ },
+ {
+  "word": "Wort",
+  "type": "noun",
+  "article": "das",
+  "plural": "Wörter",
+  "en": "word",
+  "theme": "Work and study",
+  "id": "noun:Wort"
+ },
+ {
+  "word": "Sprache",
+  "type": "noun",
+  "article": "die",
+  "plural": "Sprachen",
+  "en": "language",
+  "theme": "Work and study",
+  "id": "noun:Sprache"
+ },
+ {
+  "word": "Fehler",
+  "type": "noun",
+  "article": "der",
+  "plural": "Fehler",
+  "en": "mistake",
+  "theme": "Work and study",
+  "id": "noun:Fehler"
+ },
+ {
+  "word": "Problem",
+  "type": "noun",
+  "article": "das",
+  "plural": "Probleme",
+  "en": "problem",
+  "theme": "Work and study",
+  "id": "noun:Problem"
+ },
+ {
+  "word": "Lösung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Lösungen",
+  "en": "solution",
+  "theme": "Work and study",
+  "id": "noun:Lösung"
+ },
+ {
+  "word": "Mann",
+  "type": "noun",
+  "article": "der",
+  "plural": "Männer",
+  "en": "man",
+  "theme": "People and time",
+  "id": "noun:Mann"
+ },
+ {
+  "word": "Frau",
+  "type": "noun",
+  "article": "die",
+  "plural": "Frauen",
+  "en": "woman",
+  "theme": "People and time",
+  "id": "noun:Frau"
+ },
+ {
+  "word": "Kind",
+  "type": "noun",
+  "article": "das",
+  "plural": "Kinder",
+  "en": "child",
+  "theme": "People and time",
+  "id": "noun:Kind"
+ },
+ {
+  "word": "Familie",
+  "type": "noun",
+  "article": "die",
+  "plural": "Familien",
+  "en": "family",
+  "theme": "People and time",
+  "id": "noun:Familie"
+ },
+ {
+  "word": "Mutter",
+  "type": "noun",
+  "article": "die",
+  "plural": "Mütter",
+  "en": "mother",
+  "theme": "People and time",
+  "id": "noun:Mutter"
+ },
+ {
+  "word": "Vater",
+  "type": "noun",
+  "article": "der",
+  "plural": "Väter",
+  "en": "father",
+  "theme": "People and time",
+  "id": "noun:Vater"
+ },
+ {
+  "word": "Eltern",
+  "type": "noun",
+  "article": "die",
+  "plural": "Eltern",
+  "en": "parents",
+  "theme": "People and time",
+  "id": "noun:Eltern"
+ },
+ {
+  "word": "Bruder",
+  "type": "noun",
+  "article": "der",
+  "plural": "Brüder",
+  "en": "brother",
+  "theme": "People and time",
+  "id": "noun:Bruder"
+ },
+ {
+  "word": "Schwester",
+  "type": "noun",
+  "article": "die",
+  "plural": "Schwestern",
+  "en": "sister",
+  "theme": "People and time",
+  "id": "noun:Schwester"
+ },
+ {
+  "word": "Sohn",
+  "type": "noun",
+  "article": "der",
+  "plural": "Söhne",
+  "en": "son",
+  "theme": "People and time",
+  "id": "noun:Sohn"
+ },
+ {
+  "word": "Tochter",
+  "type": "noun",
+  "article": "die",
+  "plural": "Töchter",
+  "en": "daughter",
+  "theme": "People and time",
+  "id": "noun:Tochter"
+ },
+ {
+  "word": "Freund",
+  "type": "noun",
+  "article": "der",
+  "plural": "Freunde",
+  "en": "friend",
+  "theme": "People and time",
+  "id": "noun:Freund"
+ },
+ {
+  "word": "Freundin",
+  "type": "noun",
+  "article": "die",
+  "plural": "Freundinnen",
+  "en": "female friend",
+  "theme": "People and time",
+  "id": "noun:Freundin"
+ },
+ {
+  "word": "Gast",
+  "type": "noun",
+  "article": "der",
+  "plural": "Gäste",
+  "en": "guest",
+  "theme": "People and time",
+  "id": "noun:Gast"
+ },
+ {
+  "word": "Jahr",
+  "type": "noun",
+  "article": "das",
+  "plural": "Jahre",
+  "en": "year",
+  "theme": "People and time",
+  "id": "noun:Jahr"
+ },
+ {
+  "word": "Monat",
+  "type": "noun",
+  "article": "der",
+  "plural": "Monate",
+  "en": "month",
+  "theme": "People and time",
+  "id": "noun:Monat"
+ },
+ {
+  "word": "Woche",
+  "type": "noun",
+  "article": "die",
+  "plural": "Wochen",
+  "en": "week",
+  "theme": "People and time",
+  "id": "noun:Woche"
+ },
+ {
+  "word": "Tag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Tage",
+  "en": "day",
+  "theme": "People and time",
+  "id": "noun:Tag"
+ },
+ {
+  "word": "Stunde",
+  "type": "noun",
+  "article": "die",
+  "plural": "Stunden",
+  "en": "hour",
+  "theme": "People and time",
+  "id": "noun:Stunde"
+ },
+ {
+  "word": "Minute",
+  "type": "noun",
+  "article": "die",
+  "plural": "Minuten",
+  "en": "minute",
+  "theme": "People and time",
+  "id": "noun:Minute"
+ },
+ {
+  "word": "Morgen",
+  "type": "noun",
+  "article": "der",
+  "plural": "Morgen",
+  "en": "morning",
+  "theme": "People and time",
+  "id": "noun:Morgen"
+ },
+ {
+  "word": "Mittag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Mittage",
+  "en": "midday",
+  "theme": "People and time",
+  "id": "noun:Mittag"
+ },
+ {
+  "word": "Abend",
+  "type": "noun",
+  "article": "der",
+  "plural": "Abende",
+  "en": "evening",
+  "theme": "People and time",
+  "id": "noun:Abend"
+ },
+ {
+  "word": "Nacht",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nächte",
+  "en": "night",
+  "theme": "People and time",
+  "id": "noun:Nacht"
+ },
+ {
+  "word": "Wochenende",
+  "type": "noun",
+  "article": "das",
+  "plural": "Wochenenden",
+  "en": "weekend",
+  "theme": "People and time",
+  "id": "noun:Wochenende"
+ },
+ {
+  "word": "Montag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Montage",
+  "en": "Monday",
+  "theme": "People and time",
+  "id": "noun:Montag"
+ },
+ {
+  "word": "Dienstag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Dienstage",
+  "en": "Tuesday",
+  "theme": "People and time",
+  "id": "noun:Dienstag"
+ },
+ {
+  "word": "Mittwoch",
+  "type": "noun",
+  "article": "der",
+  "plural": "Mittwoche",
+  "en": "Wednesday",
+  "theme": "People and time",
+  "id": "noun:Mittwoch"
+ },
+ {
+  "word": "Donnerstag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Donnerstage",
+  "en": "Thursday",
+  "theme": "People and time",
+  "id": "noun:Donnerstag"
+ },
+ {
+  "word": "Freitag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Freitage",
+  "en": "Friday",
+  "theme": "People and time",
+  "id": "noun:Freitag"
+ },
+ {
+  "word": "Samstag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Samstage",
+  "en": "Saturday",
+  "theme": "People and time",
+  "id": "noun:Samstag"
+ },
+ {
+  "word": "Sonntag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Sonntage",
+  "en": "Sunday",
+  "theme": "People and time",
+  "id": "noun:Sonntag"
+ },
+ {
+  "word": "Wetter",
+  "type": "noun",
+  "article": "das",
+  "plural": null,
+  "en": "weather",
+  "theme": "People and time",
+  "id": "noun:Wetter"
+ },
+ {
+  "word": "Regen",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "rain",
+  "theme": "People and time",
+  "id": "noun:Regen"
+ },
+ {
+  "word": "Schnee",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "snow",
+  "theme": "People and time",
+  "id": "noun:Schnee"
+ },
+ {
+  "word": "Sonne",
+  "type": "noun",
+  "article": "die",
+  "plural": "Sonnen",
+  "en": "sun",
+  "theme": "People and time",
+  "id": "noun:Sonne"
+ },
+ {
+  "word": "Wind",
+  "type": "noun",
+  "article": "der",
+  "plural": "Winde",
+  "en": "wind",
+  "theme": "People and time",
+  "id": "noun:Wind"
+ },
+ {
+  "word": "Party",
+  "type": "noun",
+  "article": "die",
+  "plural": "Partys",
+  "en": "party",
+  "theme": "People and time",
+  "id": "noun:Party"
+ },
+ {
+  "word": "Geschenk",
+  "type": "noun",
+  "article": "das",
+  "plural": "Geschenke",
+  "en": "present",
+  "theme": "People and time",
+  "id": "noun:Geschenk"
+ },
+ {
+  "word": "Sport",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "sport",
+  "theme": "People and time",
+  "id": "noun:Sport"
+ },
+ {
+  "word": "Musik",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "music",
+  "theme": "People and time",
+  "id": "noun:Musik"
+ },
+ {
+  "word": "Buch",
+  "type": "noun",
+  "article": "das",
+  "plural": "Bücher",
+  "en": "book",
+  "theme": "People and time",
+  "id": "noun:Buch"
+ },
+ {
+  "word": "Film",
+  "type": "noun",
+  "article": "der",
+  "plural": "Filme",
+  "en": "film",
+  "theme": "People and time",
+  "id": "noun:Film"
+ },
+ {
+  "word": "Spiel",
+  "type": "noun",
+  "article": "das",
+  "plural": "Spiele",
+  "en": "game",
+  "theme": "People and time",
+  "id": "noun:Spiel"
+ },
+ {
+  "word": "Reise",
+  "type": "noun",
+  "article": "die",
+  "plural": "Reisen",
+  "en": "trip",
+  "theme": "People and time",
+  "id": "noun:Reise"
+ },
+ {
+  "word": "Birne",
+  "type": "noun",
+  "article": "die",
+  "plural": "Birnen",
+  "en": "pear",
+  "theme": "More food",
+  "id": "noun:Birne"
+ },
+ {
+  "word": "Zitrone",
+  "type": "noun",
+  "article": "die",
+  "plural": "Zitronen",
+  "en": "lemon",
+  "theme": "More food",
+  "id": "noun:Zitrone"
+ },
+ {
+  "word": "Kirsche",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kirschen",
+  "en": "cherry",
+  "theme": "More food",
+  "id": "noun:Kirsche"
+ },
+ {
+  "word": "Pflaume",
+  "type": "noun",
+  "article": "die",
+  "plural": "Pflaumen",
+  "en": "plum",
+  "theme": "More food",
+  "id": "noun:Pflaume"
+ },
+ {
+  "word": "Melone",
+  "type": "noun",
+  "article": "die",
+  "plural": "Melonen",
+  "en": "melon",
+  "theme": "More food",
+  "id": "noun:Melone"
+ },
+ {
+  "word": "Spinat",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "spinach",
+  "theme": "More food",
+  "id": "noun:Spinat"
+ },
+ {
+  "word": "Kohl",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "cabbage",
+  "theme": "More food",
+  "id": "noun:Kohl"
+ },
+ {
+  "word": "Bohne",
+  "type": "noun",
+  "article": "die",
+  "plural": "Bohnen",
+  "en": "bean",
+  "theme": "More food",
+  "id": "noun:Bohne"
+ },
+ {
+  "word": "Erbse",
+  "type": "noun",
+  "article": "die",
+  "plural": "Erbsen",
+  "en": "pea",
+  "theme": "More food",
+  "id": "noun:Erbse"
+ },
+ {
+  "word": "Linse",
+  "type": "noun",
+  "article": "die",
+  "plural": "Linsen",
+  "en": "lentil",
+  "theme": "More food",
+  "id": "noun:Linse"
+ },
+ {
+  "word": "Paprika",
+  "type": "noun",
+  "article": "die",
+  "plural": "Paprikas",
+  "en": "pepper (vegetable)",
+  "theme": "More food",
+  "id": "noun:Paprika"
+ },
+ {
+  "word": "Mais",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "corn",
+  "theme": "More food",
+  "id": "noun:Mais"
+ },
+ {
+  "word": "Nuss",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nüsse",
+  "en": "nut",
+  "theme": "More food",
+  "id": "noun:Nuss"
+ },
+ {
+  "word": "Honig",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "honey",
+  "theme": "More food",
+  "id": "noun:Honig"
+ },
+ {
+  "word": "Marmelade",
+  "type": "noun",
+  "article": "die",
+  "plural": "Marmeladen",
+  "en": "jam",
+  "theme": "More food",
+  "id": "noun:Marmelade"
+ },
+ {
+  "word": "Sahne",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "cream",
+  "theme": "More food",
+  "id": "noun:Sahne"
+ },
+ {
+  "word": "Quark",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "quark",
+  "theme": "More food",
+  "id": "noun:Quark"
+ },
+ {
+  "word": "Soße",
+  "type": "noun",
+  "article": "die",
+  "plural": "Soßen",
+  "en": "sauce",
+  "theme": "More food",
+  "id": "noun:Soße"
+ },
+ {
+  "word": "Essig",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "vinegar",
+  "theme": "More food",
+  "id": "noun:Essig"
+ },
+ {
+  "word": "Senf",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "mustard",
+  "theme": "More food",
+  "id": "noun:Senf"
+ },
+ {
+  "word": "Gewürz",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gewürze",
+  "en": "spice",
+  "theme": "More food",
+  "id": "noun:Gewürz"
+ },
+ {
+  "word": "Limonade",
+  "type": "noun",
+  "article": "die",
+  "plural": "Limonaden",
+  "en": "lemonade",
+  "theme": "More food",
+  "id": "noun:Limonade"
+ },
+ {
+  "word": "Keks",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kekse",
+  "en": "biscuit",
+  "theme": "More food",
+  "id": "noun:Keks"
+ },
+ {
+  "word": "Torte",
+  "type": "noun",
+  "article": "die",
+  "plural": "Torten",
+  "en": "gateau",
+  "theme": "More food",
+  "id": "noun:Torte"
+ },
+ {
+  "word": "Portion",
+  "type": "noun",
+  "article": "die",
+  "plural": "Portionen",
+  "en": "portion",
+  "theme": "More food",
+  "id": "noun:Portion"
+ },
+ {
+  "word": "Scheibe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Scheiben",
+  "en": "slice",
+  "theme": "More food",
+  "id": "noun:Scheibe"
+ },
+ {
+  "word": "Stück",
+  "type": "noun",
+  "article": "das",
+  "plural": "Stücke",
+  "en": "piece",
+  "theme": "More food",
+  "id": "noun:Stück"
+ },
+ {
+  "word": "Pfund",
+  "type": "noun",
+  "article": "das",
+  "plural": "Pfunde",
+  "en": "pound",
+  "theme": "More food",
+  "id": "noun:Pfund"
+ },
+ {
+  "word": "Kilo",
+  "type": "noun",
+  "article": "das",
+  "plural": "Kilos",
+  "en": "kilo",
+  "theme": "More food",
+  "id": "noun:Kilo"
+ },
+ {
+  "word": "Liter",
+  "type": "noun",
+  "article": "der",
+  "plural": "Liter",
+  "en": "litre",
+  "theme": "More food",
+  "id": "noun:Liter"
+ },
+ {
+  "word": "Hund",
+  "type": "noun",
+  "article": "der",
+  "plural": "Hunde",
+  "en": "dog",
+  "theme": "Animals and nature",
+  "id": "noun:Hund"
+ },
+ {
+  "word": "Katze",
+  "type": "noun",
+  "article": "die",
+  "plural": "Katzen",
+  "en": "cat",
+  "theme": "Animals and nature",
+  "id": "noun:Katze"
+ },
+ {
+  "word": "Vogel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Vögel",
+  "en": "bird",
+  "theme": "Animals and nature",
+  "id": "noun:Vogel"
+ },
+ {
+  "word": "Pferd",
+  "type": "noun",
+  "article": "das",
+  "plural": "Pferde",
+  "en": "horse",
+  "theme": "Animals and nature",
+  "id": "noun:Pferd"
+ },
+ {
+  "word": "Kuh",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kühe",
+  "en": "cow",
+  "theme": "Animals and nature",
+  "id": "noun:Kuh"
+ },
+ {
+  "word": "Schwein",
+  "type": "noun",
+  "article": "das",
+  "plural": "Schweine",
+  "en": "pig",
+  "theme": "Animals and nature",
+  "id": "noun:Schwein"
+ },
+ {
+  "word": "Maus",
+  "type": "noun",
+  "article": "die",
+  "plural": "Mäuse",
+  "en": "mouse",
+  "theme": "Animals and nature",
+  "id": "noun:Maus"
+ },
+ {
+  "word": "Tier",
+  "type": "noun",
+  "article": "das",
+  "plural": "Tiere",
+  "en": "animal",
+  "theme": "Animals and nature",
+  "id": "noun:Tier"
+ },
+ {
+  "word": "Baum",
+  "type": "noun",
+  "article": "der",
+  "plural": "Bäume",
+  "en": "tree",
+  "theme": "Animals and nature",
+  "id": "noun:Baum"
+ },
+ {
+  "word": "Blume",
+  "type": "noun",
+  "article": "die",
+  "plural": "Blumen",
+  "en": "flower",
+  "theme": "Animals and nature",
+  "id": "noun:Blume"
+ },
+ {
+  "word": "Pflanze",
+  "type": "noun",
+  "article": "die",
+  "plural": "Pflanzen",
+  "en": "plant",
+  "theme": "Animals and nature",
+  "id": "noun:Pflanze"
+ },
+ {
+  "word": "Gras",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gräser",
+  "en": "grass",
+  "theme": "Animals and nature",
+  "id": "noun:Gras"
+ },
+ {
+  "word": "Wald",
+  "type": "noun",
+  "article": "der",
+  "plural": "Wälder",
+  "en": "forest",
+  "theme": "Animals and nature",
+  "id": "noun:Wald"
+ },
+ {
+  "word": "Berg",
+  "type": "noun",
+  "article": "der",
+  "plural": "Berge",
+  "en": "mountain",
+  "theme": "Animals and nature",
+  "id": "noun:Berg"
+ },
+ {
+  "word": "Fluss",
+  "type": "noun",
+  "article": "der",
+  "plural": "Flüsse",
+  "en": "river",
+  "theme": "Animals and nature",
+  "id": "noun:Fluss"
+ },
+ {
+  "word": "See",
+  "type": "noun",
+  "article": "der",
+  "plural": "Seen",
+  "en": "lake",
+  "theme": "Animals and nature",
+  "id": "noun:See"
+ },
+ {
+  "word": "Meer",
+  "type": "noun",
+  "article": "das",
+  "plural": "Meere",
+  "en": "sea",
+  "theme": "Animals and nature",
+  "id": "noun:Meer"
+ },
+ {
+  "word": "Strand",
+  "type": "noun",
+  "article": "der",
+  "plural": "Strände",
+  "en": "beach",
+  "theme": "Animals and nature",
+  "id": "noun:Strand"
+ },
+ {
+  "word": "Insel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Inseln",
+  "en": "island",
+  "theme": "Animals and nature",
+  "id": "noun:Insel"
+ },
+ {
+  "word": "Himmel",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "sky",
+  "theme": "Animals and nature",
+  "id": "noun:Himmel"
+ },
+ {
+  "word": "Stern",
+  "type": "noun",
+  "article": "der",
+  "plural": "Sterne",
+  "en": "star",
+  "theme": "Animals and nature",
+  "id": "noun:Stern"
+ },
+ {
+  "word": "Mond",
+  "type": "noun",
+  "article": "der",
+  "plural": "Monde",
+  "en": "moon",
+  "theme": "Animals and nature",
+  "id": "noun:Mond"
+ },
+ {
+  "word": "Luft",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "air",
+  "theme": "Animals and nature",
+  "id": "noun:Luft"
+ },
+ {
+  "word": "Feuer",
+  "type": "noun",
+  "article": "das",
+  "plural": "Feuer",
+  "en": "fire",
+  "theme": "Animals and nature",
+  "id": "noun:Feuer"
+ },
+ {
+  "word": "Erde",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "earth",
+  "theme": "Animals and nature",
+  "id": "noun:Erde"
+ },
+ {
+  "word": "Wolke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Wolken",
+  "en": "cloud",
+  "theme": "Animals and nature",
+  "id": "noun:Wolke"
+ },
+ {
+  "word": "Nebel",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "fog",
+  "theme": "Animals and nature",
+  "id": "noun:Nebel"
+ },
+ {
+  "word": "Gewitter",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gewitter",
+  "en": "thunderstorm",
+  "theme": "Animals and nature",
+  "id": "noun:Gewitter"
+ },
+ {
+  "word": "Frühling",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "spring",
+  "theme": "Animals and nature",
+  "id": "noun:Frühling"
+ },
+ {
+  "word": "Sommer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Sommer",
+  "en": "summer",
+  "theme": "Animals and nature",
+  "id": "noun:Sommer"
+ },
+ {
+  "word": "Herbst",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "autumn",
+  "theme": "Animals and nature",
+  "id": "noun:Herbst"
+ },
+ {
+  "word": "Winter",
+  "type": "noun",
+  "article": "der",
+  "plural": "Winter",
+  "en": "winter",
+  "theme": "Animals and nature",
+  "id": "noun:Winter"
+ },
+ {
+  "word": "Ding",
+  "type": "noun",
+  "article": "das",
+  "plural": "Dinge",
+  "en": "thing",
+  "theme": "Things",
+  "id": "noun:Ding"
+ },
+ {
+  "word": "Brille",
+  "type": "noun",
+  "article": "die",
+  "plural": "Brillen",
+  "en": "glasses",
+  "theme": "Things",
+  "id": "noun:Brille"
+ },
+ {
+  "word": "Uhr",
+  "type": "noun",
+  "article": "die",
+  "plural": "Uhren",
+  "en": "clock or watch",
+  "theme": "Things",
+  "id": "noun:Uhr"
+ },
+ {
+  "word": "Stift",
+  "type": "noun",
+  "article": "der",
+  "plural": "Stifte",
+  "en": "pen",
+  "theme": "Things",
+  "id": "noun:Stift"
+ },
+ {
+  "word": "Papier",
+  "type": "noun",
+  "article": "das",
+  "plural": "Papiere",
+  "en": "paper",
+  "theme": "Things",
+  "id": "noun:Papier"
+ },
+ {
+  "word": "Heft",
+  "type": "noun",
+  "article": "das",
+  "plural": "Hefte",
+  "en": "exercise book",
+  "theme": "Things",
+  "id": "noun:Heft"
+ },
+ {
+  "word": "Ordner",
+  "type": "noun",
+  "article": "der",
+  "plural": "Ordner",
+  "en": "folder",
+  "theme": "Things",
+  "id": "noun:Ordner"
+ },
+ {
+  "word": "Umschlag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Umschläge",
+  "en": "envelope",
+  "theme": "Things",
+  "id": "noun:Umschlag"
+ },
+ {
+  "word": "Briefmarke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Briefmarken",
+  "en": "postage stamp",
+  "theme": "Things",
+  "id": "noun:Briefmarke"
+ },
+ {
+  "word": "Paket",
+  "type": "noun",
+  "article": "das",
+  "plural": "Pakete",
+  "en": "parcel",
+  "theme": "Things",
+  "id": "noun:Paket"
+ },
+ {
+  "word": "Schere",
+  "type": "noun",
+  "article": "die",
+  "plural": "Scheren",
+  "en": "scissors",
+  "theme": "Things",
+  "id": "noun:Schere"
+ },
+ {
+  "word": "Nadel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nadeln",
+  "en": "needle",
+  "theme": "Things",
+  "id": "noun:Nadel"
+ },
+ {
+  "word": "Hammer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Hämmer",
+  "en": "hammer",
+  "theme": "Things",
+  "id": "noun:Hammer"
+ },
+ {
+  "word": "Nagel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Nägel",
+  "en": "nail",
+  "theme": "Things",
+  "id": "noun:Nagel"
+ },
+ {
+  "word": "Schraube",
+  "type": "noun",
+  "article": "die",
+  "plural": "Schrauben",
+  "en": "screw",
+  "theme": "Things",
+  "id": "noun:Schraube"
+ },
+ {
+  "word": "Werkzeug",
+  "type": "noun",
+  "article": "das",
+  "plural": "Werkzeuge",
+  "en": "tool",
+  "theme": "Things",
+  "id": "noun:Werkzeug"
+ },
+ {
+  "word": "Eimer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Eimer",
+  "en": "bucket",
+  "theme": "Things",
+  "id": "noun:Eimer"
+ },
+ {
+  "word": "Besen",
+  "type": "noun",
+  "article": "der",
+  "plural": "Besen",
+  "en": "broom",
+  "theme": "Things",
+  "id": "noun:Besen"
+ },
+ {
+  "word": "Staubsauger",
+  "type": "noun",
+  "article": "der",
+  "plural": "Staubsauger",
+  "en": "vacuum cleaner",
+  "theme": "Things",
+  "id": "noun:Staubsauger"
+ },
+ {
+  "word": "Seife",
+  "type": "noun",
+  "article": "die",
+  "plural": "Seifen",
+  "en": "soap",
+  "theme": "Things",
+  "id": "noun:Seife"
+ },
+ {
+  "word": "Handtuch",
+  "type": "noun",
+  "article": "das",
+  "plural": "Handtücher",
+  "en": "towel",
+  "theme": "Things",
+  "id": "noun:Handtuch"
+ },
+ {
+  "word": "Zahnbürste",
+  "type": "noun",
+  "article": "die",
+  "plural": "Zahnbürsten",
+  "en": "toothbrush",
+  "theme": "Things",
+  "id": "noun:Zahnbürste"
+ },
+ {
+  "word": "Zahnpasta",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "toothpaste",
+  "theme": "Things",
+  "id": "noun:Zahnpasta"
+ },
+ {
+  "word": "Kamm",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kämme",
+  "en": "comb",
+  "theme": "Things",
+  "id": "noun:Kamm"
+ },
+ {
+  "word": "Kissen",
+  "type": "noun",
+  "article": "das",
+  "plural": "Kissen",
+  "en": "pillow",
+  "theme": "Things",
+  "id": "noun:Kissen"
+ },
+ {
+  "word": "Decke",
+  "type": "noun",
+  "article": "die",
+  "plural": "Decken",
+  "en": "blanket",
+  "theme": "Things",
+  "id": "noun:Decke"
+ },
+ {
+  "word": "Wecker",
+  "type": "noun",
+  "article": "der",
+  "plural": "Wecker",
+  "en": "alarm clock",
+  "theme": "Things",
+  "id": "noun:Wecker"
+ },
+ {
+  "word": "Batterie",
+  "type": "noun",
+  "article": "die",
+  "plural": "Batterien",
+  "en": "battery",
+  "theme": "Things",
+  "id": "noun:Batterie"
+ },
+ {
+  "word": "Kabel",
+  "type": "noun",
+  "article": "das",
+  "plural": "Kabel",
+  "en": "cable",
+  "theme": "Things",
+  "id": "noun:Kabel"
+ },
+ {
+  "word": "Stecker",
+  "type": "noun",
+  "article": "der",
+  "plural": "Stecker",
+  "en": "plug",
+  "theme": "Things",
+  "id": "noun:Stecker"
+ },
+ {
+  "word": "Steckdose",
+  "type": "noun",
+  "article": "die",
+  "plural": "Steckdosen",
+  "en": "socket",
+  "theme": "Things",
+  "id": "noun:Steckdose"
+ },
+ {
+  "word": "Fernseher",
+  "type": "noun",
+  "article": "der",
+  "plural": "Fernseher",
+  "en": "television",
+  "theme": "Things",
+  "id": "noun:Fernseher"
+ },
+ {
+  "word": "Radio",
+  "type": "noun",
+  "article": "das",
+  "plural": "Radios",
+  "en": "radio",
+  "theme": "Things",
+  "id": "noun:Radio"
+ },
+ {
+  "word": "Kamera",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kameras",
+  "en": "camera",
+  "theme": "Things",
+  "id": "noun:Kamera"
+ },
+ {
+  "word": "Drucker",
+  "type": "noun",
+  "article": "der",
+  "plural": "Drucker",
+  "en": "printer",
+  "theme": "Things",
+  "id": "noun:Drucker"
+ },
+ {
+  "word": "Ladegerät",
+  "type": "noun",
+  "article": "das",
+  "plural": "Ladegeräte",
+  "en": "charger",
+  "theme": "Things",
+  "id": "noun:Ladegerät"
+ },
+ {
+  "word": "Land",
+  "type": "noun",
+  "article": "das",
+  "plural": "Länder",
+  "en": "country",
+  "theme": "Society and ideas",
+  "id": "noun:Land"
+ },
+ {
+  "word": "Welt",
+  "type": "noun",
+  "article": "die",
+  "plural": "Welten",
+  "en": "world",
+  "theme": "Society and ideas",
+  "id": "noun:Welt"
+ },
+ {
+  "word": "Regierung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Regierungen",
+  "en": "government",
+  "theme": "Society and ideas",
+  "id": "noun:Regierung"
+ },
+ {
+  "word": "Gesetz",
+  "type": "noun",
+  "article": "das",
+  "plural": "Gesetze",
+  "en": "law",
+  "theme": "Society and ideas",
+  "id": "noun:Gesetz"
+ },
+ {
+  "word": "Regel",
+  "type": "noun",
+  "article": "die",
+  "plural": "Regeln",
+  "en": "rule",
+  "theme": "Society and ideas",
+  "id": "noun:Regel"
+ },
+ {
+  "word": "Steuer",
+  "type": "noun",
+  "article": "die",
+  "plural": "Steuern",
+  "en": "tax",
+  "theme": "Society and ideas",
+  "id": "noun:Steuer"
+ },
+ {
+  "word": "Nachricht",
+  "type": "noun",
+  "article": "die",
+  "plural": "Nachrichten",
+  "en": "message or news",
+  "theme": "Society and ideas",
+  "id": "noun:Nachricht"
+ },
+ {
+  "word": "Zeitung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Zeitungen",
+  "en": "newspaper",
+  "theme": "Society and ideas",
+  "id": "noun:Zeitung"
+ },
+ {
+  "word": "Werbung",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "advertising",
+  "theme": "Society and ideas",
+  "id": "noun:Werbung"
+ },
+ {
+  "word": "Meinung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Meinungen",
+  "en": "opinion",
+  "theme": "Society and ideas",
+  "id": "noun:Meinung"
+ },
+ {
+  "word": "Idee",
+  "type": "noun",
+  "article": "die",
+  "plural": "Ideen",
+  "en": "idea",
+  "theme": "Society and ideas",
+  "id": "noun:Idee"
+ },
+ {
+  "word": "Grund",
+  "type": "noun",
+  "article": "der",
+  "plural": "Gründe",
+  "en": "reason",
+  "theme": "Society and ideas",
+  "id": "noun:Grund"
+ },
+ {
+  "word": "Beispiel",
+  "type": "noun",
+  "article": "das",
+  "plural": "Beispiele",
+  "en": "example",
+  "theme": "Society and ideas",
+  "id": "noun:Beispiel"
+ },
+ {
+  "word": "Unterschied",
+  "type": "noun",
+  "article": "der",
+  "plural": "Unterschiede",
+  "en": "difference",
+  "theme": "Society and ideas",
+  "id": "noun:Unterschied"
+ },
+ {
+  "word": "Vorteil",
+  "type": "noun",
+  "article": "der",
+  "plural": "Vorteile",
+  "en": "advantage",
+  "theme": "Society and ideas",
+  "id": "noun:Vorteil"
+ },
+ {
+  "word": "Nachteil",
+  "type": "noun",
+  "article": "der",
+  "plural": "Nachteile",
+  "en": "disadvantage",
+  "theme": "Society and ideas",
+  "id": "noun:Nachteil"
+ },
+ {
+  "word": "Möglichkeit",
+  "type": "noun",
+  "article": "die",
+  "plural": "Möglichkeiten",
+  "en": "possibility",
+  "theme": "Society and ideas",
+  "id": "noun:Möglichkeit"
+ },
+ {
+  "word": "Entscheidung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Entscheidungen",
+  "en": "decision",
+  "theme": "Society and ideas",
+  "id": "noun:Entscheidung"
+ },
+ {
+  "word": "Plan",
+  "type": "noun",
+  "article": "der",
+  "plural": "Pläne",
+  "en": "plan",
+  "theme": "Society and ideas",
+  "id": "noun:Plan"
+ },
+ {
+  "word": "Ziel",
+  "type": "noun",
+  "article": "das",
+  "plural": "Ziele",
+  "en": "goal",
+  "theme": "Society and ideas",
+  "id": "noun:Ziel"
+ },
+ {
+  "word": "Anfang",
+  "type": "noun",
+  "article": "der",
+  "plural": "Anfänge",
+  "en": "beginning",
+  "theme": "Society and ideas",
+  "id": "noun:Anfang"
+ },
+ {
+  "word": "Ende",
+  "type": "noun",
+  "article": "das",
+  "plural": "Enden",
+  "en": "end",
+  "theme": "Society and ideas",
+  "id": "noun:Ende"
+ },
+ {
+  "word": "Mitte",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "middle",
+  "theme": "Society and ideas",
+  "id": "noun:Mitte"
+ },
+ {
+  "word": "Seite",
+  "type": "noun",
+  "article": "die",
+  "plural": "Seiten",
+  "en": "side or page",
+  "theme": "Society and ideas",
+  "id": "noun:Seite"
+ },
+ {
+  "word": "Teil",
+  "type": "noun",
+  "article": "der",
+  "plural": "Teile",
+  "en": "part",
+  "theme": "Society and ideas",
+  "id": "noun:Teil"
+ },
+ {
+  "word": "Zahl",
+  "type": "noun",
+  "article": "die",
+  "plural": "Zahlen",
+  "en": "number",
+  "theme": "Society and ideas",
+  "id": "noun:Zahl"
+ },
+ {
+  "word": "Menge",
+  "type": "noun",
+  "article": "die",
+  "plural": "Mengen",
+  "en": "amount",
+  "theme": "Society and ideas",
+  "id": "noun:Menge"
+ },
+ {
+  "word": "Zeit",
+  "type": "noun",
+  "article": "die",
+  "plural": "Zeiten",
+  "en": "time",
+  "theme": "Society and ideas",
+  "id": "noun:Zeit"
+ },
+ {
+  "word": "Ort",
+  "type": "noun",
+  "article": "der",
+  "plural": "Orte",
+  "en": "place",
+  "theme": "Society and ideas",
+  "id": "noun:Ort"
+ },
+ {
+  "word": "Kultur",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kulturen",
+  "en": "culture",
+  "theme": "Society and ideas",
+  "id": "noun:Kultur"
+ },
+ {
+  "word": "Verein",
+  "type": "noun",
+  "article": "der",
+  "plural": "Vereine",
+  "en": "club",
+  "theme": "Society and ideas",
+  "id": "noun:Verein"
+ },
+ {
+  "word": "Feier",
+  "type": "noun",
+  "article": "die",
+  "plural": "Feiern",
+  "en": "celebration",
+  "theme": "Society and ideas",
+  "id": "noun:Feier"
+ },
+ {
+  "word": "Feiertag",
+  "type": "noun",
+  "article": "der",
+  "plural": "Feiertage",
+  "en": "public holiday",
+  "theme": "Society and ideas",
+  "id": "noun:Feiertag"
+ },
+ {
+  "word": "Einladung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Einladungen",
+  "en": "invitation",
+  "theme": "Society and ideas",
+  "id": "noun:Einladung"
+ },
+ {
+  "word": "Entschuldigung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Entschuldigungen",
+  "en": "apology",
+  "theme": "Society and ideas",
+  "id": "noun:Entschuldigung"
+ },
+ {
+  "word": "Beschwerde",
+  "type": "noun",
+  "article": "die",
+  "plural": "Beschwerden",
+  "en": "complaint",
+  "theme": "Society and ideas",
+  "id": "noun:Beschwerde"
+ },
+ {
+  "word": "Hilfe",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "help",
+  "theme": "Society and ideas",
+  "id": "noun:Hilfe"
+ },
+ {
+  "word": "Rat",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "advice",
+  "theme": "Society and ideas",
+  "id": "noun:Rat"
+ },
+ {
+  "word": "Angst",
+  "type": "noun",
+  "article": "die",
+  "plural": "Ängste",
+  "en": "fear",
+  "theme": "Society and ideas",
+  "id": "noun:Angst"
+ },
+ {
+  "word": "Freude",
+  "type": "noun",
+  "article": "die",
+  "plural": "Freuden",
+  "en": "joy",
+  "theme": "Society and ideas",
+  "id": "noun:Freude"
+ },
+ {
+  "word": "Stress",
+  "type": "noun",
+  "article": "der",
+  "plural": null,
+  "en": "stress",
+  "theme": "Society and ideas",
+  "id": "noun:Stress"
+ },
+ {
+  "word": "Gesundheit",
+  "type": "noun",
+  "article": "die",
+  "plural": null,
+  "en": "health",
+  "theme": "Society and ideas",
+  "id": "noun:Gesundheit"
+ },
+ {
+  "word": "Rathaus",
+  "type": "noun",
+  "article": "das",
+  "plural": "Rathäuser",
+  "en": "town hall",
+  "theme": "More city and travel",
+  "id": "noun:Rathaus"
+ },
+ {
+  "word": "Feuerwehr",
+  "type": "noun",
+  "article": "die",
+  "plural": "Feuerwehren",
+  "en": "fire brigade",
+  "theme": "More city and travel",
+  "id": "noun:Feuerwehr"
+ },
+ {
+  "word": "Tankstelle",
+  "type": "noun",
+  "article": "die",
+  "plural": "Tankstellen",
+  "en": "petrol station",
+  "theme": "More city and travel",
+  "id": "noun:Tankstelle"
+ },
+ {
+  "word": "Werkstatt",
+  "type": "noun",
+  "article": "die",
+  "plural": "Werkstätten",
+  "en": "workshop or garage",
+  "theme": "More city and travel",
+  "id": "noun:Werkstatt"
+ },
+ {
+  "word": "Drogerie",
+  "type": "noun",
+  "article": "die",
+  "plural": "Drogerien",
+  "en": "chemist's shop",
+  "theme": "More city and travel",
+  "id": "noun:Drogerie"
+ },
+ {
+  "word": "Metzgerei",
+  "type": "noun",
+  "article": "die",
+  "plural": "Metzgereien",
+  "en": "butcher's",
+  "theme": "More city and travel",
+  "id": "noun:Metzgerei"
+ },
+ {
+  "word": "Friseur",
+  "type": "noun",
+  "article": "der",
+  "plural": "Friseure",
+  "en": "hairdresser",
+  "theme": "More city and travel",
+  "id": "noun:Friseur"
+ },
+ {
+  "word": "Reinigung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Reinigungen",
+  "en": "dry cleaner's",
+  "theme": "More city and travel",
+  "id": "noun:Reinigung"
+ },
+ {
+  "word": "Buchhandlung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Buchhandlungen",
+  "en": "bookshop",
+  "theme": "More city and travel",
+  "id": "noun:Buchhandlung"
+ },
+ {
+  "word": "Kiosk",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kioske",
+  "en": "kiosk",
+  "theme": "More city and travel",
+  "id": "noun:Kiosk"
+ },
+ {
+  "word": "Restaurant",
+  "type": "noun",
+  "article": "das",
+  "plural": "Restaurants",
+  "en": "restaurant",
+  "theme": "More city and travel",
+  "id": "noun:Restaurant"
+ },
+ {
+  "word": "Café",
+  "type": "noun",
+  "article": "das",
+  "plural": "Cafés",
+  "en": "café",
+  "theme": "More city and travel",
+  "id": "noun:Café"
+ },
+ {
+  "word": "Kneipe",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kneipen",
+  "en": "pub",
+  "theme": "More city and travel",
+  "id": "noun:Kneipe"
+ },
+ {
+  "word": "Mensa",
+  "type": "noun",
+  "article": "die",
+  "plural": "Mensen",
+  "en": "canteen",
+  "theme": "More city and travel",
+  "id": "noun:Mensa"
+ },
+ {
+  "word": "Hotel",
+  "type": "noun",
+  "article": "das",
+  "plural": "Hotels",
+  "en": "hotel",
+  "theme": "More city and travel",
+  "id": "noun:Hotel"
+ },
+ {
+  "word": "Spielplatz",
+  "type": "noun",
+  "article": "der",
+  "plural": "Spielplätze",
+  "en": "playground",
+  "theme": "More city and travel",
+  "id": "noun:Spielplatz"
+ },
+ {
+  "word": "Kindergarten",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kindergärten",
+  "en": "nursery",
+  "theme": "More city and travel",
+  "id": "noun:Kindergarten"
+ },
+ {
+  "word": "Friedhof",
+  "type": "noun",
+  "article": "der",
+  "plural": "Friedhöfe",
+  "en": "cemetery",
+  "theme": "More city and travel",
+  "id": "noun:Friedhof"
+ },
+ {
+  "word": "Fabrik",
+  "type": "noun",
+  "article": "die",
+  "plural": "Fabriken",
+  "en": "factory",
+  "theme": "More city and travel",
+  "id": "noun:Fabrik"
+ },
+ {
+  "word": "Parkplatz",
+  "type": "noun",
+  "article": "der",
+  "plural": "Parkplätze",
+  "en": "parking space",
+  "theme": "More city and travel",
+  "id": "noun:Parkplatz"
+ },
+ {
+  "word": "Autobahn",
+  "type": "noun",
+  "article": "die",
+  "plural": "Autobahnen",
+  "en": "motorway",
+  "theme": "More city and travel",
+  "id": "noun:Autobahn"
+ },
+ {
+  "word": "Gehweg",
+  "type": "noun",
+  "article": "der",
+  "plural": "Gehwege",
+  "en": "pavement",
+  "theme": "More city and travel",
+  "id": "noun:Gehweg"
+ },
+ {
+  "word": "Radweg",
+  "type": "noun",
+  "article": "der",
+  "plural": "Radwege",
+  "en": "cycle path",
+  "theme": "More city and travel",
+  "id": "noun:Radweg"
+ },
+ {
+  "word": "Richtung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Richtungen",
+  "en": "direction",
+  "theme": "More city and travel",
+  "id": "noun:Richtung"
+ },
+ {
+  "word": "Entfernung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Entfernungen",
+  "en": "distance",
+  "theme": "More city and travel",
+  "id": "noun:Entfernung"
+ },
+ {
+  "word": "Eingang",
+  "type": "noun",
+  "article": "der",
+  "plural": "Eingänge",
+  "en": "entrance",
+  "theme": "More city and travel",
+  "id": "noun:Eingang"
+ },
+ {
+  "word": "Ausgang",
+  "type": "noun",
+  "article": "der",
+  "plural": "Ausgänge",
+  "en": "exit",
+  "theme": "More city and travel",
+  "id": "noun:Ausgang"
+ },
+ {
+  "word": "Kontrolle",
+  "type": "noun",
+  "article": "die",
+  "plural": "Kontrollen",
+  "en": "check",
+  "theme": "More city and travel",
+  "id": "noun:Kontrolle"
+ },
+ {
+  "word": "Fahrplan",
+  "type": "noun",
+  "article": "der",
+  "plural": "Fahrpläne",
+  "en": "timetable",
+  "theme": "More city and travel",
+  "id": "noun:Fahrplan"
+ },
+ {
+  "word": "Fahrer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Fahrer",
+  "en": "driver",
+  "theme": "More city and travel",
+  "id": "noun:Fahrer"
+ },
+ {
+  "word": "Führerschein",
+  "type": "noun",
+  "article": "der",
+  "plural": "Führerscheine",
+  "en": "driving licence",
+  "theme": "More city and travel",
+  "id": "noun:Führerschein"
+ },
+ {
+  "word": "Umleitung",
+  "type": "noun",
+  "article": "die",
+  "plural": "Umleitungen",
+  "en": "diversion",
+  "theme": "More city and travel",
+  "id": "noun:Umleitung"
+ },
+ {
+  "word": "Stau",
+  "type": "noun",
+  "article": "der",
+  "plural": "Staus",
+  "en": "traffic jam",
+  "theme": "More city and travel",
+  "id": "noun:Stau"
+ },
+ {
+  "word": "Unfall",
+  "type": "noun",
+  "article": "der",
+  "plural": "Unfälle",
+  "en": "accident",
+  "theme": "More city and travel",
+  "id": "noun:Unfall"
+ },
+ {
+  "word": "Lehrer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Lehrer",
+  "en": "teacher",
+  "theme": "Jobs and people",
+  "id": "noun:Lehrer"
+ },
+ {
+  "word": "Student",
+  "type": "noun",
+  "article": "der",
+  "plural": "Studenten",
+  "en": "university student",
+  "theme": "Jobs and people",
+  "id": "noun:Student"
+ },
+ {
+  "word": "Schüler",
+  "type": "noun",
+  "article": "der",
+  "plural": "Schüler",
+  "en": "pupil",
+  "theme": "Jobs and people",
+  "id": "noun:Schüler"
+ },
+ {
+  "word": "Verkäufer",
+  "type": "noun",
+  "article": "der",
+  "plural": "Verkäufer",
+  "en": "shop assistant",
+  "theme": "Jobs and people",
+  "id": "noun:Verkäufer"
+ },
+ {
+  "word": "Kellner",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kellner",
+  "en": "waiter",
+  "theme": "Jobs and people",
+  "id": "noun:Kellner"
+ },
+ {
+  "word": "Koch",
+  "type": "noun",
+  "article": "der",
+  "plural": "Köche",
+  "en": "cook",
+  "theme": "Jobs and people",
+  "id": "noun:Koch"
+ },
+ {
+  "word": "Bäcker",
+  "type": "noun",
+  "article": "der",
+  "plural": "Bäcker",
+  "en": "baker",
+  "theme": "Jobs and people",
+  "id": "noun:Bäcker"
+ },
+ {
+  "word": "Ingenieur",
+  "type": "noun",
+  "article": "der",
+  "plural": "Ingenieure",
+  "en": "engineer",
+  "theme": "Jobs and people",
+  "id": "noun:Ingenieur"
+ },
+ {
+  "word": "Krankenpfleger",
+  "type": "noun",
+  "article": "der",
+  "plural": "Krankenpfleger",
+  "en": "nurse",
+  "theme": "Jobs and people",
+  "id": "noun:Krankenpfleger"
+ },
+ {
+  "word": "Zahnarzt",
+  "type": "noun",
+  "article": "der",
+  "plural": "Zahnärzte",
+  "en": "dentist",
+  "theme": "Jobs and people",
+  "id": "noun:Zahnarzt"
+ },
+ {
+  "word": "Anwalt",
+  "type": "noun",
+  "article": "der",
+  "plural": "Anwälte",
+  "en": "lawyer",
+  "theme": "Jobs and people",
+  "id": "noun:Anwalt"
+ },
+ {
+  "word": "Beamte",
+  "type": "noun",
+  "article": "der",
+  "plural": "Beamten",
+  "en": "official",
+  "theme": "Jobs and people",
+  "id": "noun:Beamte"
+ },
+ {
+  "word": "Hausmeister",
+  "type": "noun",
+  "article": "der",
+  "plural": "Hausmeister",
+  "en": "caretaker",
+  "theme": "Jobs and people",
+  "id": "noun:Hausmeister"
+ },
+ {
+  "word": "Mitbewohner",
+  "type": "noun",
+  "article": "der",
+  "plural": "Mitbewohner",
+  "en": "flatmate",
+  "theme": "Jobs and people",
+  "id": "noun:Mitbewohner"
+ },
+ {
+  "word": "Kunde",
+  "type": "noun",
+  "article": "der",
+  "plural": "Kunden",
+  "en": "customer",
+  "theme": "Jobs and people",
+  "id": "noun:Kunde"
+ },
+ {
+  "word": "Mitarbeiter",
+  "type": "noun",
+  "article": "der",
+  "plural": "Mitarbeiter",
+  "en": "employee",
+  "theme": "Jobs and people",
+  "id": "noun:Mitarbeiter"
+ },
+ {
+  "word": "Praktikant",
+  "type": "noun",
+  "article": "der",
+  "plural": "Praktikanten",
+  "en": "intern",
+  "theme": "Jobs and people",
+  "id": "noun:Praktikant"
+ },
+ {
+  "word": "Rentner",
+  "type": "noun",
+  "article": "der",
+  "plural": "Rentner",
+  "en": "pensioner",
+  "theme": "Jobs and people",
+  "id": "noun:Rentner"
+ },
+ {
+  "word": "Junge",
+  "type": "noun",
+  "article": "der",
+  "plural": "Jungen",
+  "en": "boy",
+  "theme": "Jobs and people",
+  "id": "noun:Junge"
+ },
+ {
+  "word": "Mädchen",
+  "type": "noun",
+  "article": "das",
+  "plural": "Mädchen",
+  "en": "girl",
+  "theme": "Jobs and people",
+  "id": "noun:Mädchen"
+ },
+ {
+  "word": "Baby",
+  "type": "noun",
+  "article": "das",
+  "plural": "Babys",
+  "en": "baby",
+  "theme": "Jobs and people",
+  "id": "noun:Baby"
+ },
+ {
+  "word": "Opa",
+  "type": "noun",
+  "article": "der",
+  "plural": "Opas",
+  "en": "grandpa",
+  "theme": "Jobs and people",
+  "id": "noun:Opa"
+ },
+ {
+  "word": "Oma",
+  "type": "noun",
+  "article": "die",
+  "plural": "Omas",
+  "en": "grandma",
+  "theme": "Jobs and people",
+  "id": "noun:Oma"
+ },
+ {
+  "word": "Onkel",
+  "type": "noun",
+  "article": "der",
+  "plural": "Onkel",
+  "en": "uncle",
+  "theme": "Jobs and people",
+  "id": "noun:Onkel"
+ },
+ {
+  "word": "Tante",
+  "type": "noun",
+  "article": "die",
+  "plural": "Tanten",
+  "en": "aunt",
+  "theme": "Jobs and people",
+  "id": "noun:Tante"
+ },
+ {
+  "word": "Cousin",
+  "type": "noun",
+  "article": "der",
+  "plural": "Cousins",
+  "en": "cousin",
+  "theme": "Jobs and people",
+  "id": "noun:Cousin"
+ },
+ {
+  "word": "Ehemann",
+  "type": "noun",
+  "article": "der",
+  "plural": "Ehemänner",
+  "en": "husband",
+  "theme": "Jobs and people",
+  "id": "noun:Ehemann"
+ },
+ {
+  "word": "Ehefrau",
+  "type": "noun",
+  "article": "die",
+  "plural": "Ehefrauen",
+  "en": "wife",
+  "theme": "Jobs and people",
+  "id": "noun:Ehefrau"
+ },
+ {
+  "word": "Partner",
+  "type": "noun",
+  "article": "der",
+  "plural": "Partner",
+  "en": "partner",
+  "theme": "Jobs and people",
+  "id": "noun:Partner"
+ },
+ {
+  "word": "Fremde",
+  "type": "noun",
+  "article": "der",
+  "plural": "Fremden",
+  "en": "stranger",
+  "theme": "Jobs and people",
+  "id": "noun:Fremde"
+ },
+ {
+  "word": "sein",
+  "type": "verb",
+  "en": "be",
+  "theme": "verb",
+  "id": "verb:sein"
+ },
+ {
+  "word": "haben",
+  "type": "verb",
+  "en": "have",
+  "theme": "verb",
+  "id": "verb:haben"
+ },
+ {
+  "word": "werden",
+  "type": "verb",
+  "en": "become",
+  "theme": "verb",
+  "id": "verb:werden"
+ },
+ {
+  "word": "können",
+  "type": "verb",
+  "en": "can",
+  "theme": "verb",
+  "id": "verb:können"
+ },
+ {
+  "word": "müssen",
+  "type": "verb",
+  "en": "must",
+  "theme": "verb",
+  "id": "verb:müssen"
+ },
+ {
+  "word": "wollen",
+  "type": "verb",
+  "en": "want",
+  "theme": "verb",
+  "id": "verb:wollen"
+ },
+ {
+  "word": "sollen",
+  "type": "verb",
+  "en": "should",
+  "theme": "verb",
+  "id": "verb:sollen"
+ },
+ {
+  "word": "dürfen",
+  "type": "verb",
+  "en": "be allowed",
+  "theme": "verb",
+  "id": "verb:dürfen"
+ },
+ {
+  "word": "mögen",
+  "type": "verb",
+  "en": "like",
+  "theme": "verb",
+  "id": "verb:mögen"
+ },
+ {
+  "word": "gehen",
+  "type": "verb",
+  "en": "go",
+  "theme": "verb",
+  "id": "verb:gehen"
+ },
+ {
+  "word": "kommen",
+  "type": "verb",
+  "en": "come",
+  "theme": "verb",
+  "id": "verb:kommen"
+ },
+ {
+  "word": "fahren",
+  "type": "verb",
+  "en": "drive or ride",
+  "theme": "verb",
+  "id": "verb:fahren"
+ },
+ {
+  "word": "laufen",
+  "type": "verb",
+  "en": "run or walk",
+  "theme": "verb",
+  "id": "verb:laufen"
+ },
+ {
+  "word": "fliegen",
+  "type": "verb",
+  "en": "fly",
+  "theme": "verb",
+  "id": "verb:fliegen"
+ },
+ {
+  "word": "bleiben",
+  "type": "verb",
+  "en": "stay",
+  "theme": "verb",
+  "id": "verb:bleiben"
+ },
+ {
+  "word": "wohnen",
+  "type": "verb",
+  "en": "live",
+  "theme": "verb",
+  "id": "verb:wohnen"
+ },
+ {
+  "word": "leben",
+  "type": "verb",
+  "en": "be alive",
+  "theme": "verb",
+  "id": "verb:leben"
+ },
+ {
+  "word": "arbeiten",
+  "type": "verb",
+  "en": "work",
+  "theme": "verb",
+  "id": "verb:arbeiten"
+ },
+ {
+  "word": "lernen",
+  "type": "verb",
+  "en": "learn",
+  "theme": "verb",
+  "id": "verb:lernen"
+ },
+ {
+  "word": "studieren",
+  "type": "verb",
+  "en": "study",
+  "theme": "verb",
+  "id": "verb:studieren"
+ },
+ {
+  "word": "sprechen",
+  "type": "verb",
+  "en": "speak",
+  "theme": "verb",
+  "id": "verb:sprechen"
+ },
+ {
+  "word": "sagen",
+  "type": "verb",
+  "en": "say",
+  "theme": "verb",
+  "id": "verb:sagen"
+ },
+ {
+  "word": "fragen",
+  "type": "verb",
+  "en": "ask",
+  "theme": "verb",
+  "id": "verb:fragen"
+ },
+ {
+  "word": "antworten",
+  "type": "verb",
+  "en": "answer",
+  "theme": "verb",
+  "id": "verb:antworten"
+ },
+ {
+  "word": "erzählen",
+  "type": "verb",
+  "en": "tell",
+  "theme": "verb",
+  "id": "verb:erzählen"
+ },
+ {
+  "word": "erklären",
+  "type": "verb",
+  "en": "explain",
+  "theme": "verb",
+  "id": "verb:erklären"
+ },
+ {
+  "word": "verstehen",
+  "type": "verb",
+  "en": "understand",
+  "theme": "verb",
+  "id": "verb:verstehen"
+ },
+ {
+  "word": "wiederholen",
+  "type": "verb",
+  "en": "repeat",
+  "theme": "verb",
+  "id": "verb:wiederholen"
+ },
+ {
+  "word": "lesen",
+  "type": "verb",
+  "en": "read",
+  "theme": "verb",
+  "id": "verb:lesen"
+ },
+ {
+  "word": "schreiben",
+  "type": "verb",
+  "en": "write",
+  "theme": "verb",
+  "id": "verb:schreiben"
+ },
+ {
+  "word": "hören",
+  "type": "verb",
+  "en": "hear",
+  "theme": "verb",
+  "id": "verb:hören"
+ },
+ {
+  "word": "sehen",
+  "type": "verb",
+  "en": "see",
+  "theme": "verb",
+  "id": "verb:sehen"
+ },
+ {
+  "word": "zeigen",
+  "type": "verb",
+  "en": "show",
+  "theme": "verb",
+  "id": "verb:zeigen"
+ },
+ {
+  "word": "geben",
+  "type": "verb",
+  "en": "give",
+  "theme": "verb",
+  "id": "verb:geben"
+ },
+ {
+  "word": "nehmen",
+  "type": "verb",
+  "en": "take",
+  "theme": "verb",
+  "id": "verb:nehmen"
+ },
+ {
+  "word": "bringen",
+  "type": "verb",
+  "en": "bring",
+  "theme": "verb",
+  "id": "verb:bringen"
+ },
+ {
+  "word": "holen",
+  "type": "verb",
+  "en": "fetch",
+  "theme": "verb",
+  "id": "verb:holen"
+ },
+ {
+  "word": "bekommen",
+  "type": "verb",
+  "en": "receive",
+  "theme": "verb",
+  "id": "verb:bekommen"
+ },
+ {
+  "word": "schicken",
+  "type": "verb",
+  "en": "send",
+  "theme": "verb",
+  "id": "verb:schicken"
+ },
+ {
+  "word": "kaufen",
+  "type": "verb",
+  "en": "buy",
+  "theme": "verb",
+  "id": "verb:kaufen"
+ },
+ {
+  "word": "verkaufen",
+  "type": "verb",
+  "en": "sell",
+  "theme": "verb",
+  "id": "verb:verkaufen"
+ },
+ {
+  "word": "bezahlen",
+  "type": "verb",
+  "en": "pay",
+  "theme": "verb",
+  "id": "verb:bezahlen"
+ },
+ {
+  "word": "kosten",
+  "type": "verb",
+  "en": "cost",
+  "theme": "verb",
+  "id": "verb:kosten"
+ },
+ {
+  "word": "sparen",
+  "type": "verb",
+  "en": "save",
+  "theme": "verb",
+  "id": "verb:sparen"
+ },
+ {
+  "word": "mieten",
+  "type": "verb",
+  "en": "rent",
+  "theme": "verb",
+  "id": "verb:mieten"
+ },
+ {
+  "word": "vermieten",
+  "type": "verb",
+  "en": "let",
+  "theme": "verb",
+  "id": "verb:vermieten"
+ },
+ {
+  "word": "öffnen",
+  "type": "verb",
+  "en": "open",
+  "theme": "verb",
+  "id": "verb:öffnen"
+ },
+ {
+  "word": "schließen",
+  "type": "verb",
+  "en": "close",
+  "theme": "verb",
+  "id": "verb:schließen"
+ },
+ {
+  "word": "beginnen",
+  "type": "verb",
+  "en": "begin",
+  "theme": "verb",
+  "id": "verb:beginnen"
+ },
+ {
+  "word": "anfangen",
+  "type": "verb",
+  "en": "start",
+  "theme": "verb",
+  "id": "verb:anfangen"
+ },
+ {
+  "word": "enden",
+  "type": "verb",
+  "en": "end",
+  "theme": "verb",
+  "id": "verb:enden"
+ },
+ {
+  "word": "warten",
+  "type": "verb",
+  "en": "wait",
+  "theme": "verb",
+  "id": "verb:warten"
+ },
+ {
+  "word": "suchen",
+  "type": "verb",
+  "en": "search",
+  "theme": "verb",
+  "id": "verb:suchen"
+ },
+ {
+  "word": "finden",
+  "type": "verb",
+  "en": "find",
+  "theme": "verb",
+  "id": "verb:finden"
+ },
+ {
+  "word": "verlieren",
+  "type": "verb",
+  "en": "lose",
+  "theme": "verb",
+  "id": "verb:verlieren"
+ },
+ {
+  "word": "vergessen",
+  "type": "verb",
+  "en": "forget",
+  "theme": "verb",
+  "id": "verb:vergessen"
+ },
+ {
+  "word": "erinnern",
+  "type": "verb",
+  "en": "remind",
+  "theme": "verb",
+  "id": "verb:erinnern"
+ },
+ {
+  "word": "denken",
+  "type": "verb",
+  "en": "think",
+  "theme": "verb",
+  "id": "verb:denken"
+ },
+ {
+  "word": "glauben",
+  "type": "verb",
+  "en": "believe",
+  "theme": "verb",
+  "id": "verb:glauben"
+ },
+ {
+  "word": "wissen",
+  "type": "verb",
+  "en": "know a fact",
+  "theme": "verb",
+  "id": "verb:wissen"
+ },
+ {
+  "word": "kennen",
+  "type": "verb",
+  "en": "know someone",
+  "theme": "verb",
+  "id": "verb:kennen"
+ },
+ {
+  "word": "meinen",
+  "type": "verb",
+  "en": "mean",
+  "theme": "verb",
+  "id": "verb:meinen"
+ },
+ {
+  "word": "hoffen",
+  "type": "verb",
+  "en": "hope",
+  "theme": "verb",
+  "id": "verb:hoffen"
+ },
+ {
+  "word": "brauchen",
+  "type": "verb",
+  "en": "need",
+  "theme": "verb",
+  "id": "verb:brauchen"
+ },
+ {
+  "word": "helfen",
+  "type": "verb",
+  "en": "help",
+  "theme": "verb",
+  "id": "verb:helfen"
+ },
+ {
+  "word": "danken",
+  "type": "verb",
+  "en": "thank",
+  "theme": "verb",
+  "id": "verb:danken"
+ },
+ {
+  "word": "bitten",
+  "type": "verb",
+  "en": "request",
+  "theme": "verb",
+  "id": "verb:bitten"
+ },
+ {
+  "word": "einladen",
+  "type": "verb",
+  "en": "invite",
+  "theme": "verb",
+  "id": "verb:einladen"
+ },
+ {
+  "word": "besuchen",
+  "type": "verb",
+  "en": "visit",
+  "theme": "verb",
+  "id": "verb:besuchen"
+ },
+ {
+  "word": "treffen",
+  "type": "verb",
+  "en": "meet",
+  "theme": "verb",
+  "id": "verb:treffen"
+ },
+ {
+  "word": "anrufen",
+  "type": "verb",
+  "en": "phone",
+  "theme": "verb",
+  "id": "verb:anrufen"
+ },
+ {
+  "word": "essen",
+  "type": "verb",
+  "en": "eat",
+  "theme": "verb",
+  "id": "verb:essen"
+ },
+ {
+  "word": "trinken",
+  "type": "verb",
+  "en": "drink",
+  "theme": "verb",
+  "id": "verb:trinken"
+ },
+ {
+  "word": "kochen",
+  "type": "verb",
+  "en": "cook",
+  "theme": "verb",
+  "id": "verb:kochen"
+ },
+ {
+  "word": "backen",
+  "type": "verb",
+  "en": "bake",
+  "theme": "verb",
+  "id": "verb:backen"
+ },
+ {
+  "word": "bestellen",
+  "type": "verb",
+  "en": "order",
+  "theme": "verb",
+  "id": "verb:bestellen"
+ },
+ {
+  "word": "schmecken",
+  "type": "verb",
+  "en": "taste",
+  "theme": "verb",
+  "id": "verb:schmecken"
+ },
+ {
+  "word": "schlafen",
+  "type": "verb",
+  "en": "sleep",
+  "theme": "verb",
+  "id": "verb:schlafen"
+ },
+ {
+  "word": "aufstehen",
+  "type": "verb",
+  "en": "get up",
+  "theme": "verb",
+  "id": "verb:aufstehen"
+ },
+ {
+  "word": "duschen",
+  "type": "verb",
+  "en": "shower",
+  "theme": "verb",
+  "id": "verb:duschen"
+ },
+ {
+  "word": "waschen",
+  "type": "verb",
+  "en": "wash",
+  "theme": "verb",
+  "id": "verb:waschen"
+ },
+ {
+  "word": "putzen",
+  "type": "verb",
+  "en": "clean",
+  "theme": "verb",
+  "id": "verb:putzen"
+ },
+ {
+  "word": "aufräumen",
+  "type": "verb",
+  "en": "tidy",
+  "theme": "verb",
+  "id": "verb:aufräumen"
+ },
+ {
+  "word": "anziehen",
+  "type": "verb",
+  "en": "put on",
+  "theme": "verb",
+  "id": "verb:anziehen"
+ },
+ {
+  "word": "ausziehen",
+  "type": "verb",
+  "en": "take off or move out",
+  "theme": "verb",
+  "id": "verb:ausziehen"
+ },
+ {
+  "word": "einziehen",
+  "type": "verb",
+  "en": "move in",
+  "theme": "verb",
+  "id": "verb:einziehen"
+ },
+ {
+  "word": "umziehen",
+  "type": "verb",
+  "en": "move house",
+  "theme": "verb",
+  "id": "verb:umziehen"
+ },
+ {
+  "word": "einkaufen",
+  "type": "verb",
+  "en": "go shopping",
+  "theme": "verb",
+  "id": "verb:einkaufen"
+ },
+ {
+  "word": "abholen",
+  "type": "verb",
+  "en": "pick up",
+  "theme": "verb",
+  "id": "verb:abholen"
+ },
+ {
+  "word": "ankommen",
+  "type": "verb",
+  "en": "arrive",
+  "theme": "verb",
+  "id": "verb:ankommen"
+ },
+ {
+  "word": "abfahren",
+  "type": "verb",
+  "en": "depart",
+  "theme": "verb",
+  "id": "verb:abfahren"
+ },
+ {
+  "word": "einsteigen",
+  "type": "verb",
+  "en": "get on",
+  "theme": "verb",
+  "id": "verb:einsteigen"
+ },
+ {
+  "word": "aussteigen",
+  "type": "verb",
+  "en": "get off",
+  "theme": "verb",
+  "id": "verb:aussteigen"
+ },
+ {
+  "word": "umsteigen",
+  "type": "verb",
+  "en": "change trains",
+  "theme": "verb",
+  "id": "verb:umsteigen"
+ },
+ {
+  "word": "unterschreiben",
+  "type": "verb",
+  "en": "sign",
+  "theme": "verb",
+  "id": "verb:unterschreiben"
+ },
+ {
+  "word": "ausfüllen",
+  "type": "verb",
+  "en": "fill in",
+  "theme": "verb",
+  "id": "verb:ausfüllen"
+ },
+ {
+  "word": "beantragen",
+  "type": "verb",
+  "en": "apply for",
+  "theme": "verb",
+  "id": "verb:beantragen"
+ },
+ {
+  "word": "bestätigen",
+  "type": "verb",
+  "en": "confirm",
+  "theme": "verb",
+  "id": "verb:bestätigen"
+ },
+ {
+  "word": "absagen",
+  "type": "verb",
+  "en": "cancel",
+  "theme": "verb",
+  "id": "verb:absagen"
+ },
+ {
+  "word": "verschieben",
+  "type": "verb",
+  "en": "postpone",
+  "theme": "verb",
+  "id": "verb:verschieben"
+ },
+ {
+  "word": "vereinbaren",
+  "type": "verb",
+  "en": "arrange",
+  "theme": "verb",
+  "id": "verb:vereinbaren"
+ },
+ {
+  "word": "kündigen",
+  "type": "verb",
+  "en": "give notice",
+  "theme": "verb",
+  "id": "verb:kündigen"
+ },
+ {
+  "word": "versichern",
+  "type": "verb",
+  "en": "insure",
+  "theme": "verb",
+  "id": "verb:versichern"
+ },
+ {
+  "word": "überweisen",
+  "type": "verb",
+  "en": "transfer money",
+  "theme": "verb",
+  "id": "verb:überweisen"
+ },
+ {
+  "word": "abheben",
+  "type": "verb",
+  "en": "withdraw",
+  "theme": "verb",
+  "id": "verb:abheben"
+ },
+ {
+  "word": "einzahlen",
+  "type": "verb",
+  "en": "deposit",
+  "theme": "verb",
+  "id": "verb:einzahlen"
+ },
+ {
+  "word": "reparieren",
+  "type": "verb",
+  "en": "repair",
+  "theme": "verb",
+  "id": "verb:reparieren"
+ },
+ {
+  "word": "funktionieren",
+  "type": "verb",
+  "en": "function",
+  "theme": "verb",
+  "id": "verb:funktionieren"
+ },
+ {
+  "word": "passieren",
+  "type": "verb",
+  "en": "happen",
+  "theme": "verb",
+  "id": "verb:passieren"
+ },
+ {
+  "word": "erlauben",
+  "type": "verb",
+  "en": "permit",
+  "theme": "verb",
+  "id": "verb:erlauben"
+ },
+ {
+  "word": "verbieten",
+  "type": "verb",
+  "en": "forbid",
+  "theme": "verb",
+  "id": "verb:verbieten"
+ },
+ {
+  "word": "empfehlen",
+  "type": "verb",
+  "en": "recommend",
+  "theme": "verb",
+  "id": "verb:empfehlen"
+ },
+ {
+  "word": "entscheiden",
+  "type": "verb",
+  "en": "decide",
+  "theme": "verb",
+  "id": "verb:entscheiden"
+ },
+ {
+  "word": "versuchen",
+  "type": "verb",
+  "en": "try",
+  "theme": "verb",
+  "id": "verb:versuchen"
+ },
+ {
+  "word": "benutzen",
+  "type": "verb",
+  "en": "use",
+  "theme": "verb",
+  "id": "verb:benutzen"
+ },
+ {
+  "word": "tragen",
+  "type": "verb",
+  "en": "carry or wear",
+  "theme": "verb",
+  "id": "verb:tragen"
+ },
+ {
+  "word": "stellen",
+  "type": "verb",
+  "en": "place upright",
+  "theme": "verb",
+  "id": "verb:stellen"
+ },
+ {
+  "word": "legen",
+  "type": "verb",
+  "en": "lay down",
+  "theme": "verb",
+  "id": "verb:legen"
+ },
+ {
+  "word": "setzen",
+  "type": "verb",
+  "en": "set",
+  "theme": "verb",
+  "id": "verb:setzen"
+ },
+ {
+  "word": "sitzen",
+  "type": "verb",
+  "en": "sit",
+  "theme": "verb",
+  "id": "verb:sitzen"
+ },
+ {
+  "word": "stehen",
+  "type": "verb",
+  "en": "stand",
+  "theme": "verb",
+  "id": "verb:stehen"
+ },
+ {
+  "word": "liegen",
+  "type": "verb",
+  "en": "lie",
+  "theme": "verb",
+  "id": "verb:liegen"
+ },
+ {
+  "word": "hängen",
+  "type": "verb",
+  "en": "hang",
+  "theme": "verb",
+  "id": "verb:hängen"
+ },
+ {
+  "word": "fühlen",
+  "type": "verb",
+  "en": "feel",
+  "theme": "verb",
+  "id": "verb:fühlen"
+ },
+ {
+  "word": "husten",
+  "type": "verb",
+  "en": "cough",
+  "theme": "verb",
+  "id": "verb:husten"
+ },
+ {
+  "word": "bluten",
+  "type": "verb",
+  "en": "bleed",
+  "theme": "verb",
+  "id": "verb:bluten"
+ },
+ {
+  "word": "untersuchen",
+  "type": "verb",
+  "en": "examine",
+  "theme": "verb",
+  "id": "verb:untersuchen"
+ },
+ {
+  "word": "lachen",
+  "type": "verb",
+  "en": "laugh",
+  "theme": "verb",
+  "id": "verb:lachen"
+ },
+ {
+  "word": "weinen",
+  "type": "verb",
+  "en": "cry",
+  "theme": "verb",
+  "id": "verb:weinen"
+ },
+ {
+  "word": "spielen",
+  "type": "verb",
+  "en": "play",
+  "theme": "verb",
+  "id": "verb:spielen"
+ },
+ {
+  "word": "singen",
+  "type": "verb",
+  "en": "sing",
+  "theme": "verb",
+  "id": "verb:singen"
+ },
+ {
+  "word": "tanzen",
+  "type": "verb",
+  "en": "dance",
+  "theme": "verb",
+  "id": "verb:tanzen"
+ },
+ {
+  "word": "schwimmen",
+  "type": "verb",
+  "en": "swim",
+  "theme": "verb",
+  "id": "verb:schwimmen"
+ },
+ {
+  "word": "reisen",
+  "type": "verb",
+  "en": "travel",
+  "theme": "verb",
+  "id": "verb:reisen"
+ },
+ {
+  "word": "buchen",
+  "type": "verb",
+  "en": "book",
+  "theme": "verb",
+  "id": "verb:buchen"
+ },
+ {
+  "word": "packen",
+  "type": "verb",
+  "en": "pack",
+  "theme": "verb",
+  "id": "verb:packen"
+ },
+ {
+  "word": "parken",
+  "type": "verb",
+  "en": "park",
+  "theme": "verb",
+  "id": "verb:parken"
+ },
+ {
+  "word": "tanken",
+  "type": "verb",
+  "en": "refuel",
+  "theme": "verb",
+  "id": "verb:tanken"
+ },
+ {
+  "word": "drucken",
+  "type": "verb",
+  "en": "print",
+  "theme": "verb",
+  "id": "verb:drucken"
+ },
+ {
+  "word": "speichern",
+  "type": "verb",
+  "en": "store data",
+  "theme": "verb",
+  "id": "verb:speichern"
+ },
+ {
+  "word": "löschen",
+  "type": "verb",
+  "en": "delete",
+  "theme": "verb",
+  "id": "verb:löschen"
+ },
+ {
+  "word": "herunterladen",
+  "type": "verb",
+  "en": "download",
+  "theme": "verb",
+  "id": "verb:herunterladen"
+ },
+ {
+  "word": "machen",
+  "type": "verb",
+  "en": "do or make",
+  "theme": "verb",
+  "id": "verb:machen"
+ },
+ {
+  "word": "tun",
+  "type": "verb",
+  "en": "do",
+  "theme": "verb",
+  "id": "verb:tun"
+ },
+ {
+  "word": "lassen",
+  "type": "verb",
+  "en": "let",
+  "theme": "verb",
+  "id": "verb:lassen"
+ },
+ {
+  "word": "heißen",
+  "type": "verb",
+  "en": "be called",
+  "theme": "verb",
+  "id": "verb:heißen"
+ },
+ {
+  "word": "gehören",
+  "type": "verb",
+  "en": "belong",
+  "theme": "verb",
+  "id": "verb:gehören"
+ },
+ {
+  "word": "gefallen",
+  "type": "verb",
+  "en": "please",
+  "theme": "verb",
+  "id": "verb:gefallen"
+ },
+ {
+  "word": "passen",
+  "type": "verb",
+  "en": "fit",
+  "theme": "verb",
+  "id": "verb:passen"
+ },
+ {
+  "word": "folgen",
+  "type": "verb",
+  "en": "follow",
+  "theme": "verb",
+  "id": "verb:folgen"
+ },
+ {
+  "word": "führen",
+  "type": "verb",
+  "en": "lead",
+  "theme": "verb",
+  "id": "verb:führen"
+ },
+ {
+  "word": "halten",
+  "type": "verb",
+  "en": "hold or stop",
+  "theme": "verb",
+  "id": "verb:halten"
+ },
+ {
+  "word": "fallen",
+  "type": "verb",
+  "en": "fall",
+  "theme": "verb",
+  "id": "verb:fallen"
+ },
+ {
+  "word": "steigen",
+  "type": "verb",
+  "en": "climb",
+  "theme": "verb",
+  "id": "verb:steigen"
+ },
+ {
+  "word": "heben",
+  "type": "verb",
+  "en": "lift",
+  "theme": "verb",
+  "id": "verb:heben"
+ },
+ {
+  "word": "werfen",
+  "type": "verb",
+  "en": "throw",
+  "theme": "verb",
+  "id": "verb:werfen"
+ },
+ {
+  "word": "fangen",
+  "type": "verb",
+  "en": "catch",
+  "theme": "verb",
+  "id": "verb:fangen"
+ },
+ {
+  "word": "ziehen",
+  "type": "verb",
+  "en": "pull",
+  "theme": "verb",
+  "id": "verb:ziehen"
+ },
+ {
+  "word": "drücken",
+  "type": "verb",
+  "en": "push",
+  "theme": "verb",
+  "id": "verb:drücken"
+ },
+ {
+  "word": "schieben",
+  "type": "verb",
+  "en": "shove",
+  "theme": "verb",
+  "id": "verb:schieben"
+ },
+ {
+  "word": "schneiden",
+  "type": "verb",
+  "en": "cut",
+  "theme": "verb",
+  "id": "verb:schneiden"
+ },
+ {
+  "word": "mischen",
+  "type": "verb",
+  "en": "mix",
+  "theme": "verb",
+  "id": "verb:mischen"
+ },
+ {
+  "word": "braten",
+  "type": "verb",
+  "en": "fry",
+  "theme": "verb",
+  "id": "verb:braten"
+ },
+ {
+  "word": "grillen",
+  "type": "verb",
+  "en": "grill",
+  "theme": "verb",
+  "id": "verb:grillen"
+ },
+ {
+  "word": "probieren",
+  "type": "verb",
+  "en": "taste or try",
+  "theme": "verb",
+  "id": "verb:probieren"
+ },
+ {
+  "word": "reservieren",
+  "type": "verb",
+  "en": "reserve",
+  "theme": "verb",
+  "id": "verb:reservieren"
+ },
+ {
+  "word": "servieren",
+  "type": "verb",
+  "en": "serve",
+  "theme": "verb",
+  "id": "verb:servieren"
+ },
+ {
+  "word": "liefern",
+  "type": "verb",
+  "en": "deliver",
+  "theme": "verb",
+  "id": "verb:liefern"
+ },
+ {
+  "word": "tauschen",
+  "type": "verb",
+  "en": "exchange",
+  "theme": "verb",
+  "id": "verb:tauschen"
+ },
+ {
+  "word": "umtauschen",
+  "type": "verb",
+  "en": "return for exchange",
+  "theme": "verb",
+  "id": "verb:umtauschen"
+ },
+ {
+  "word": "zurückgeben",
+  "type": "verb",
+  "en": "give back",
+  "theme": "verb",
+  "id": "verb:zurückgeben"
+ },
+ {
+  "word": "leihen",
+  "type": "verb",
+  "en": "lend",
+  "theme": "verb",
+  "id": "verb:leihen"
+ },
+ {
+  "word": "schenken",
+  "type": "verb",
+  "en": "give as a gift",
+  "theme": "verb",
+  "id": "verb:schenken"
+ },
+ {
+  "word": "verdienen",
+  "type": "verb",
+  "en": "earn",
+  "theme": "verb",
+  "id": "verb:verdienen"
+ },
+ {
+  "word": "ausgeben",
+  "type": "verb",
+  "en": "spend",
+  "theme": "verb",
+  "id": "verb:ausgeben"
+ },
+ {
+  "word": "wechseln",
+  "type": "verb",
+  "en": "change",
+  "theme": "verb",
+  "id": "verb:wechseln"
+ },
+ {
+  "word": "ändern",
+  "type": "verb",
+  "en": "alter",
+  "theme": "verb",
+  "id": "verb:ändern"
+ },
+ {
+  "word": "verbessern",
+  "type": "verb",
+  "en": "improve",
+  "theme": "verb",
+  "id": "verb:verbessern"
+ },
+ {
+  "word": "korrigieren",
+  "type": "verb",
+  "en": "correct",
+  "theme": "verb",
+  "id": "verb:korrigieren"
+ },
+ {
+  "word": "prüfen",
+  "type": "verb",
+  "en": "check",
+  "theme": "verb",
+  "id": "verb:prüfen"
+ },
+ {
+  "word": "vergleichen",
+  "type": "verb",
+  "en": "compare",
+  "theme": "verb",
+  "id": "verb:vergleichen"
+ },
+ {
+  "word": "wählen",
+  "type": "verb",
+  "en": "choose or dial",
+  "theme": "verb",
+  "id": "verb:wählen"
+ },
+ {
+  "word": "aussuchen",
+  "type": "verb",
+  "en": "pick out",
+  "theme": "verb",
+  "id": "verb:aussuchen"
+ },
+ {
+  "word": "planen",
+  "type": "verb",
+  "en": "plan",
+  "theme": "verb",
+  "id": "verb:planen"
+ },
+ {
+  "word": "organisieren",
+  "type": "verb",
+  "en": "organise",
+  "theme": "verb",
+  "id": "verb:organisieren"
+ },
+ {
+  "word": "vorbereiten",
+  "type": "verb",
+  "en": "prepare",
+  "theme": "verb",
+  "id": "verb:vorbereiten"
+ },
+ {
+  "word": "erledigen",
+  "type": "verb",
+  "en": "get done",
+  "theme": "verb",
+  "id": "verb:erledigen"
+ },
+ {
+  "word": "schaffen",
+  "type": "verb",
+  "en": "manage",
+  "theme": "verb",
+  "id": "verb:schaffen"
+ },
+ {
+  "word": "üben",
+  "type": "verb",
+  "en": "practise",
+  "theme": "verb",
+  "id": "verb:üben"
+ },
+ {
+  "word": "wünschen",
+  "type": "verb",
+  "en": "wish",
+  "theme": "verb",
+  "id": "verb:wünschen"
+ },
+ {
+  "word": "freuen",
+  "type": "verb",
+  "en": "be glad",
+  "theme": "verb",
+  "id": "verb:freuen"
+ },
+ {
+  "word": "ärgern",
+  "type": "verb",
+  "en": "annoy",
+  "theme": "verb",
+  "id": "verb:ärgern"
+ },
+ {
+  "word": "sorgen",
+  "type": "verb",
+  "en": "worry",
+  "theme": "verb",
+  "id": "verb:sorgen"
+ },
+ {
+  "word": "stören",
+  "type": "verb",
+  "en": "disturb",
+  "theme": "verb",
+  "id": "verb:stören"
+ },
+ {
+  "word": "entschuldigen",
+  "type": "verb",
+  "en": "excuse",
+  "theme": "verb",
+  "id": "verb:entschuldigen"
+ },
+ {
+  "word": "beschweren",
+  "type": "verb",
+  "en": "complain",
+  "theme": "verb",
+  "id": "verb:beschweren"
+ },
+ {
+  "word": "streiten",
+  "type": "verb",
+  "en": "argue",
+  "theme": "verb",
+  "id": "verb:streiten"
+ },
+ {
+  "word": "diskutieren",
+  "type": "verb",
+  "en": "discuss",
+  "theme": "verb",
+  "id": "verb:diskutieren"
+ },
+ {
+  "word": "überlegen",
+  "type": "verb",
+  "en": "consider",
+  "theme": "verb",
+  "id": "verb:überlegen"
+ },
+ {
+  "word": "merken",
+  "type": "verb",
+  "en": "notice",
+  "theme": "verb",
+  "id": "verb:merken"
+ },
+ {
+  "word": "bemerken",
+  "type": "verb",
+  "en": "remark",
+  "theme": "verb",
+  "id": "verb:bemerken"
+ },
+ {
+  "word": "vermissen",
+  "type": "verb",
+  "en": "miss",
+  "theme": "verb",
+  "id": "verb:vermissen"
+ },
+ {
+  "word": "lieben",
+  "type": "verb",
+  "en": "love",
+  "theme": "verb",
+  "id": "verb:lieben"
+ },
+ {
+  "word": "hassen",
+  "type": "verb",
+  "en": "hate",
+  "theme": "verb",
+  "id": "verb:hassen"
+ },
+ {
+  "word": "heiraten",
+  "type": "verb",
+  "en": "marry",
+  "theme": "verb",
+  "id": "verb:heiraten"
+ },
+ {
+  "word": "wachsen",
+  "type": "verb",
+  "en": "grow",
+  "theme": "verb",
+  "id": "verb:wachsen"
+ },
+ {
+  "word": "sterben",
+  "type": "verb",
+  "en": "die",
+  "theme": "verb",
+  "id": "verb:sterben"
+ },
+ {
+  "word": "atmen",
+  "type": "verb",
+  "en": "breathe",
+  "theme": "verb",
+  "id": "verb:atmen"
+ },
+ {
+  "word": "niesen",
+  "type": "verb",
+  "en": "sneeze",
+  "theme": "verb",
+  "id": "verb:niesen"
+ },
+ {
+  "word": "schwitzen",
+  "type": "verb",
+  "en": "sweat",
+  "theme": "verb",
+  "id": "verb:schwitzen"
+ },
+ {
+  "word": "frieren",
+  "type": "verb",
+  "en": "be cold",
+  "theme": "verb",
+  "id": "verb:frieren"
+ },
+ {
+  "word": "ausruhen",
+  "type": "verb",
+  "en": "rest",
+  "theme": "verb",
+  "id": "verb:ausruhen"
+ },
+ {
+  "word": "verletzen",
+  "type": "verb",
+  "en": "injure",
+  "theme": "verb",
+  "id": "verb:verletzen"
+ },
+ {
+  "word": "heilen",
+  "type": "verb",
+  "en": "heal",
+  "theme": "verb",
+  "id": "verb:heilen"
+ },
+ {
+  "word": "impfen",
+  "type": "verb",
+  "en": "vaccinate",
+  "theme": "verb",
+  "id": "verb:impfen"
+ },
+ {
+  "word": "rauchen",
+  "type": "verb",
+  "en": "smoke",
+  "theme": "verb",
+  "id": "verb:rauchen"
+ },
+ {
+  "word": "klingeln",
+  "type": "verb",
+  "en": "ring",
+  "theme": "verb",
+  "id": "verb:klingeln"
+ },
+ {
+  "word": "klopfen",
+  "type": "verb",
+  "en": "knock",
+  "theme": "verb",
+  "id": "verb:klopfen"
+ },
+ {
+  "word": "einschalten",
+  "type": "verb",
+  "en": "switch on",
+  "theme": "verb",
+  "id": "verb:einschalten"
+ },
+ {
+  "word": "ausschalten",
+  "type": "verb",
+  "en": "switch off",
+  "theme": "verb",
+  "id": "verb:ausschalten"
+ },
+ {
+  "word": "aufmachen",
+  "type": "verb",
+  "en": "open up",
+  "theme": "verb",
+  "id": "verb:aufmachen"
+ },
+ {
+  "word": "zumachen",
+  "type": "verb",
+  "en": "close up",
+  "theme": "verb",
+  "id": "verb:zumachen"
+ },
+ {
+  "word": "aufladen",
+  "type": "verb",
+  "en": "charge",
+  "theme": "verb",
+  "id": "verb:aufladen"
+ },
+ {
+  "word": "anklicken",
+  "type": "verb",
+  "en": "click",
+  "theme": "verb",
+  "id": "verb:anklicken"
+ },
+ {
+  "word": "tippen",
+  "type": "verb",
+  "en": "type",
+  "theme": "verb",
+  "id": "verb:tippen"
+ },
+ {
+  "word": "mitbringen",
+  "type": "verb",
+  "en": "bring along",
+  "theme": "verb",
+  "id": "verb:mitbringen"
+ },
+ {
+  "word": "mitkommen",
+  "type": "verb",
+  "en": "come along",
+  "theme": "verb",
+  "id": "verb:mitkommen"
+ },
+ {
+  "word": "vorbeikommen",
+  "type": "verb",
+  "en": "drop by",
+  "theme": "verb",
+  "id": "verb:vorbeikommen"
+ },
+ {
+  "word": "weggehen",
+  "type": "verb",
+  "en": "go away",
+  "theme": "verb",
+  "id": "verb:weggehen"
+ },
+ {
+  "word": "zurückkommen",
+  "type": "verb",
+  "en": "return",
+  "theme": "verb",
+  "id": "verb:zurückkommen"
+ },
+ {
+  "word": "losgehen",
+  "type": "verb",
+  "en": "set off",
+  "theme": "verb",
+  "id": "verb:losgehen"
+ },
+ {
+  "word": "aufhören",
+  "type": "verb",
+  "en": "stop",
+  "theme": "verb",
+  "id": "verb:aufhören"
+ },
+ {
+  "word": "weitermachen",
+  "type": "verb",
+  "en": "carry on",
+  "theme": "verb",
+  "id": "verb:weitermachen"
+ },
+ {
+  "word": "verpassen",
+  "type": "verb",
+  "en": "miss a train",
+  "theme": "verb",
+  "id": "verb:verpassen"
+ },
+ {
+  "word": "überholen",
+  "type": "verb",
+  "en": "overtake",
+  "theme": "verb",
+  "id": "verb:überholen"
+ },
+ {
+  "word": "abbiegen",
+  "type": "verb",
+  "en": "turn off",
+  "theme": "verb",
+  "id": "verb:abbiegen"
+ },
+ {
+  "word": "überqueren",
+  "type": "verb",
+  "en": "cross",
+  "theme": "verb",
+  "id": "verb:überqueren"
+ },
+ {
+  "word": "gut",
+  "type": "adjective",
+  "en": "good",
+  "theme": "adjective",
+  "id": "adjective:gut"
+ },
+ {
+  "word": "schlecht",
+  "type": "adjective",
+  "en": "bad",
+  "theme": "adjective",
+  "id": "adjective:schlecht"
+ },
+ {
+  "word": "groß",
+  "type": "adjective",
+  "en": "big",
+  "theme": "adjective",
+  "id": "adjective:groß"
+ },
+ {
+  "word": "klein",
+  "type": "adjective",
+  "en": "small",
+  "theme": "adjective",
+  "id": "adjective:klein"
+ },
+ {
+  "word": "neu",
+  "type": "adjective",
+  "en": "new",
+  "theme": "adjective",
+  "id": "adjective:neu"
+ },
+ {
+  "word": "alt",
+  "type": "adjective",
+  "en": "old",
+  "theme": "adjective",
+  "id": "adjective:alt"
+ },
+ {
+  "word": "jung",
+  "type": "adjective",
+  "en": "young",
+  "theme": "adjective",
+  "id": "adjective:jung"
+ },
+ {
+  "word": "lang",
+  "type": "adjective",
+  "en": "long",
+  "theme": "adjective",
+  "id": "adjective:lang"
+ },
+ {
+  "word": "kurz",
+  "type": "adjective",
+  "en": "short",
+  "theme": "adjective",
+  "id": "adjective:kurz"
+ },
+ {
+  "word": "hoch",
+  "type": "adjective",
+  "en": "high",
+  "theme": "adjective",
+  "id": "adjective:hoch"
+ },
+ {
+  "word": "niedrig",
+  "type": "adjective",
+  "en": "low",
+  "theme": "adjective",
+  "id": "adjective:niedrig"
+ },
+ {
+  "word": "breit",
+  "type": "adjective",
+  "en": "wide",
+  "theme": "adjective",
+  "id": "adjective:breit"
+ },
+ {
+  "word": "schmal",
+  "type": "adjective",
+  "en": "narrow",
+  "theme": "adjective",
+  "id": "adjective:schmal"
+ },
+ {
+  "word": "schwer",
+  "type": "adjective",
+  "en": "heavy or difficult",
+  "theme": "adjective",
+  "id": "adjective:schwer"
+ },
+ {
+  "word": "leicht",
+  "type": "adjective",
+  "en": "light or easy",
+  "theme": "adjective",
+  "id": "adjective:leicht"
+ },
+ {
+  "word": "einfach",
+  "type": "adjective",
+  "en": "simple",
+  "theme": "adjective",
+  "id": "adjective:einfach"
+ },
+ {
+  "word": "schwierig",
+  "type": "adjective",
+  "en": "difficult",
+  "theme": "adjective",
+  "id": "adjective:schwierig"
+ },
+ {
+  "word": "schnell",
+  "type": "adjective",
+  "en": "fast",
+  "theme": "adjective",
+  "id": "adjective:schnell"
+ },
+ {
+  "word": "langsam",
+  "type": "adjective",
+  "en": "slow",
+  "theme": "adjective",
+  "id": "adjective:langsam"
+ },
+ {
+  "word": "früh",
+  "type": "adjective",
+  "en": "early",
+  "theme": "adjective",
+  "id": "adjective:früh"
+ },
+ {
+  "word": "spät",
+  "type": "adjective",
+  "en": "late",
+  "theme": "adjective",
+  "id": "adjective:spät"
+ },
+ {
+  "word": "warm",
+  "type": "adjective",
+  "en": "warm",
+  "theme": "adjective",
+  "id": "adjective:warm"
+ },
+ {
+  "word": "kalt",
+  "type": "adjective",
+  "en": "cold",
+  "theme": "adjective",
+  "id": "adjective:kalt"
+ },
+ {
+  "word": "heiß",
+  "type": "adjective",
+  "en": "hot",
+  "theme": "adjective",
+  "id": "adjective:heiß"
+ },
+ {
+  "word": "kühl",
+  "type": "adjective",
+  "en": "cool",
+  "theme": "adjective",
+  "id": "adjective:kühl"
+ },
+ {
+  "word": "nass",
+  "type": "adjective",
+  "en": "wet",
+  "theme": "adjective",
+  "id": "adjective:nass"
+ },
+ {
+  "word": "trocken",
+  "type": "adjective",
+  "en": "dry",
+  "theme": "adjective",
+  "id": "adjective:trocken"
+ },
+ {
+  "word": "sauber",
+  "type": "adjective",
+  "en": "clean",
+  "theme": "adjective",
+  "id": "adjective:sauber"
+ },
+ {
+  "word": "schmutzig",
+  "type": "adjective",
+  "en": "dirty",
+  "theme": "adjective",
+  "id": "adjective:schmutzig"
+ },
+ {
+  "word": "voll",
+  "type": "adjective",
+  "en": "full",
+  "theme": "adjective",
+  "id": "adjective:voll"
+ },
+ {
+  "word": "leer",
+  "type": "adjective",
+  "en": "empty",
+  "theme": "adjective",
+  "id": "adjective:leer"
+ },
+ {
+  "word": "offen",
+  "type": "adjective",
+  "en": "open",
+  "theme": "adjective",
+  "id": "adjective:offen"
+ },
+ {
+  "word": "geschlossen",
+  "type": "adjective",
+  "en": "closed",
+  "theme": "adjective",
+  "id": "adjective:geschlossen"
+ },
+ {
+  "word": "teuer",
+  "type": "adjective",
+  "en": "expensive",
+  "theme": "adjective",
+  "id": "adjective:teuer"
+ },
+ {
+  "word": "billig",
+  "type": "adjective",
+  "en": "cheap",
+  "theme": "adjective",
+  "id": "adjective:billig"
+ },
+ {
+  "word": "günstig",
+  "type": "adjective",
+  "en": "good value",
+  "theme": "adjective",
+  "id": "adjective:günstig"
+ },
+ {
+  "word": "kostenlos",
+  "type": "adjective",
+  "en": "free of charge",
+  "theme": "adjective",
+  "id": "adjective:kostenlos"
+ },
+ {
+  "word": "reich",
+  "type": "adjective",
+  "en": "rich",
+  "theme": "adjective",
+  "id": "adjective:reich"
+ },
+ {
+  "word": "arm",
+  "type": "adjective",
+  "en": "poor",
+  "theme": "adjective",
+  "id": "adjective:arm"
+ },
+ {
+  "word": "gesund",
+  "type": "adjective",
+  "en": "healthy",
+  "theme": "adjective",
+  "id": "adjective:gesund"
+ },
+ {
+  "word": "krank",
+  "type": "adjective",
+  "en": "ill",
+  "theme": "adjective",
+  "id": "adjective:krank"
+ },
+ {
+  "word": "müde",
+  "type": "adjective",
+  "en": "tired",
+  "theme": "adjective",
+  "id": "adjective:müde"
+ },
+ {
+  "word": "wach",
+  "type": "adjective",
+  "en": "awake",
+  "theme": "adjective",
+  "id": "adjective:wach"
+ },
+ {
+  "word": "hungrig",
+  "type": "adjective",
+  "en": "hungry",
+  "theme": "adjective",
+  "id": "adjective:hungrig"
+ },
+ {
+  "word": "durstig",
+  "type": "adjective",
+  "en": "thirsty",
+  "theme": "adjective",
+  "id": "adjective:durstig"
+ },
+ {
+  "word": "satt",
+  "type": "adjective",
+  "en": "full after eating",
+  "theme": "adjective",
+  "id": "adjective:satt"
+ },
+ {
+  "word": "glücklich",
+  "type": "adjective",
+  "en": "happy",
+  "theme": "adjective",
+  "id": "adjective:glücklich"
+ },
+ {
+  "word": "traurig",
+  "type": "adjective",
+  "en": "sad",
+  "theme": "adjective",
+  "id": "adjective:traurig"
+ },
+ {
+  "word": "froh",
+  "type": "adjective",
+  "en": "glad",
+  "theme": "adjective",
+  "id": "adjective:froh"
+ },
+ {
+  "word": "zufrieden",
+  "type": "adjective",
+  "en": "satisfied",
+  "theme": "adjective",
+  "id": "adjective:zufrieden"
+ },
+ {
+  "word": "nervös",
+  "type": "adjective",
+  "en": "nervous",
+  "theme": "adjective",
+  "id": "adjective:nervös"
+ },
+ {
+  "word": "ruhig",
+  "type": "adjective",
+  "en": "quiet",
+  "theme": "adjective",
+  "id": "adjective:ruhig"
+ },
+ {
+  "word": "laut",
+  "type": "adjective",
+  "en": "loud",
+  "theme": "adjective",
+  "id": "adjective:laut"
+ },
+ {
+  "word": "freundlich",
+  "type": "adjective",
+  "en": "friendly",
+  "theme": "adjective",
+  "id": "adjective:freundlich"
+ },
+ {
+  "word": "unfreundlich",
+  "type": "adjective",
+  "en": "unfriendly",
+  "theme": "adjective",
+  "id": "adjective:unfreundlich"
+ },
+ {
+  "word": "nett",
+  "type": "adjective",
+  "en": "nice",
+  "theme": "adjective",
+  "id": "adjective:nett"
+ },
+ {
+  "word": "höflich",
+  "type": "adjective",
+  "en": "polite",
+  "theme": "adjective",
+  "id": "adjective:höflich"
+ },
+ {
+  "word": "streng",
+  "type": "adjective",
+  "en": "strict",
+  "theme": "adjective",
+  "id": "adjective:streng"
+ },
+ {
+  "word": "lustig",
+  "type": "adjective",
+  "en": "funny",
+  "theme": "adjective",
+  "id": "adjective:lustig"
+ },
+ {
+  "word": "langweilig",
+  "type": "adjective",
+  "en": "boring",
+  "theme": "adjective",
+  "id": "adjective:langweilig"
+ },
+ {
+  "word": "interessant",
+  "type": "adjective",
+  "en": "interesting",
+  "theme": "adjective",
+  "id": "adjective:interessant"
+ },
+ {
+  "word": "spannend",
+  "type": "adjective",
+  "en": "exciting",
+  "theme": "adjective",
+  "id": "adjective:spannend"
+ },
+ {
+  "word": "wichtig",
+  "type": "adjective",
+  "en": "important",
+  "theme": "adjective",
+  "id": "adjective:wichtig"
+ },
+ {
+  "word": "dringend",
+  "type": "adjective",
+  "en": "urgent",
+  "theme": "adjective",
+  "id": "adjective:dringend"
+ },
+ {
+  "word": "möglich",
+  "type": "adjective",
+  "en": "possible",
+  "theme": "adjective",
+  "id": "adjective:möglich"
+ },
+ {
+  "word": "unmöglich",
+  "type": "adjective",
+  "en": "impossible",
+  "theme": "adjective",
+  "id": "adjective:unmöglich"
+ },
+ {
+  "word": "richtig",
+  "type": "adjective",
+  "en": "right",
+  "theme": "adjective",
+  "id": "adjective:richtig"
+ },
+ {
+  "word": "falsch",
+  "type": "adjective",
+  "en": "wrong",
+  "theme": "adjective",
+  "id": "adjective:falsch"
+ },
+ {
+  "word": "genau",
+  "type": "adjective",
+  "en": "exact",
+  "theme": "adjective",
+  "id": "adjective:genau"
+ },
+ {
+  "word": "sicher",
+  "type": "adjective",
+  "en": "safe or sure",
+  "theme": "adjective",
+  "id": "adjective:sicher"
+ },
+ {
+  "word": "gefährlich",
+  "type": "adjective",
+  "en": "dangerous",
+  "theme": "adjective",
+  "id": "adjective:gefährlich"
+ },
+ {
+  "word": "frei",
+  "type": "adjective",
+  "en": "free",
+  "theme": "adjective",
+  "id": "adjective:frei"
+ },
+ {
+  "word": "besetzt",
+  "type": "adjective",
+  "en": "occupied",
+  "theme": "adjective",
+  "id": "adjective:besetzt"
+ },
+ {
+  "word": "fertig",
+  "type": "adjective",
+  "en": "ready",
+  "theme": "adjective",
+  "id": "adjective:fertig"
+ },
+ {
+  "word": "kaputt",
+  "type": "adjective",
+  "en": "broken",
+  "theme": "adjective",
+  "id": "adjective:kaputt"
+ },
+ {
+  "word": "bekannt",
+  "type": "adjective",
+  "en": "known",
+  "theme": "adjective",
+  "id": "adjective:bekannt"
+ },
+ {
+  "word": "fremd",
+  "type": "adjective",
+  "en": "foreign",
+  "theme": "adjective",
+  "id": "adjective:fremd"
+ },
+ {
+  "word": "gleich",
+  "type": "adjective",
+  "en": "same",
+  "theme": "adjective",
+  "id": "adjective:gleich"
+ },
+ {
+  "word": "verschieden",
+  "type": "adjective",
+  "en": "different",
+  "theme": "adjective",
+  "id": "adjective:verschieden"
+ },
+ {
+  "word": "nächste",
+  "type": "adjective",
+  "en": "next",
+  "theme": "adjective",
+  "id": "adjective:nächste"
+ },
+ {
+  "word": "letzte",
+  "type": "adjective",
+  "en": "last",
+  "theme": "adjective",
+  "id": "adjective:letzte"
+ },
+ {
+  "word": "erste",
+  "type": "adjective",
+  "en": "first",
+  "theme": "adjective",
+  "id": "adjective:erste"
+ },
+ {
+  "word": "süß",
+  "type": "adjective",
+  "en": "sweet",
+  "theme": "adjective",
+  "id": "adjective:süß"
+ },
+ {
+  "word": "sauer",
+  "type": "adjective",
+  "en": "sour",
+  "theme": "adjective",
+  "id": "adjective:sauer"
+ },
+ {
+  "word": "salzig",
+  "type": "adjective",
+  "en": "salty",
+  "theme": "adjective",
+  "id": "adjective:salzig"
+ },
+ {
+  "word": "bitter",
+  "type": "adjective",
+  "en": "bitter",
+  "theme": "adjective",
+  "id": "adjective:bitter"
+ },
+ {
+  "word": "scharf",
+  "type": "adjective",
+  "en": "spicy",
+  "theme": "adjective",
+  "id": "adjective:scharf"
+ },
+ {
+  "word": "frisch",
+  "type": "adjective",
+  "en": "fresh",
+  "theme": "adjective",
+  "id": "adjective:frisch"
+ },
+ {
+  "word": "lecker",
+  "type": "adjective",
+  "en": "tasty",
+  "theme": "adjective",
+  "id": "adjective:lecker"
+ },
+ {
+  "word": "weich",
+  "type": "adjective",
+  "en": "soft",
+  "theme": "adjective",
+  "id": "adjective:weich"
+ },
+ {
+  "word": "hart",
+  "type": "adjective",
+  "en": "hard",
+  "theme": "adjective",
+  "id": "adjective:hart"
+ },
+ {
+  "word": "dick",
+  "type": "adjective",
+  "en": "thick",
+  "theme": "adjective",
+  "id": "adjective:dick"
+ },
+ {
+  "word": "dünn",
+  "type": "adjective",
+  "en": "thin",
+  "theme": "adjective",
+  "id": "adjective:dünn"
+ },
+ {
+  "word": "hell",
+  "type": "adjective",
+  "en": "bright",
+  "theme": "adjective",
+  "id": "adjective:hell"
+ },
+ {
+  "word": "dunkel",
+  "type": "adjective",
+  "en": "dark",
+  "theme": "adjective",
+  "id": "adjective:dunkel"
+ },
+ {
+  "word": "rot",
+  "type": "adjective",
+  "en": "red",
+  "theme": "adjective",
+  "id": "adjective:rot"
+ },
+ {
+  "word": "blau",
+  "type": "adjective",
+  "en": "blue",
+  "theme": "adjective",
+  "id": "adjective:blau"
+ },
+ {
+  "word": "grün",
+  "type": "adjective",
+  "en": "green",
+  "theme": "adjective",
+  "id": "adjective:grün"
+ },
+ {
+  "word": "gelb",
+  "type": "adjective",
+  "en": "yellow",
+  "theme": "adjective",
+  "id": "adjective:gelb"
+ },
+ {
+  "word": "schwarz",
+  "type": "adjective",
+  "en": "black",
+  "theme": "adjective",
+  "id": "adjective:schwarz"
+ },
+ {
+  "word": "weiß",
+  "type": "adjective",
+  "en": "white",
+  "theme": "adjective",
+  "id": "adjective:weiß"
+ },
+ {
+  "word": "grau",
+  "type": "adjective",
+  "en": "grey",
+  "theme": "adjective",
+  "id": "adjective:grau"
+ },
+ {
+  "word": "braun",
+  "type": "adjective",
+  "en": "brown",
+  "theme": "adjective",
+  "id": "adjective:braun"
+ },
+ {
+  "word": "schön",
+  "type": "adjective",
+  "en": "beautiful",
+  "theme": "adjective",
+  "id": "adjective:schön"
+ },
+ {
+  "word": "hässlich",
+  "type": "adjective",
+  "en": "ugly",
+  "theme": "adjective",
+  "id": "adjective:hässlich"
+ },
+ {
+  "word": "bequem",
+  "type": "adjective",
+  "en": "comfortable",
+  "theme": "adjective",
+  "id": "adjective:bequem"
+ },
+ {
+  "word": "praktisch",
+  "type": "adjective",
+  "en": "practical",
+  "theme": "adjective",
+  "id": "adjective:praktisch"
+ },
+ {
+  "word": "modern",
+  "type": "adjective",
+  "en": "modern",
+  "theme": "adjective",
+  "id": "adjective:modern"
+ },
+ {
+  "word": "möbliert",
+  "type": "adjective",
+  "en": "furnished",
+  "theme": "adjective",
+  "id": "adjective:möbliert"
+ },
+ {
+  "word": "pünktlich",
+  "type": "adjective",
+  "en": "punctual",
+  "theme": "adjective",
+  "id": "adjective:pünktlich"
+ },
+ {
+  "word": "ledig",
+  "type": "adjective",
+  "en": "single",
+  "theme": "adjective",
+  "id": "adjective:ledig"
+ },
+ {
+  "word": "verheiratet",
+  "type": "adjective",
+  "en": "married",
+  "theme": "adjective",
+  "id": "adjective:verheiratet"
+ },
+ {
+  "word": "stark",
+  "type": "adjective",
+  "en": "strong",
+  "theme": "adjective",
+  "id": "adjective:stark"
+ },
+ {
+  "word": "schwach",
+  "type": "adjective",
+  "en": "weak",
+  "theme": "adjective",
+  "id": "adjective:schwach"
+ },
+ {
+  "word": "weit",
+  "type": "adjective",
+  "en": "far",
+  "theme": "adjective",
+  "id": "adjective:weit"
+ },
+ {
+  "word": "nah",
+  "type": "adjective",
+  "en": "near",
+  "theme": "adjective",
+  "id": "adjective:nah"
+ },
+ {
+  "word": "eng",
+  "type": "adjective",
+  "en": "tight",
+  "theme": "adjective",
+  "id": "adjective:eng"
+ },
+ {
+  "word": "rund",
+  "type": "adjective",
+  "en": "round",
+  "theme": "adjective",
+  "id": "adjective:rund"
+ },
+ {
+  "word": "eckig",
+  "type": "adjective",
+  "en": "angular",
+  "theme": "adjective",
+  "id": "adjective:eckig"
+ },
+ {
+  "word": "spitz",
+  "type": "adjective",
+  "en": "pointed",
+  "theme": "adjective",
+  "id": "adjective:spitz"
+ },
+ {
+  "word": "glatt",
+  "type": "adjective",
+  "en": "smooth",
+  "theme": "adjective",
+  "id": "adjective:glatt"
+ },
+ {
+  "word": "rau",
+  "type": "adjective",
+  "en": "rough",
+  "theme": "adjective",
+  "id": "adjective:rau"
+ },
+ {
+  "word": "ehrlich",
+  "type": "adjective",
+  "en": "honest",
+  "theme": "adjective",
+  "id": "adjective:ehrlich"
+ },
+ {
+  "word": "fleißig",
+  "type": "adjective",
+  "en": "hard-working",
+  "theme": "adjective",
+  "id": "adjective:fleißig"
+ },
+ {
+  "word": "faul",
+  "type": "adjective",
+  "en": "lazy",
+  "theme": "adjective",
+  "id": "adjective:faul"
+ },
+ {
+  "word": "klug",
+  "type": "adjective",
+  "en": "clever",
+  "theme": "adjective",
+  "id": "adjective:klug"
+ },
+ {
+  "word": "dumm",
+  "type": "adjective",
+  "en": "stupid",
+  "theme": "adjective",
+  "id": "adjective:dumm"
+ },
+ {
+  "word": "mutig",
+  "type": "adjective",
+  "en": "brave",
+  "theme": "adjective",
+  "id": "adjective:mutig"
+ },
+ {
+  "word": "ängstlich",
+  "type": "adjective",
+  "en": "anxious",
+  "theme": "adjective",
+  "id": "adjective:ängstlich"
+ },
+ {
+  "word": "geduldig",
+  "type": "adjective",
+  "en": "patient",
+  "theme": "adjective",
+  "id": "adjective:geduldig"
+ },
+ {
+  "word": "ungeduldig",
+  "type": "adjective",
+  "en": "impatient",
+  "theme": "adjective",
+  "id": "adjective:ungeduldig"
+ },
+ {
+  "word": "neugierig",
+  "type": "adjective",
+  "en": "curious",
+  "theme": "adjective",
+  "id": "adjective:neugierig"
+ },
+ {
+  "word": "stolz",
+  "type": "adjective",
+  "en": "proud",
+  "theme": "adjective",
+  "id": "adjective:stolz"
+ },
+ {
+  "word": "ordentlich",
+  "type": "adjective",
+  "en": "tidy",
+  "theme": "adjective",
+  "id": "adjective:ordentlich"
+ },
+ {
+  "word": "bunt",
+  "type": "adjective",
+  "en": "colourful",
+  "theme": "adjective",
+  "id": "adjective:bunt"
+ },
+ {
+  "word": "rosa",
+  "type": "adjective",
+  "en": "pink",
+  "theme": "adjective",
+  "id": "adjective:rosa"
+ },
+ {
+  "word": "lila",
+  "type": "adjective",
+  "en": "purple",
+  "theme": "adjective",
+  "id": "adjective:lila"
+ },
+ {
+  "word": "sonnig",
+  "type": "adjective",
+  "en": "sunny",
+  "theme": "adjective",
+  "id": "adjective:sonnig"
+ },
+ {
+  "word": "regnerisch",
+  "type": "adjective",
+  "en": "rainy",
+  "theme": "adjective",
+  "id": "adjective:regnerisch"
+ },
+ {
+  "word": "windig",
+  "type": "adjective",
+  "en": "windy",
+  "theme": "adjective",
+  "id": "adjective:windig"
+ },
+ {
+  "word": "bewölkt",
+  "type": "adjective",
+  "en": "cloudy",
+  "theme": "adjective",
+  "id": "adjective:bewölkt"
+ },
+ {
+  "word": "feucht",
+  "type": "adjective",
+  "en": "damp",
+  "theme": "adjective",
+  "id": "adjective:feucht"
+ },
+ {
+  "word": "mild",
+  "type": "adjective",
+  "en": "mild",
+  "theme": "adjective",
+  "id": "adjective:mild"
+ },
+ {
+  "word": "roh",
+  "type": "adjective",
+  "en": "raw",
+  "theme": "adjective",
+  "id": "adjective:roh"
+ },
+ {
+  "word": "reif",
+  "type": "adjective",
+  "en": "ripe",
+  "theme": "adjective",
+  "id": "adjective:reif"
+ },
+ {
+  "word": "fettig",
+  "type": "adjective",
+  "en": "greasy",
+  "theme": "adjective",
+  "id": "adjective:fettig"
+ },
+ {
+  "word": "vegetarisch",
+  "type": "adjective",
+  "en": "vegetarian",
+  "theme": "adjective",
+  "id": "adjective:vegetarisch"
+ },
+ {
+  "word": "vegan",
+  "type": "adjective",
+  "en": "vegan",
+  "theme": "adjective",
+  "id": "adjective:vegan"
+ },
+ {
+  "word": "nützlich",
+  "type": "adjective",
+  "en": "useful",
+  "theme": "adjective",
+  "id": "adjective:nützlich"
+ },
+ {
+  "word": "nötig",
+  "type": "adjective",
+  "en": "necessary",
+  "theme": "adjective",
+  "id": "adjective:nötig"
+ },
+ {
+  "word": "gültig",
+  "type": "adjective",
+  "en": "valid",
+  "theme": "adjective",
+  "id": "adjective:gültig"
+ },
+ {
+  "word": "ungültig",
+  "type": "adjective",
+  "en": "invalid",
+  "theme": "adjective",
+  "id": "adjective:ungültig"
+ },
+ {
+  "word": "erlaubt",
+  "type": "adjective",
+  "en": "allowed",
+  "theme": "adjective",
+  "id": "adjective:erlaubt"
+ },
+ {
+  "word": "verboten",
+  "type": "adjective",
+  "en": "forbidden",
+  "theme": "adjective",
+  "id": "adjective:verboten"
+ },
+ {
+  "word": "öffentlich",
+  "type": "adjective",
+  "en": "public",
+  "theme": "adjective",
+  "id": "adjective:öffentlich"
+ },
+ {
+  "word": "privat",
+  "type": "adjective",
+  "en": "private",
+  "theme": "adjective",
+  "id": "adjective:privat"
+ },
+ {
+  "word": "gesetzlich",
+  "type": "adjective",
+  "en": "statutory",
+  "theme": "adjective",
+  "id": "adjective:gesetzlich"
+ },
+ {
+  "word": "monatlich",
+  "type": "adjective",
+  "en": "monthly",
+  "theme": "adjective",
+  "id": "adjective:monatlich"
+ },
+ {
+  "word": "täglich",
+  "type": "adjective",
+  "en": "daily",
+  "theme": "adjective",
+  "id": "adjective:täglich"
+ },
+ {
+  "word": "wöchentlich",
+  "type": "adjective",
+  "en": "weekly",
+  "theme": "adjective",
+  "id": "adjective:wöchentlich"
+ },
+ {
+  "word": "jährlich",
+  "type": "adjective",
+  "en": "yearly",
+  "theme": "adjective",
+  "id": "adjective:jährlich"
+ },
+ {
+  "word": "persönlich",
+  "type": "adjective",
+  "en": "personal",
+  "theme": "adjective",
+  "id": "adjective:persönlich"
+ },
+ {
+  "word": "beruflich",
+  "type": "adjective",
+  "en": "work-related",
+  "theme": "adjective",
+  "id": "adjective:beruflich"
+ },
+ {
+  "word": "selbstständig",
+  "type": "adjective",
+  "en": "self-employed",
+  "theme": "adjective",
+  "id": "adjective:selbstständig"
+ },
+ {
+  "word": "arbeitslos",
+  "type": "adjective",
+  "en": "unemployed",
+  "theme": "adjective",
+  "id": "adjective:arbeitslos"
+ },
+ {
+  "word": "schwanger",
+  "type": "adjective",
+  "en": "pregnant",
+  "theme": "adjective",
+  "id": "adjective:schwanger"
+ },
+ {
+  "word": "verletzt",
+  "type": "adjective",
+  "en": "injured",
+  "theme": "adjective",
+  "id": "adjective:verletzt"
+ },
+ {
+  "word": "erkältet",
+  "type": "adjective",
+  "en": "having a cold",
+  "theme": "adjective",
+  "id": "adjective:erkältet"
+ },
+ {
+  "word": "allergisch",
+  "type": "adjective",
+  "en": "allergic",
+  "theme": "adjective",
+  "id": "adjective:allergisch"
+ },
+ {
+  "word": "beschäftigt",
+  "type": "adjective",
+  "en": "busy",
+  "theme": "adjective",
+  "id": "adjective:beschäftigt"
+ },
+ {
+  "word": "erreichbar",
+  "type": "adjective",
+  "en": "reachable",
+  "theme": "adjective",
+  "id": "adjective:erreichbar"
+ },
+ {
+  "word": "zuständig",
+  "type": "adjective",
+  "en": "responsible",
+  "theme": "adjective",
+  "id": "adjective:zuständig"
+ },
+ {
+  "word": "heute",
+  "type": "other",
+  "en": "today",
+  "theme": "other",
+  "id": "other:heute"
+ },
+ {
+  "word": "morgen",
+  "type": "other",
+  "en": "tomorrow",
+  "theme": "other",
+  "id": "other:morgen"
+ },
+ {
+  "word": "gestern",
+  "type": "other",
+  "en": "yesterday",
+  "theme": "other",
+  "id": "other:gestern"
+ },
+ {
+  "word": "jetzt",
+  "type": "other",
+  "en": "now",
+  "theme": "other",
+  "id": "other:jetzt"
+ },
+ {
+  "word": "gleich",
+  "type": "other",
+  "en": "shortly",
+  "theme": "other",
+  "id": "other:gleich"
+ },
+ {
+  "word": "bald",
+  "type": "other",
+  "en": "soon",
+  "theme": "other",
+  "id": "other:bald"
+ },
+ {
+  "word": "später",
+  "type": "other",
+  "en": "later",
+  "theme": "other",
+  "id": "other:später"
+ },
+ {
+  "word": "früher",
+  "type": "other",
+  "en": "earlier",
+  "theme": "other",
+  "id": "other:früher"
+ },
+ {
+  "word": "immer",
+  "type": "other",
+  "en": "always",
+  "theme": "other",
+  "id": "other:immer"
+ },
+ {
+  "word": "nie",
+  "type": "other",
+  "en": "never",
+  "theme": "other",
+  "id": "other:nie"
+ },
+ {
+  "word": "oft",
+  "type": "other",
+  "en": "often",
+  "theme": "other",
+  "id": "other:oft"
+ },
+ {
+  "word": "manchmal",
+  "type": "other",
+  "en": "sometimes",
+  "theme": "other",
+  "id": "other:manchmal"
+ },
+ {
+  "word": "selten",
+  "type": "other",
+  "en": "rarely",
+  "theme": "other",
+  "id": "other:selten"
+ },
+ {
+  "word": "schon",
+  "type": "other",
+  "en": "already",
+  "theme": "other",
+  "id": "other:schon"
+ },
+ {
+  "word": "noch",
+  "type": "other",
+  "en": "still",
+  "theme": "other",
+  "id": "other:noch"
+ },
+ {
+  "word": "erst",
+  "type": "other",
+  "en": "only then",
+  "theme": "other",
+  "id": "other:erst"
+ },
+ {
+  "word": "wieder",
+  "type": "other",
+  "en": "again",
+  "theme": "other",
+  "id": "other:wieder"
+ },
+ {
+  "word": "zuerst",
+  "type": "other",
+  "en": "first",
+  "theme": "other",
+  "id": "other:zuerst"
+ },
+ {
+  "word": "dann",
+  "type": "other",
+  "en": "then",
+  "theme": "other",
+  "id": "other:dann"
+ },
+ {
+  "word": "danach",
+  "type": "other",
+  "en": "afterwards",
+  "theme": "other",
+  "id": "other:danach"
+ },
+ {
+  "word": "endlich",
+  "type": "other",
+  "en": "finally",
+  "theme": "other",
+  "id": "other:endlich"
+ },
+ {
+  "word": "plötzlich",
+  "type": "other",
+  "en": "suddenly",
+  "theme": "other",
+  "id": "other:plötzlich"
+ },
+ {
+  "word": "hier",
+  "type": "other",
+  "en": "here",
+  "theme": "other",
+  "id": "other:hier"
+ },
+ {
+  "word": "dort",
+  "type": "other",
+  "en": "there",
+  "theme": "other",
+  "id": "other:dort"
+ },
+ {
+  "word": "oben",
+  "type": "other",
+  "en": "upstairs",
+  "theme": "other",
+  "id": "other:oben"
+ },
+ {
+  "word": "unten",
+  "type": "other",
+  "en": "downstairs",
+  "theme": "other",
+  "id": "other:unten"
+ },
+ {
+  "word": "links",
+  "type": "other",
+  "en": "left",
+  "theme": "other",
+  "id": "other:links"
+ },
+ {
+  "word": "rechts",
+  "type": "other",
+  "en": "right",
+  "theme": "other",
+  "id": "other:rechts"
+ },
+ {
+  "word": "geradeaus",
+  "type": "other",
+  "en": "straight ahead",
+  "theme": "other",
+  "id": "other:geradeaus"
+ },
+ {
+  "word": "zurück",
+  "type": "other",
+  "en": "back",
+  "theme": "other",
+  "id": "other:zurück"
+ },
+ {
+  "word": "draußen",
+  "type": "other",
+  "en": "outside",
+  "theme": "other",
+  "id": "other:draußen"
+ },
+ {
+  "word": "drinnen",
+  "type": "other",
+  "en": "inside",
+  "theme": "other",
+  "id": "other:drinnen"
+ },
+ {
+  "word": "überall",
+  "type": "other",
+  "en": "everywhere",
+  "theme": "other",
+  "id": "other:überall"
+ },
+ {
+  "word": "nirgends",
+  "type": "other",
+  "en": "nowhere",
+  "theme": "other",
+  "id": "other:nirgends"
+ },
+ {
+  "word": "sehr",
+  "type": "other",
+  "en": "very",
+  "theme": "other",
+  "id": "other:sehr"
+ },
+ {
+  "word": "ziemlich",
+  "type": "other",
+  "en": "quite",
+  "theme": "other",
+  "id": "other:ziemlich"
+ },
+ {
+  "word": "fast",
+  "type": "other",
+  "en": "almost",
+  "theme": "other",
+  "id": "other:fast"
+ },
+ {
+  "word": "nur",
+  "type": "other",
+  "en": "only",
+  "theme": "other",
+  "id": "other:nur"
+ },
+ {
+  "word": "auch",
+  "type": "other",
+  "en": "also",
+  "theme": "other",
+  "id": "other:auch"
+ },
+ {
+  "word": "vielleicht",
+  "type": "other",
+  "en": "perhaps",
+  "theme": "other",
+  "id": "other:vielleicht"
+ },
+ {
+  "word": "wahrscheinlich",
+  "type": "other",
+  "en": "probably",
+  "theme": "other",
+  "id": "other:wahrscheinlich"
+ },
+ {
+  "word": "natürlich",
+  "type": "other",
+  "en": "of course",
+  "theme": "other",
+  "id": "other:natürlich"
+ },
+ {
+  "word": "leider",
+  "type": "other",
+  "en": "unfortunately",
+  "theme": "other",
+  "id": "other:leider"
+ },
+ {
+  "word": "gern",
+  "type": "other",
+  "en": "gladly",
+  "theme": "other",
+  "id": "other:gern"
+ },
+ {
+  "word": "zusammen",
+  "type": "other",
+  "en": "together",
+  "theme": "other",
+  "id": "other:zusammen"
+ },
+ {
+  "word": "allein",
+  "type": "other",
+  "en": "alone",
+  "theme": "other",
+  "id": "other:allein"
+ },
+ {
+  "word": "und",
+  "type": "other",
+  "en": "and",
+  "theme": "other",
+  "id": "other:und"
+ },
+ {
+  "word": "oder",
+  "type": "other",
+  "en": "or",
+  "theme": "other",
+  "id": "other:oder"
+ },
+ {
+  "word": "aber",
+  "type": "other",
+  "en": "but",
+  "theme": "other",
+  "id": "other:aber"
+ },
+ {
+  "word": "denn",
+  "type": "other",
+  "en": "because",
+  "theme": "other",
+  "id": "other:denn"
+ },
+ {
+  "word": "weil",
+  "type": "other",
+  "en": "because",
+  "theme": "other",
+  "id": "other:weil"
+ },
+ {
+  "word": "dass",
+  "type": "other",
+  "en": "that",
+  "theme": "other",
+  "id": "other:dass"
+ },
+ {
+  "word": "wenn",
+  "type": "other",
+  "en": "if or when",
+  "theme": "other",
+  "id": "other:wenn"
+ },
+ {
+  "word": "obwohl",
+  "type": "other",
+  "en": "although",
+  "theme": "other",
+  "id": "other:obwohl"
+ },
+ {
+  "word": "deshalb",
+  "type": "other",
+  "en": "therefore",
+  "theme": "other",
+  "id": "other:deshalb"
+ },
+ {
+  "word": "trotzdem",
+  "type": "other",
+  "en": "nevertheless",
+  "theme": "other",
+  "id": "other:trotzdem"
+ },
+ {
+  "word": "bevor",
+  "type": "other",
+  "en": "before",
+  "theme": "other",
+  "id": "other:bevor"
+ },
+ {
+  "word": "nachdem",
+  "type": "other",
+  "en": "after",
+  "theme": "other",
+  "id": "other:nachdem"
+ },
+ {
+  "word": "während",
+  "type": "other",
+  "en": "while",
+  "theme": "other",
+  "id": "other:während"
+ },
+ {
+  "word": "seit",
+  "type": "other",
+  "en": "since",
+  "theme": "other",
+  "id": "other:seit"
+ },
+ {
+  "word": "bis",
+  "type": "other",
+  "en": "until",
+  "theme": "other",
+  "id": "other:bis"
+ },
+ {
+  "word": "mit",
+  "type": "other",
+  "en": "with",
+  "theme": "other",
+  "id": "other:mit"
+ },
+ {
+  "word": "ohne",
+  "type": "other",
+  "en": "without",
+  "theme": "other",
+  "id": "other:ohne"
+ },
+ {
+  "word": "für",
+  "type": "other",
+  "en": "for",
+  "theme": "other",
+  "id": "other:für"
+ },
+ {
+  "word": "gegen",
+  "type": "other",
+  "en": "against",
+  "theme": "other",
+  "id": "other:gegen"
+ },
+ {
+  "word": "um",
+  "type": "other",
+  "en": "around or at",
+  "theme": "other",
+  "id": "other:um"
+ },
+ {
+  "word": "durch",
+  "type": "other",
+  "en": "through",
+  "theme": "other",
+  "id": "other:durch"
+ },
+ {
+  "word": "bei",
+  "type": "other",
+  "en": "at or near",
+  "theme": "other",
+  "id": "other:bei"
+ },
+ {
+  "word": "nach",
+  "type": "other",
+  "en": "to or after",
+  "theme": "other",
+  "id": "other:nach"
+ },
+ {
+  "word": "von",
+  "type": "other",
+  "en": "from",
+  "theme": "other",
+  "id": "other:von"
+ },
+ {
+  "word": "zu",
+  "type": "other",
+  "en": "to",
+  "theme": "other",
+  "id": "other:zu"
+ },
+ {
+  "word": "aus",
+  "type": "other",
+  "en": "out of",
+  "theme": "other",
+  "id": "other:aus"
+ },
+ {
+  "word": "vor",
+  "type": "other",
+  "en": "before or in front",
+  "theme": "other",
+  "id": "other:vor"
+ },
+ {
+  "word": "hinter",
+  "type": "other",
+  "en": "behind",
+  "theme": "other",
+  "id": "other:hinter"
+ },
+ {
+  "word": "über",
+  "type": "other",
+  "en": "over",
+  "theme": "other",
+  "id": "other:über"
+ },
+ {
+  "word": "unter",
+  "type": "other",
+  "en": "under",
+  "theme": "other",
+  "id": "other:unter"
+ },
+ {
+  "word": "neben",
+  "type": "other",
+  "en": "next to",
+  "theme": "other",
+  "id": "other:neben"
+ },
+ {
+  "word": "zwischen",
+  "type": "other",
+  "en": "between",
+  "theme": "other",
+  "id": "other:zwischen"
+ },
+ {
+  "word": "wer",
+  "type": "other",
+  "en": "who",
+  "theme": "other",
+  "id": "other:wer"
+ },
+ {
+  "word": "was",
+  "type": "other",
+  "en": "what",
+  "theme": "other",
+  "id": "other:was"
+ },
+ {
+  "word": "wo",
+  "type": "other",
+  "en": "where",
+  "theme": "other",
+  "id": "other:wo"
+ },
+ {
+  "word": "wann",
+  "type": "other",
+  "en": "when",
+  "theme": "other",
+  "id": "other:wann"
+ },
+ {
+  "word": "warum",
+  "type": "other",
+  "en": "why",
+  "theme": "other",
+  "id": "other:warum"
+ },
+ {
+  "word": "wie",
+  "type": "other",
+  "en": "how",
+  "theme": "other",
+  "id": "other:wie"
+ },
+ {
+  "word": "welche",
+  "type": "other",
+  "en": "which",
+  "theme": "other",
+  "id": "other:welche"
+ }
+]

@@ -1,0 +1,122 @@
+{
+ "forms": {
+  "nom": {
+   "der": "der",
+   "die": "die",
+   "das": "das"
+  },
+  "a_acc": {
+   "der": "einen",
+   "die": "eine",
+   "das": "ein"
+  },
+  "no_acc": {
+   "der": "keinen",
+   "die": "keine",
+   "das": "kein"
+  },
+  "to": {
+   "der": "zum",
+   "die": "zur",
+   "das": "zum"
+  }
+ },
+ "templates": [
+  {
+   "id": "tpl:like",
+   "de": "Ich hätte gern {x}.",
+   "en": "I'd like a {x}.",
+   "form": "a_acc",
+   "words": [
+    "noun:Brötchen",
+    "noun:Kaffee",
+    "noun:Tee",
+    "noun:Apfel",
+    "noun:Salat",
+    "noun:Kuchen"
+   ]
+  },
+  {
+   "id": "tpl:need",
+   "de": "Ich brauche {x}.",
+   "en": "I need a {x}.",
+   "form": "a_acc",
+   "words": [
+    "noun:Termin",
+    "noun:Fahrkarte",
+    "noun:Formular",
+    "noun:Tasche",
+    "noun:Rezept",
+    "noun:Stift"
+   ]
+  },
+  {
+   "id": "tpl:search",
+   "de": "Ich suche {x}.",
+   "en": "I'm looking for a {x}.",
+   "form": "a_acc",
+   "words": [
+    "noun:Wohnung",
+    "noun:Apotheke",
+    "noun:Supermarkt",
+    "noun:Arzt",
+    "noun:Bank"
+   ]
+  },
+  {
+   "id": "tpl:have",
+   "de": "Haben Sie {x}?",
+   "en": "Do you have a {x}?",
+   "form": "a_acc",
+   "words": [
+    "noun:Tüte",
+    "noun:Stift",
+    "noun:Termin",
+    "noun:Formular",
+    "noun:Zimmer",
+    "noun:Balkon"
+   ]
+  },
+  {
+   "id": "tpl:none",
+   "de": "Ich habe {x}.",
+   "en": "I don't have a {x}.",
+   "form": "no_acc",
+   "words": [
+    "noun:Termin",
+    "noun:Fahrkarte",
+    "noun:Balkon",
+    "noun:Auto",
+    "noun:Drucker"
+   ]
+  },
+  {
+   "id": "tpl:where",
+   "de": "Wo ist {x}?",
+   "en": "Where is the {x}?",
+   "form": "nom",
+   "words": [
+    "noun:Bahnhof",
+    "noun:Toilette",
+    "noun:Supermarkt",
+    "noun:Apotheke",
+    "noun:Aufzug",
+    "noun:Kasse"
+   ]
+  },
+  {
+   "id": "tpl:way",
+   "de": "Wie komme ich {x}?",
+   "en": "How do I get to the {x}?",
+   "form": "to",
+   "words": [
+    "noun:Bahnhof",
+    "noun:Flughafen",
+    "noun:Apotheke",
+    "noun:Rathaus",
+    "noun:Post",
+    "noun:Supermarkt"
+   ]
+  }
+ ]
+}
